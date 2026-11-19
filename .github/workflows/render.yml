@@ -1,0 +1,29 @@
+name: Render video
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: 'Video ID to render (e.g. Penny)'
+        required: true
+        default: 'Penny'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install fonts for emoji
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
+      - name: Render
+        run: npx remotion render src/index.ts ${{ inputs.composition }} out/${{ inputs.composition }}.mp4 --crf=18
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.composition }}-video
+          path: out/${{ inputs.composition }}.mp4
