@@ -53,7 +53,7 @@ const BEATS: Beat[] = [
   {anchor: 'as of may 2025', C: C4b},
   {anchor: 'notice something weird', C: C4c, glow: COLORS.red},
   {anchor: 'meanwhile the hundred', C: C4d, glow: C.gold},
-  {anchor: 'and the twodollar bill', C: C4e},
+  {anchor: 'and the two dollar bill', C: C4e},
   {anchor: 'today the biggest', C: C5a, glow: C.gold, chapter: "The bills you'll never spend"},
   {anchor: 'the us once had', C: C5b, glow: COLORS.red},
   {anchor: 'plot twist those', C: C5c, glow: COLORS.green},
@@ -75,7 +75,7 @@ const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, '');
 const anchorWords = (a: string) => a.split(' ').map(norm).filter(Boolean);
 
 /** Narration words (used for estimates before the voiceover exists). */
-const SCRIPT_WORDS = NARRATION.split(/\s+/).map(norm).filter(Boolean);
+const SCRIPT_WORDS = NARRATION.split(/[\s-]+/).map(norm).filter(Boolean);
 const WORDS_PER_SECOND = 2.6;
 
 const findSeq = (words: string[], seq: string[], from: number) => {
@@ -88,7 +88,13 @@ const findSeq = (words: string[], seq: string[], from: number) => {
 const computeStarts = () => {
   const starts: number[] = [];
   if (HAS_VOICE) {
-    const spoken = CAPTIONS.map((c, i) => ({w: norm(c.text), i})).filter((x) => x.w);
+    // Whisper splits words into pieces ("that", "'s"); a new word starts with a space.
+    const merged: {w: string; i: number}[] = [];
+    CAPTIONS.forEach((c, i) => {
+      if (merged.length === 0 || /^\s/.test(c.text)) merged.push({w: norm(c.text), i});
+      else merged[merged.length - 1].w += norm(c.text);
+    });
+    const spoken = merged.filter((x) => x.w);
     const words = spoken.map((x) => x.w);
     let from = 0;
     for (const b of BEATS) {
@@ -213,7 +219,7 @@ export const MoneyVideo: React.FC = () => {
       <ChapterBar />
       {HAS_VOICE ? (
         <>
-          <Captions captions={CAPTIONS} top={905} />
+          <Captions captions={CAPTIONS} top={925} fontSize={58} side={240} />
           <Audio src={staticFile(VOICE_FILE)} />
         </>
       ) : null}
