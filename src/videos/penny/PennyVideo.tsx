@@ -1,10 +1,10 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
+import {AbsoluteFill, Audio, Sequence, interpolate, staticFile} from 'remotion';
 import {Background} from '../../components/Background';
 import {Captions} from '../../components/Captions';
 import {SceneWrap} from '../../components/SceneWrap';
 import {COLORS} from '../../components/theme';
-import {CAPTIONS, SCENE_STARTS, TOTAL_FRAMES, sceneLength} from './timing';
+import {CAPTIONS, FPS, SCENE_STARTS, TOTAL_FRAMES, sceneLength} from './timing';
 import {S1Hook} from './S1Hook';
 import {S2Cost} from './S2Cost';
 import {S3Doubled} from './S3Doubled';
@@ -27,6 +27,26 @@ const SCENES: {C: React.FC; glow?: string; sfx: Sfx[]}[] = [
 ];
 
 export const PENNY_DURATION = TOTAL_FRAMES;
+
+// Background music: "Patience" by Dyalla (YouTube Audio Library).
+const MUSIC_START_SECONDS = 4.5; // skip the quiet intro so the beat hits with the hook
+const SPOKEN = CAPTIONS.filter((c) => /[a-z0-9]/i.test(c.text));
+
+// Music gets quieter while the narrator talks (ducking) and fades in/out.
+const musicVolume = (f: number) => {
+  const ms = (f / FPS) * 1000;
+  let dist = Infinity;
+  for (const c of SPOKEN) {
+    const d = ms < c.startMs ? c.startMs - ms : ms > c.endMs ? ms - c.endMs : 0;
+    if (d < dist) dist = d;
+  }
+  const duck = interpolate(dist, [0, 350], [0.13, 0.28], {extrapolateRight: 'clamp'});
+  const fade = interpolate(f, [0, 8, TOTAL_FRAMES - 40, TOTAL_FRAMES - 1], [0, 1, 1, 0], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
+  return duck * fade;
+};
 
 export const PennyVideo: React.FC = () => {
   return (
@@ -52,6 +72,7 @@ export const PennyVideo: React.FC = () => {
       })}
       <Captions captions={CAPTIONS} />
       <Audio src={staticFile('penny-voice.mp3')} />
+      <Audio src={staticFile('music-patience-dyalla.mp3')} startFrom={Math.round(MUSIC_START_SECONDS * FPS)} volume={musicVolume} />
     </AbsoluteFill>
   );
 };
