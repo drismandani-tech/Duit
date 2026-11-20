@@ -1,9 +1,10 @@
 import React from 'react';
-import {AbsoluteFill, Sequence} from 'remotion';
+import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import {Background} from '../../components/Background';
+import {Captions} from '../../components/Captions';
 import {SceneWrap} from '../../components/SceneWrap';
 import {COLORS} from '../../components/theme';
-import {SCENES} from './timing';
+import {CAPTIONS, SCENE_STARTS, TOTAL_FRAMES, sceneLength} from './timing';
 import {S1Hook} from './S1Hook';
 import {S2Cost} from './S2Cost';
 import {S3Doubled} from './S3Doubled';
@@ -12,34 +13,45 @@ import {S5Years} from './S5Years';
 import {S6StillOut} from './S6StillOut';
 import {S7Retired} from './S7Retired';
 
-const LIST: {d: number; C: React.FC; glow?: string}[] = [
-  {d: SCENES.hook, C: S1Hook},
-  {d: SCENES.cost, C: S2Cost, glow: COLORS.red},
-  {d: SCENES.doubled, C: S3Doubled, glow: COLORS.red},
-  {d: SCENES.lastOne, C: S4LastOne},
-  {d: SCENES.years, C: S5Years},
-  {d: SCENES.stillOut, C: S6StillOut, glow: COLORS.green},
-  {d: SCENES.retired, C: S7Retired},
+type Sfx = {at: number; file: string; volume?: number};
+
+// Sound effects, timed in frames from the start of each scene.
+const SCENES: {C: React.FC; glow?: string; sfx: Sfx[]}[] = [
+  {C: S1Hook, sfx: [{at: 12, file: 'thud'}, {at: 27, file: 'stamp'}, {at: 31, file: 'stamp', volume: 0.3}, {at: 62, file: 'pop'}]},
+  {C: S2Cost, glow: COLORS.red, sfx: [{at: 14, file: 'tick', volume: 0.25}, {at: 44, file: 'tick', volume: 0.25}, {at: 62, file: 'ding', volume: 0.3}]},
+  {C: S3Doubled, glow: COLORS.red, sfx: [{at: 30, file: 'whoosh', volume: 0.3}, {at: 70, file: 'pop'}]},
+  {C: S4LastOne, sfx: [{at: 12, file: 'whoosh', volume: 0.25}, {at: 24, file: 'whoosh', volume: 0.25}, {at: 46, file: 'stamp'}, {at: 92, file: 'ding', volume: 0.3}]},
+  {C: S5Years, sfx: [{at: 4, file: 'tick', volume: 0.25}, {at: 34, file: 'tick', volume: 0.25}, {at: 68, file: 'thud'}]},
+  {C: S6StillOut, glow: COLORS.green, sfx: [{at: 0, file: 'pop'}, {at: 20, file: 'thud', volume: 0.3}, {at: 45, file: 'thud', volume: 0.3}, {at: 110, file: 'ding', volume: 0.3}]},
+  {C: S7Retired, sfx: [{at: 18, file: 'whoosh', volume: 0.3}, {at: 70, file: 'pop'}]},
 ];
 
-export const PENNY_DURATION = LIST.reduce((a, s) => a + s.d, 0);
+export const PENNY_DURATION = TOTAL_FRAMES;
 
 export const PennyVideo: React.FC = () => {
-  let from = 0;
   return (
     <AbsoluteFill>
-      {LIST.map(({d, C, glow}, i) => {
-        const start = from;
-        from += d;
+      {SCENES.map(({C, glow, sfx}, i) => {
+        const d = sceneLength(i);
         return (
-          <Sequence key={i} from={start} durationInFrames={d} name={`Scene ${i + 1}`}>
+          <Sequence key={i} from={SCENE_STARTS[i]} durationInFrames={d} name={`Scene ${i + 1}`}>
             <Background glow={glow} />
             <SceneWrap durationInFrames={d}>
               <C />
             </SceneWrap>
+            {i > 0 ? <Audio src={staticFile('sfx/whoosh.wav')} volume={0.35} /> : null}
+            {sfx
+              .filter((s) => s.at < d)
+              .map((s, k) => (
+                <Sequence key={k} from={s.at} layout="none">
+                  <Audio src={staticFile(`sfx/${s.file}.wav`)} volume={s.volume ?? 0.45} />
+                </Sequence>
+              ))}
           </Sequence>
         );
       })}
+      <Captions captions={CAPTIONS} />
+      <Audio src={staticFile('penny-voice.mp3')} />
     </AbsoluteFill>
   );
 };

@@ -84,7 +84,7 @@ export const S4LastOne: React.FC = () => {
       <div
         style={{
           position: 'absolute',
-          top: 1380,
+          top: 1350,
           width: 900,
           textAlign: 'center',
           fontFamily: BODY,

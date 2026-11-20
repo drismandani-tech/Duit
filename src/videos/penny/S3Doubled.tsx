@@ -3,7 +3,7 @@ import {AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig, Easi
 import {SlamText} from '../../components/SlamText';
 import {COLORS, BODY, HEADLINE} from '../../components/theme';
 
-const MAX_H = 640; // px for 3.69 cents
+const MAX_H = 560; // px for 3.69 cents
 
 const Bar: React.FC<{value: number; shown: number; label: string; color: string}> = ({value, shown, label, color}) => (
   <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: 300}}>
@@ -30,14 +30,14 @@ export const S3Doubled: React.FC = () => {
   const badge = spring({frame: frame - 70, fps, config: {damping: 9}});
   return (
     <AbsoluteFill style={{alignItems: 'center'}}>
-      <div style={{position: 'absolute', top: 1340, width: 940}}>
+      <div style={{position: 'absolute', top: 1150, width: 940}}>
         <SlamText text="More than doubled" size={130} delay={66} highlightWords={['doubled']} highlight={COLORS.red} />
       </div>
-      <div style={{position: 'absolute', bottom: 640, display: 'flex', gap: 80, alignItems: 'flex-end'}}>
+      <div style={{position: 'absolute', bottom: 830, display: 'flex', gap: 80, alignItems: 'flex-end'}}>
         <Bar value={1.42} shown={g1} label="10 YEARS AGO" color={COLORS.copper} />
         <Bar value={3.69} shown={g2} label="TODAY" color={COLORS.red} />
       </div>
-      <div style={{position: 'absolute', bottom: 640, width: 900, height: 2, background: '#ffffff33'}} />
+      <div style={{position: 'absolute', bottom: 830, width: 900, height: 2, background: '#ffffff33'}} />
       <div
         style={{
           position: 'absolute',
