@@ -26,6 +26,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - name: Transcribe
         run: node scripts/transcribe.mjs "public/${{ inputs.audio }}" "${{ inputs.output }}"
       - name: Save subtitles to the repo
