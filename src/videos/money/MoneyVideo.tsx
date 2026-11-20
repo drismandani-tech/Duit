@@ -18,18 +18,18 @@ import {C6a, C6b, C6c, C6d} from './scenes/ch6';
 import {R1, R2, R3, R4} from './scenes/outro';
 
 export const FPS = 30;
-const CAPTIONS = captionsJson as Caption[];
+export const CAPTIONS = captionsJson as Caption[];
 /** True once the voiceover and its subtitles are in the repo. */
 export const HAS_VOICE = CAPTIONS.length > 0;
-const VOICE_FILE = 'money-voice.mp3';
+export const VOICE_FILE = 'money-voice.mp3';
 
-type Beat = {anchor: string; C: React.FC<BeatProps>; glow?: string; chapter?: string; sfx?: string};
+export type Beat = {anchor: string; C: React.FC<BeatProps>; glow?: string; chapter?: string; sfx?: string};
 
 /**
  * Every scene starts on the first words of a sentence in the narration.
  * The chapter title (if any) shows over the first seconds of that scene.
  */
-const BEATS: Beat[] = [
+export const BEATS: Beat[] = [
   {anchor: 'there are more', C: H1, glow: C.cash},
   {anchor: "and that's not even", C: H2},
   {anchor: "so let's open", C: H3},
@@ -116,11 +116,11 @@ const computeStarts = () => {
   return starts;
 };
 
-const STARTS = computeStarts();
+export const STARTS = computeStarts();
 export const MONEY_DURATION = HAS_VOICE
   ? Math.round((Math.max(...CAPTIONS.map((c) => c.endMs)) / 1000) * FPS) + 75
   : Math.round((SCRIPT_WORDS.length / WORDS_PER_SECOND) * FPS) + 75;
-const beatLength = (i: number) => (STARTS[i + 1] ?? MONEY_DURATION) - STARTS[i];
+export const beatLength = (i: number) => (STARTS[i + 1] ?? MONEY_DURATION) - STARTS[i];
 
 // Chapter list for the progress bar at the top.
 const CHAPTERS = BEATS.map((b, i) => ({b, i})).filter((x) => x.b.chapter);
@@ -172,9 +172,9 @@ const ChapterBar: React.FC = () => {
 };
 
 // Background music: "Patience" by Dyalla (YouTube Audio Library), looped. Placeholder until Deri picks a track.
-const MUSIC_FILE = 'music-patience-dyalla.mp3';
+export const MUSIC_FILE = 'music-patience-dyalla.mp3';
 const SPOKEN = CAPTIONS.filter((c) => /[a-z0-9]/i.test(c.text));
-const musicVolume = (f: number) => {
+export const musicVolume = (f: number) => {
   let duck = 0.18;
   if (HAS_VOICE) {
     const ms = (f / FPS) * 1000;
