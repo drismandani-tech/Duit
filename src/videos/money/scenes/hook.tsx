@@ -59,12 +59,11 @@ const Tile: React.FC<{delay: number; label: string; children: React.ReactNode}> 
 
 /** Trailer of what is coming. */
 export const H2: React.FC<BeatProps> = ({d}) => {
-  const step = d / 5;
   const frame = useCurrentFrame();
   return (
     <Stage>
       <Row gap={36}>
-        <Tile delay={Math.round(step * 0.6)} label="Not paper">
+        <Tile delay={Math.round(d * 0.12)} label="Not paper">
           <svg width="200" height="200" viewBox="0 0 200 200">
             {new Array(9).fill(0).map((_, i) => (
               <path
@@ -78,17 +77,17 @@ export const H2: React.FC<BeatProps> = ({d}) => {
             ))}
           </svg>
         </Tile>
-        <Tile delay={Math.round(step * 1.4)} label="Life expectancy">
+        <Tile delay={Math.round(d * 0.3)} label="Life expectancy">
           <svg width="160" height="200" viewBox="0 0 160 200">
             <path d="M20 10 H140 M20 190 H140 M30 10 C30 80 130 120 130 190 M130 10 C130 80 30 120 30 190" stroke={C.white} strokeWidth="8" fill="none" />
             <path d="M50 40 H110 L80 95 Z" fill={C.copper} />
             <path d="M80 140 L115 180 H45 Z" fill={C.copper} />
           </svg>
         </Tile>
-        <Tile delay={Math.round(step * 2.3)} label="Illegal to own">
+        <Tile delay={Math.round(d * 0.52)} label="Illegal to own">
           <Bill value="100,000" width={320} tone="gold" id="h2g" />
         </Tile>
-        <Tile delay={Math.round(step * 3.3)} label="Too expensive">
+        <Tile delay={Math.round(d * 0.75)} label="Too expensive">
           <Coin size={190} id="h2c" />
         </Tile>
       </Row>
