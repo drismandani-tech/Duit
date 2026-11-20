@@ -9,6 +9,7 @@ import {BeatWrap, CHAPTER_LEN, ChapterOpener, OVERLAP} from './pro/frame';
 import {MONO, P, SANS} from './pro/theme';
 import {BeatProps, PH1, PH2, PH3} from './pro/scenes/hook';
 import {PC1a, PC1b, PC1c, PC1d, PC1e} from './pro/scenes/ch1';
+import {PC2a, PC2b, PC2c, PC2d, PC2e} from './pro/scenes/ch2';
 
 type Sfx = {at: number; file: string; volume?: number};
 
@@ -22,6 +23,11 @@ const PRO: Record<number, {C: React.FC<BeatProps>; accent: string; sfx?: Sfx[]}>
   5: {C: PC1c, accent: P.green},
   6: {C: PC1d, accent: P.gold, sfx: [{at: 0.5, file: 'shimmer', volume: 0.25}]},
   7: {C: PC1e, accent: P.copper},
+  8: {C: PC2a, accent: P.blue},
+  9: {C: PC2b, accent: P.green},
+  10: {C: PC2c, accent: P.gold, sfx: [{at: 0.4, file: 'impact', volume: 0.3}]},
+  11: {C: PC2d, accent: P.gold},
+  12: {C: PC2e, accent: P.copper, sfx: [{at: 0.3, file: 'shimmer', volume: 0.25}]},
 };
 
 const CHAPTERS = BEATS.map((b, i) => ({b, i})).filter((x) => x.b.chapter);
