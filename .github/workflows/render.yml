@@ -4,14 +4,14 @@ on:
   workflow_dispatch:
     inputs:
       composition:
-        description: 'Video ID to render (e.g. Penny)'
+        description: 'Video ID to render (Penny or Money)'
         required: true
         default: 'Penny'
 
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

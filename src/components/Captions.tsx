@@ -4,7 +4,12 @@ import {createTikTokStyleCaptions, type Caption} from '@remotion/captions';
 import {COLORS, BODY} from './theme';
 
 /** Word-by-word subtitles; the word being spoken pops and turns copper. */
-export const Captions: React.FC<{captions: Caption[]; top?: number}> = ({captions, top = 1530}) => {
+export const Captions: React.FC<{captions: Caption[]; top?: number; fontSize?: number; side?: number}> = ({
+  captions,
+  top = 1530,
+  fontSize = 74,
+  side = 90,
+}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const ms = (frame / fps) * 1000;
@@ -26,12 +31,12 @@ export const Captions: React.FC<{captions: Caption[]; top?: number}> = ({caption
         style={{
           position: 'absolute',
           top,
-          left: 90,
-          right: 90,
+          left: side,
+          right: side,
           textAlign: 'center',
           fontFamily: BODY,
           fontWeight: 800,
-          fontSize: 74,
+          fontSize,
           lineHeight: 1.15,
           textTransform: 'uppercase',
           transform: `scale(${interpolate(enter, [0, 1], [0.8, 1])})`,
@@ -48,7 +53,7 @@ export const Captions: React.FC<{captions: Caption[]; top?: number}> = ({caption
                 display: 'inline-block',
                 marginLeft: newWord ? '0.34em' : 0,
                 transform: `scale(${active ? 1.07 : 1})`,
-                WebkitTextStroke: '10px #000',
+                WebkitTextStroke: `${Math.round(fontSize * 0.135)}px #000`,
                 paintOrder: 'stroke fill',
                 textShadow: '0 6px 18px rgba(0,0,0,0.7)',
               }}
