@@ -10,6 +10,9 @@ import {StyleDoodle} from './videos/money/styles/Doodle';
 import {StyleIso} from './videos/money/styles/Iso';
 import {StyleToy3D} from './videos/money/three/Toy3D';
 import {ArchiveVideo} from './videos/money/archive/ArchiveVideo';
+import {StyleDossier} from './videos/money/styles/Dossier';
+import {StyleBlueprint} from './videos/money/styles/Blueprint';
+import {StyleSwiss} from './videos/money/styles/Swiss';
 import {SAMPLE_LEN} from './videos/money/styles/common';
 
 export const RemotionRoot: React.FC = () => {
@@ -46,6 +49,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleDoodle" component={StyleDoodle} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleIso" component={StyleIso} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleToy3D" component={StyleToy3D} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleDossier" component={StyleDossier} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleBlueprint" component={StyleBlueprint} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleSwiss" component={StyleSwiss} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="MoneyArchive" component={ArchiveVideo} durationInFrames={MONEY_DURATION} fps={30} width={1920} height={1080} />
     </>
   );
