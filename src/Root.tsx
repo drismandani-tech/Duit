@@ -13,6 +13,12 @@ import {ArchiveVideo} from './videos/money/archive/ArchiveVideo';
 import {StyleDossier} from './videos/money/styles/Dossier';
 import {StyleBlueprint} from './videos/money/styles/Blueprint';
 import {StyleSwiss} from './videos/money/styles/Swiss';
+import {StyleRubberHose} from './videos/money/styles/RubberHose';
+import {StyleMidcentury} from './videos/money/styles/Midcentury';
+import {StyleCelAnime} from './videos/money/styles/CelAnime';
+import {StylePixelRpg} from './videos/money/styles/PixelRpg';
+import {StyleGameShow} from './videos/money/styles/GameShow';
+import {StyleMicrogame} from './videos/money/styles/Microgame';
 import {SAMPLE_LEN} from './videos/money/styles/common';
 
 export const RemotionRoot: React.FC = () => {
@@ -52,6 +58,12 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleDossier" component={StyleDossier} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleBlueprint" component={StyleBlueprint} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleSwiss" component={StyleSwiss} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleRubberHose" component={StyleRubberHose} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleMidcentury" component={StyleMidcentury} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleCelAnime" component={StyleCelAnime} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StylePixelRpg" component={StylePixelRpg} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleGameShow" component={StyleGameShow} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleMicrogame" component={StyleMicrogame} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="MoneyArchive" component={ArchiveVideo} durationInFrames={MONEY_DURATION} fps={30} width={1920} height={1080} />
     </>
   );
