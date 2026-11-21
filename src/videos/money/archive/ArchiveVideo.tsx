@@ -1,6 +1,6 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
-import {BEATS, HAS_VOICE, MONEY_DURATION, MUSIC_FILE, STARTS, VOICE_FILE, beatLength, musicVolume} from '../MoneyVideo';
+import {AbsoluteFill, Audio, Sequence, interpolate, staticFile} from 'remotion';
+import {BEATS, HAS_VOICE, MONEY_DURATION, STARTS, VOICE_FILE, beatLength, musicVolume} from '../MoneyVideo';
 import {ArchiveCaptions, BeatWrap, CHAPTER_LEN, ChapterPaper, ChapterTab, Desk, FilmLook, OVERLAP, Trans} from './frame';
 import {BeatCtx, C, TYPE} from './kit';
 import {SCENES} from './scenes';
@@ -20,6 +20,49 @@ const TRANS_SFX: Record<Trans, Sfx | null> = {
 };
 
 const CHAPTERS = BEATS.map((b, i) => ({b, i})).filter((x) => x.b.chapter);
+
+/**
+ * Background music per chapter (YouTube Audio Library tracks Deri picked).
+ * Gains level every track to about -11 LUFS before ducking under the voice.
+ */
+const TRACKS: {file: string; gain: number}[] = [
+  {file: 'rabbit-hole', gain: 0.87}, // hook: curious, mysterious
+  {file: 'high-noon', gain: 0.84}, // ch1: Franklin vs. Washington showdown
+  {file: 'on-the-flip', gain: 0.88}, // ch2: the twist, where the hundreds hide
+  {file: 'funk-it', gain: 0.91}, // ch3: playful fabric, weight and stack facts
+  {file: 'a-stroll', gain: 0.89}, // ch4: life expectancy, light and quirky
+  {file: 'first-rodeo', gain: 0.85}, // ch5: old big bills, the final boss
+  {file: 'maple', gain: 1.2}, // ch6 + recap: the penny's farewell, warm ending
+];
+const XF = 24;
+
+const ArchiveMusic: React.FC = () => {
+  const bounds = [0, ...CHAPTERS.slice(0, TRACKS.length - 1).map((c) => STARTS[c.i]), MONEY_DURATION];
+  return (
+    <>
+      {TRACKS.map((t, k) => {
+        const s = bounds[k];
+        const e = k === TRACKS.length - 1 ? MONEY_DURATION : bounds[k + 1];
+        const from = Math.max(0, s - XF);
+        const to = Math.min(MONEY_DURATION, e + XF);
+        return (
+          <Sequence key={t.file} from={from} durationInFrames={to - from} layout="none">
+            <Audio
+              src={staticFile(`music/${t.file}.mp3`)}
+              loop
+              volume={(lf) => {
+                const abs = from + lf;
+                const fin = k === 0 ? 1 : interpolate(abs, [s - XF, s + XF], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+                const fout = k === TRACKS.length - 1 ? 1 : interpolate(abs, [e - XF, e + XF], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+                return musicVolume(abs) * t.gain * fin * fout;
+              }}
+            />
+          </Sequence>
+        );
+      })}
+    </>
+  );
+};
 
 const Missing: React.FC<{name: string}> = ({name}) => (
   <AbsoluteFill>
@@ -81,7 +124,7 @@ export const ArchiveVideo: React.FC = () => {
           <Audio src={staticFile(VOICE_FILE)} />
         </>
       ) : null}
-      <Audio src={staticFile(MUSIC_FILE)} loop volume={musicVolume} />
+      <ArchiveMusic />
     </AbsoluteFill>
   );
 };
