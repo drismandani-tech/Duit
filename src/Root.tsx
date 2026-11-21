@@ -5,6 +5,9 @@ import {MoneyPro} from './videos/money/MoneyPro';
 import {StyleCollage} from './videos/money/styles/Collage';
 import {StyleFlat} from './videos/money/styles/Flat';
 import {StyleArchive} from './videos/money/styles/Archive';
+import {StyleRetro} from './videos/money/styles/Retro';
+import {StyleDoodle} from './videos/money/styles/Doodle';
+import {StyleIso} from './videos/money/styles/Iso';
 import {SAMPLE_LEN} from './videos/money/styles/common';
 
 export const RemotionRoot: React.FC = () => {
@@ -37,6 +40,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleCollage" component={StyleCollage} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleFlat" component={StyleFlat} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleArchive" component={StyleArchive} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleRetro" component={StyleRetro} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleDoodle" component={StyleDoodle} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleIso" component={StyleIso} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
     </>
   );
 };
