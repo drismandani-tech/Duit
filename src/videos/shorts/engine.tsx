@@ -320,9 +320,9 @@ export const makeShort = (def: ShortDef) => {
 
 /* ---------------- small shared bits ---------------- */
 /** Newspaper masthead for vertical sheets. */
-export const Masthead: React.FC<{left?: string; right?: string; size?: number}> = ({left = 'VOL. I', right = 'PRICE: ONE PENNY*', size = 86}) => (
+export const Masthead: React.FC<{left?: string; right?: string; size?: number; title?: string}> = ({left = 'VOL. I', right = 'PRICE: ONE PENNY*', size = 86, title = 'The Wallet Gazette'}) => (
   <div style={{textAlign: 'center', borderBottom: `4px double ${C.ink}`, paddingBottom: 12}}>
-    <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: size, color: C.ink, lineHeight: 1}}>The Wallet Gazette</div>
+    <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: size, color: C.ink, lineHeight: 1}}>{title}</div>
     <div style={{display: 'flex', justifyContent: 'space-between', fontFamily: OLD, fontSize: 22, color: C.faded, marginTop: 10, borderTop: `2px solid ${C.ink}`, paddingTop: 8}}>
       <span>{left}</span>
       <span>{right}</span>
