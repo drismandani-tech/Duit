@@ -128,7 +128,7 @@ export const H1: React.FC<SP> = () => {
               <div style={{fontFamily: SLAB, fontSize: 40, color: C.ink, textAlign: 'center'}}>{ex.title}</div>
               <div style={{fontFamily: MONO, fontWeight: 800, fontSize: 20, color: C.ink, textAlign: 'center', marginTop: 8}}>{ex.line}</div>
             </Card>
-            {ex.stamp ? <Stamp text={ex.stamp} at={cues[i] + 40} x={310 + i * 435} y={590} rot={i === 2 ? -10 : 8} size={44} /> : null}
+            {ex.stamp ? <Stamp text={ex.stamp} at={cues[i] + 40} x={310 + i * 435} y={372} rot={i === 2 ? -6 : 5} size={40} /> : null}
           </React.Fragment>
         );
       })}
@@ -145,7 +145,6 @@ export const H2: React.FC<SP> = () => {
       <Ground glow={C.hi} r={700} />
       <div style={{position: 'absolute', left: 360, top: 200, width: 1200, height: 640, background: C.manila, border: `8px solid ${C.ink}`, borderRadius: 24, boxShadow: `16px 16px 0 ${C.over}`}} />
       <div style={{position: 'absolute', left: 360, top: 200, width: 1200, height: 640, transformOrigin: 'top center', transform: `perspective(1600px) rotateX(${open * 75}deg)`, background: '#EED29A', border: `8px solid ${C.ink}`, borderRadius: 24}}>
-        <div style={{position: 'absolute', left: 60, top: 60, fontFamily: MONO, fontWeight: 800, fontSize: 36, color: C.ink}}>CASE #001 · THE WALLET FILES</div>
       </div>
       <Headline text="OPEN THE WALLET." at={8} x={0} y={470} size={120} center hi={['WALLET.']} />
     </AbsoluteFill>

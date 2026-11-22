@@ -5,7 +5,7 @@
  * Style grammar inspired by the Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar); all code here is original.
  */
 import React, {useMemo} from 'react';
-import {AbsoluteFill, Audio, Easing, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Sequence, interpolate, random, spring, staticFile, useCurrentFrame} from 'remotion';
 import {loadFont as loadSlab} from '@remotion/google-fonts/AlfaSlabOne';
 import {loadFont as loadBagel} from '@remotion/google-fonts/BagelFatOne';
 import {loadFont as loadMono} from '@remotion/google-fonts/JetBrainsMono';
@@ -153,7 +153,7 @@ export const Headline: React.FC<{text: string; at: number; x: number; y: number;
   const words = text.split(' ');
   let n = 0;
   return (
-    <div style={{position: 'absolute', left: center ? 960 - w / 2 : x, top: y, width: center ? w : undefined, textAlign: center ? 'center' : 'left', fontFamily: SLAB, fontSize: size, lineHeight: 1.04, whiteSpace: 'nowrap'}}>
+    <div style={{position: 'absolute', left: center ? 960 - w / 2 : x, top: y, width: center ? w : undefined, textAlign: center ? 'center' : 'left', fontFamily: SLAB, fontSize: size, lineHeight: 1.04, whiteSpace: 'nowrap', filter: `drop-shadow(0 ${size * 0.1}px ${size * 0.12}px rgba(29,39,71,0.25))`}}>
       {words.map((wd, wi) => (
         <span key={wi} style={{display: 'inline-block', marginRight: wi < words.length - 1 ? size * 0.28 : 0}}>
           {wd.split('').map((ch, ci) => {
@@ -215,7 +215,14 @@ export const Stamp: React.FC<{text: string; at: number; x: number; y: number; ro
     <>
       {sound ? <Sfx at={at} file="stamp" volume={0.5} /> : null}
       {f >= at ? (
-        <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${f - at < 3 ? lerp(2.6, 1, (f - at) / 3) : 1 + Math.cos((f - at - 3) * 1.3) * Math.exp(-(f - at - 3) * 0.5) * 0.06})`, opacity: 0.93, filter: 'url(#rough)', whiteSpace: 'nowrap'}}>
+        <div style={{position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${f - at < 3 ? lerp(2.6, 1, (f - at) / 3) : 1 + Math.cos((f - at - 3) * 1.3) * Math.exp(-(f - at - 3) * 0.5) * 0.06})`, opacity: 0.93, filter: f - at < 3 ? 'url(#rough) drop-shadow(0 30px 24px rgba(29,39,71,0.35))' : 'url(#rough)', whiteSpace: 'nowrap'}}>
+          {f - at < 14
+            ? new Array(10).fill(0).map((_, i) => {
+                const a = (i / 10) * Math.PI * 2 + at;
+                const r = interpolate(f - at, [0, 6], [40, 120 + (i % 3) * 30], cl);
+                return <div key={i} style={{position: 'absolute', left: '50%', top: '50%', width: 10 + (i % 3) * 4, height: 10 + (i % 3) * 4, borderRadius: '50%', background: color, opacity: interpolate(f - at, [0, 14], [0.9, 0], cl), transform: `translate(${Math.cos(a) * r * 2.2}px, ${Math.sin(a) * r}px)`}} />;
+              })
+            : null}
           <div style={{border: `${size * 0.11}px solid ${color}`, borderRadius: size * 0.26, padding: size * 0.1}}>
             <div style={{border: `${size * 0.05}px solid ${color}`, borderRadius: size * 0.17, padding: `${size * 0.07}px ${size * 0.36}px`, fontFamily: BLACK, fontSize: size, letterSpacing: 4, color, lineHeight: 1}}>{text}</div>
           </div>
@@ -255,14 +262,25 @@ export const Bill: React.FC<{value: string; x: number; y: number; w: number; moo
   const fs = value.length > 5 ? w * 0.062 : w * 0.085;
   return (
     <svg width={w + 20} height={h + 20} viewBox={`-10 -10 ${w + 20} ${h + 20}`} style={{position: 'absolute', left: x, top: y, transform: `rotate(${rot}deg) scale(${breath})`, filter: `url(#boil${Math.floor(f / 3) % 3})`, overflow: 'visible', ...style}}>
+      <defs>
+        <linearGradient id={`bg${value.replace(/\W/g, '')}${color.slice(1)}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#ffffff" stopOpacity="0.55" />
+          <stop offset="0.45" stopColor="#ffffff" stopOpacity="0" />
+          <stop offset="1" stopColor="#1D2747" stopOpacity="0.18" />
+        </linearGradient>
+      </defs>
       <rect x="10" y="10" width={w} height={h} rx="14" fill={C.ink} />
       <rect x="0" y="0" width={w} height={h} rx="14" fill={color} stroke={C.ink} strokeWidth="7" />
+      <rect x="0" y="0" width={w} height={h} rx="14" fill={`url(#bg${value.replace(/\W/g, '')}${color.slice(1)})`} />
+      <path d={`M18 9 H${w - 18}`} stroke="#fff" strokeOpacity="0.75" strokeWidth="5" strokeLinecap="round" />
       <rect x="18" y="18" width={w - 36} height={h - 36} rx="8" fill="none" stroke={C.billD} strokeWidth="4" strokeDasharray="3 9" strokeLinecap="round" />
       <ellipse cx={w / 2} cy={h / 2} rx={h * 0.36} ry={h * 0.36} fill={C.paper} stroke={C.ink} strokeWidth="6" />
       <text x={w * 0.06} y={w * 0.13} fontFamily={FAT} fontSize={fs} fill={C.ink}>{value}</text>
       <text x={w * 0.94} y={h - w * 0.05} textAnchor="end" fontFamily={FAT} fontSize={fs} fill={C.ink}>{value}</text>
       {mood === 'none' ? null : (
         <>
+          <ellipse cx={w / 2 - h * 0.25} cy={h * 0.6} rx={12} ry={7} fill={C.pink} opacity={0.4} />
+          <ellipse cx={w / 2 + h * 0.25} cy={h * 0.6} rx={12} ry={7} fill={C.pink} opacity={0.4} />
           {[w / 2 - h * 0.13, w / 2 + h * 0.13].map((ex, i) => (
             <g key={i}>
               <ellipse cx={ex} cy={h * 0.44} rx={mood === 'shock' ? 15 : 12} ry={(mood === 'shock' ? 19 : mood === 'smug' ? 6 : 14) * blink} fill={C.ink} />
@@ -288,13 +306,16 @@ export const Bill: React.FC<{value: string; x: number; y: number; w: number; moo
 export const Card: React.FC<{x: number; y: number; w: number; h?: number; at: number; rot?: number; on?: boolean; label?: string; children?: React.ReactNode; tone?: string; from?: 'bottom' | 'top' | 'left' | 'right'}> = ({x, y, w, h, at, rot = 0, on = true, label, children, tone, from = 'bottom'}) => {
   const f = useCurrentFrame();
   if (f < at) return null;
-  const t = pin(f, at, 14);
+  const s = spring({frame: f - at, fps: 30, config: {damping: 9, mass: 0.7, stiffness: 120}});
+  const t = Math.min(1, s);
+  const k = Math.max(0, s - 1) * 1.6;
   const d = (1 - t) * 900;
   const tr = from === 'bottom' ? `translateY(${d}px)` : from === 'top' ? `translateY(${-d}px)` : from === 'left' ? `translateX(${-d * 1.6}px)` : `translateX(${d * 1.6}px)`;
+  const bg = tone ?? (on ? C.card : C.card2);
   return (
-    <div style={{position: 'absolute', left: x, top: y, width: w, height: h, transform: `${tr} rotate(${rot}deg)`}}>
+    <div style={{position: 'absolute', left: x, top: y, width: w, height: h, transform: `${tr} rotate(${rot}deg) scale(${1 + k}, ${1 - k})`, transformOrigin: 'bottom center', filter: 'drop-shadow(0 22px 22px rgba(29,39,71,0.22))'}}>
       <div style={{position: 'absolute', inset: 0, transform: 'translate(12px, 12px)', background: on ? C.over : C.ink, borderRadius: 18, mixBlendMode: 'multiply'}} />
-      <div style={{position: 'relative', height: h ? '100%' : undefined, boxSizing: 'border-box', background: tone ?? (on ? C.card : C.card2), border: `7px solid ${C.ink}`, borderRadius: 18, padding: '18px 22px 22px'}}>
+      <div style={{position: 'relative', height: h ? '100%' : undefined, boxSizing: 'border-box', background: `linear-gradient(180deg, #FFFDF5 0%, ${bg} 38%, ${bg} 100%)`, boxShadow: 'inset 0 5px 0 rgba(255,255,255,0.75), inset 0 -8px 0 rgba(29,39,71,0.07)', border: `7px solid ${C.ink}`, borderRadius: 18, padding: '18px 22px 22px'}}>
         {label ? <div style={{fontFamily: MONO, fontWeight: 800, fontSize: 22, color: C.ink, marginBottom: 6}}>{label}</div> : null}
         <div style={{position: 'relative'}}>{children}</div>
       </div>
