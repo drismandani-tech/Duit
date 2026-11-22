@@ -36,7 +36,7 @@ const TRACKS: {file: string; gain: number}[] = [
 ];
 const XF = 24;
 
-const ArchiveMusic: React.FC = () => {
+export const ArchiveMusic: React.FC = () => {
   const bounds = [0, ...CHAPTERS.slice(0, TRACKS.length - 1).map((c) => STARTS[c.i]), MONEY_DURATION];
   return (
     <>
