@@ -1,5 +1,5 @@
 import React, {createContext, useContext, useMemo} from 'react';
-import {AbsoluteFill, Audio, Easing, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Sequence, interpolate, random, spring, staticFile, useCurrentFrame} from 'remotion';
 import {loadFont as loadPlayfair} from '@remotion/google-fonts/PlayfairDisplay';
 import {loadFont as loadOld} from '@remotion/google-fonts/OldStandardTT';
 import {loadFont as loadType} from '@remotion/google-fonts/SpecialElite';
@@ -166,9 +166,20 @@ export const Stamp: React.FC<{text: string; at: number; color?: string; r?: numb
   const t = prog(f, at, 7, Easing.out(Easing.cubic));
   const snd = <Sfx at={at + 4} file="stamp" volume={0.5} />;
   if (f < at) return snd;
+  const ink = prog(f, at + 3, 10, Easing.out(Easing.cubic));
+  const jolt = f >= at + 5 && f < at + 11 ? Math.sin((f - at - 5) * 2.2) * (1 - (f - at - 5) / 6) * 0.06 : 0;
   return (
     <>
     {snd}
+    <div style={{position: 'relative', display: 'inline-block', ...(style && (style.position === 'absolute') ? {position: 'absolute', left: style.left, top: style.top, right: style.right, bottom: style.bottom} : {})}}>
+    {f >= at + 3
+      ? Array.from({length: 9}).map((_, i) => {
+          const a = random(`sa${text}${i}`) * Math.PI * 2;
+          const dist = (0.6 + random(`sd${text}${i}`) * 0.5) * size * 2.2 * ink;
+          const sz = 4 + random(`sz${text}${i}`) * size * 0.16;
+          return <div key={i} style={{position: 'absolute', left: '50%', top: '50%', width: sz, height: sz, borderRadius: '50%', background: color, opacity: 0.75 * (1 - prog(f, at + 40, 30)), transform: `translate(${Math.cos(a) * dist - sz / 2}px, ${Math.sin(a) * dist * 0.6 - sz / 2}px)`, mixBlendMode: 'multiply'}} />;
+        })
+      : null}
     <div
       style={{
         fontFamily: DISPLAY,
@@ -178,7 +189,8 @@ export const Stamp: React.FC<{text: string; at: number; color?: string; r?: numb
         border: `${Math.max(4, size / 10)}px double ${color}`,
         padding: `${size * 0.08}px ${size * 0.4}px`,
         letterSpacing: '0.06em',
-        transform: `rotate(${r}deg) scale(${lerp(2.2, 1, t)})`,
+        transform: `rotate(${r}deg) scale(${lerp(2.2, 1, t) + jolt})`,
+        filter: `drop-shadow(0 ${lerp(30, 3, t)}px ${lerp(26, 4, t)}px rgba(60,20,10,${lerp(0.1, 0.25, t)}))`,
         opacity: t * 0.88,
         mixBlendMode: 'multiply',
         whiteSpace: 'nowrap',
@@ -189,6 +201,7 @@ export const Stamp: React.FC<{text: string; at: number; color?: string; r?: numb
       }}
     >
       {text}
+    </div>
     </div>
     </>
   );
@@ -266,12 +279,16 @@ export const At: React.FC<{x: number; y: number; r?: number; s?: number; childre
 /** Drop-in: paper lands on the desk (falls, rotates, settles). */
 export const useDrop = (at: number, from: {x?: number; y?: number; r?: number} = {}) => {
   const f = useCurrentFrame();
-  const t = prog(f, at, 16, out);
+  const sp = f < at ? 0 : spring({frame: f - at, fps: FPS, config: {damping: 13, stiffness: 150, mass: 0.9}});
+  const t = Math.min(1, sp);
+  const sq = Math.max(0, sp - 1); // overshoot = squash on landing
+  const lift = 1 - t;
   return {
     t,
     style: {
       opacity: f < at ? 0 : 1,
-      transform: `translate(${(from.x ?? 0) * (1 - t)}px, ${(from.y ?? -900) * (1 - t)}px) rotate(${(from.r ?? -8) * (1 - t)}deg) scale(${lerp(1.08, 1, t)})`,
+      transform: `translate(${(from.x ?? 0) * (1 - sp)}px, ${(from.y ?? -900) * (1 - sp)}px) rotate(${(from.r ?? -8) * (1 - sp)}deg) scale(${lerp(1.08, 1, t) * (1 + sq * 0.22)}, ${lerp(1.08, 1, t) * (1 - sq * 0.3)})`,
+      filter: lift > 0.02 ? `drop-shadow(${lift * 40}px ${lift * 70 + 10}px ${lift * 40 + 10}px rgba(0,0,0,${0.25 + lift * 0.25}))` : undefined,
     } as React.CSSProperties,
   };
 };

@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile} from 'remotion';
 import {BEATS, HAS_VOICE, MONEY_DURATION, STARTS, VOICE_FILE, beatLength, musicVolume} from '../MoneyVideo';
-import {ArchiveCaptions, BeatWrap, CHAPTER_LEN, ChapterPaper, ChapterTab, Desk, FilmLook, OVERLAP, Trans} from './frame';
+import {ArchiveCaptions, BeatWrap, CHAPTER_LEN, ChapterPaper, Desk, FilmLook, OVERLAP, Trans} from './frame';
 import {BeatCtx, C, TYPE} from './kit';
 import {SCENES} from './scenes';
 
@@ -116,7 +116,6 @@ export const ArchiveVideo: React.FC = () => {
           </Sequence>
         );
       })}
-      <ChapterTab chapters={CHAPTERS.map((c) => ({start: STARTS[c.i], title: c.b.chapter!}))} end={MONEY_DURATION} />
       <FilmLook />
       {HAS_VOICE ? (
         <>

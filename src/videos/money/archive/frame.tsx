@@ -1,5 +1,5 @@
 import React, {useMemo} from 'react';
-import {AbsoluteFill, Easing, interpolate, random, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Easing, interpolate, random, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {createTikTokStyleCaptions} from '@remotion/captions';
 import {CAPTIONS} from '../MoneyVideo';
 import {C, DISPLAY, Grain, Lines, OLD, OLD_I, Sheet, TYPE, cl, ease, lerp, out, prog} from './kit';
@@ -84,8 +84,12 @@ export const BeatWrap: React.FC<{d: number; trans: Trans; seed: number; children
     case 'flip':
       style = {transformOrigin: 'left center', transform: `perspective(2400px) rotateY(${(1 - t) * -95}deg)`, filter: `brightness(${lerp(0.5, 1, t)})`};
       break;
-    case 'drop':
-      style = {transform: `translateY(${(1 - t) * -1150}px) rotate(${(1 - t) * -6}deg)`};
+    case 'drop': {
+      const sp = spring({frame: f, fps: 30, config: {damping: 12, stiffness: 140}});
+      const sq = Math.max(0, sp - 1);
+      style = {transform: `translateY(${(1 - sp) * -1150}px) rotate(${(1 - Math.min(1, sp)) * -6}deg) scale(${1 + sq * 0.25}, ${1 - sq * 0.35})`, transformOrigin: 'center bottom', boxShadow: '0 -30px 90px rgba(0,0,0,0.55)'};
+      break;
+    }
       break;
     case 'whip': {
       const b = Math.sin(t * Math.PI) * 30;
@@ -111,7 +115,9 @@ export const BeatWrap: React.FC<{d: number; trans: Trans; seed: number; children
   return (
     <AbsoluteFill>
       <AbsoluteFill style={style}>
-        <AbsoluteFill style={exitStyle}>{children}</AbsoluteFill>
+        <AbsoluteFill style={exitStyle}>
+          <AbsoluteFill style={{transform: `translate(${Math.sin(f / 80 + seed) * 7}px, ${Math.cos(f / 95 + seed * 1.7) * 5}px) scale(${lerp(1, 1.04, Math.min(1, f / Math.max(1, d)))}) rotate(${Math.sin(f / 120 + seed) * 0.25}deg)`}}>{children}</AbsoluteFill>
+        </AbsoluteFill>
       </AbsoluteFill>
       {over}
     </AbsoluteFill>
