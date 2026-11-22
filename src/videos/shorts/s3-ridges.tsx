@@ -274,7 +274,7 @@ const B7: React.FC<SP> = ({d}) => {
         </div>
       </Center>
       <Center y={250}>
-        <div style={{background: C.paper, padding: '40px 50px', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: 'rotate(-2deg)'}}><Stamp text="WORTH STEALING: NOPE" at={nothing} size={64} r={-5} /></div>
+        <div style={{background: C.paper, padding: '40px 50px', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: 'rotate(-2deg)', opacity: f >= nothing ? 1 : 0}}><Stamp text="WORTH STEALING: NOPE" at={nothing} size={64} r={-5} /></div>
       </Center>
     </AbsoluteFill>
   );
