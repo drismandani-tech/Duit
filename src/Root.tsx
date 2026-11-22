@@ -1,5 +1,5 @@
 import {Composition} from 'remotion';
-import {ShortShred} from './videos/shorts';
+import {ShortMutilated, ShortRidges, ShortShred} from './videos/shorts';
 import {PennyVideo, PENNY_DURATION} from './videos/penny/PennyVideo';
 import {MoneyVideo, MONEY_DURATION} from './videos/money/MoneyVideo';
 import {MoneyPro} from './videos/money/MoneyPro';
@@ -86,6 +86,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleVolMix" component={StyleVolMix} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="MoneyDossier" component={DossierVideo} durationInFrames={MONEY_DURATION} fps={30} width={1920} height={1080} />
       <Composition id="ShortShred" component={ShortShred.Comp} durationInFrames={ShortShred.duration} fps={30} width={1080} height={1920} />
+      <Composition id="ShortMutilated" component={ShortMutilated.Comp} durationInFrames={ShortMutilated.duration} fps={30} width={1080} height={1920} />
+      <Composition id="ShortRidges" component={ShortRidges.Comp} durationInFrames={ShortRidges.duration} fps={30} width={1080} height={1920} />
       </>
   );
 };

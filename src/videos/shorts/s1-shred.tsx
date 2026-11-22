@@ -210,7 +210,7 @@ const B4: React.FC<SP> = ({d}) => {
         <StripBill t={t} w={820} id="s1b4" />
       </Center>
       <Center y={-200}>
-        <Stamp text="UNFIT" at={2} size={150} r={-12} />
+        <div style={{background: C.paper, padding: '40px 50px', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: 'rotate(-2deg)', opacity: prog(f, 0, 4)}}><Stamp text="UNFIT" at={2} size={150} r={-12} /></div>
       </Center>
       <Center y={-640}>
         <Press text="ON THE *SPOT.*" from={spot} size={130} color={C.paper} />
