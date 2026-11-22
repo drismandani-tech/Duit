@@ -24,7 +24,7 @@ import {StyleSketchnote} from './videos/money/styles/Sketchnote';
 import {StyleGilded} from './videos/money/styles/Gilded';
 import {StyleEngraving} from './videos/money/styles/Engraving';
 import {StyleComicHistory} from './videos/money/styles/ComicHistory';
-import {StyleVolPaper, StyleVolPuffy, StyleVolSoft} from './videos/money/volume/Volume';
+import {StyleVolMix, StyleVolPaper, StyleVolPuffy, StyleVolSoft} from './videos/money/volume/Volume';
 import {DossierVideo} from './videos/money/dossier/DossierVideo';
 import {StyleGlassCgi} from './videos/money/styles/GlassCgi';
 import {SAMPLE_LEN} from './videos/money/styles/common';
@@ -82,6 +82,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleVolSoft" component={StyleVolSoft} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleVolPaper" component={StyleVolPaper} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="StyleVolPuffy" component={StyleVolPuffy} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
+      <Composition id="StyleVolMix" component={StyleVolMix} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="MoneyDossier" component={DossierVideo} durationInFrames={MONEY_DURATION} fps={30} width={1920} height={1080} />
     </>
   );

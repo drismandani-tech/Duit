@@ -14,8 +14,16 @@ import {SampleAudio, T, cl, lerp, roll, useCaptionPage} from '../styles/common';
 import {BLACK, C, FAT, HAND, MONO, SLAB} from '../dossier/kit';
 
 type V = 'soft' | 'paper' | 'puffy';
-const VCtx = createContext<V>('soft');
-const useV = () => useContext(VCtx);
+type VM = V | 'mix';
+type Part = 'ground' | 'card' | 'text' | 'bill' | 'num' | 'stamp' | 'icon' | 'mono' | 'wallet' | 'caption';
+/** The combined look: paper-cut sets and cards, puffy toy objects and type, soft shading and bounce on top. */
+const MIX: Record<Part, V> = {ground: 'paper', card: 'paper', text: 'puffy', bill: 'puffy', num: 'puffy', stamp: 'paper', icon: 'puffy', mono: 'soft', wallet: 'puffy', caption: 'soft'};
+const VCtx = createContext<VM>('soft');
+const useV = (part: Part): V => {
+  const v = useContext(VCtx);
+  return v === 'mix' ? MIX[part] : v;
+};
+const useMix = () => useContext(VCtx) === 'mix';
 
 /* ---------------- motion ---------------- */
 
@@ -61,7 +69,7 @@ const shadow = (v: V, d: number) =>
   v === 'soft' ? `drop-shadow(0 ${d}px ${d * 1.4}px rgba(29,39,71,0.32))` : v === 'paper' ? `drop-shadow(${d * 0.35}px ${d}px ${d * 0.5}px rgba(50,30,10,0.45))` : `drop-shadow(0 ${d * 1.2}px ${d * 1.8}px rgba(90,40,60,0.3))`;
 
 const Ground: React.FC = () => {
-  const v = useV();
+  const v = useV('ground');
   const f = useCurrentFrame();
   if (v === 'puffy') {
     return (
@@ -78,9 +86,28 @@ const Ground: React.FC = () => {
       </AbsoluteFill>
     );
   }
+  const mix = useMix();
   if (v === 'paper') {
     return (
-      <AbsoluteFill style={{background: '#E9D7B2'}}>
+      <AbsoluteFill style={{background: mix ? '#F1E2C2' : '#E9D7B2'}}>
+        {mix ? (
+          <Layer depth={0.2}>
+            {[
+              {x: 380, y: 760, r: 560, c: 'rgba(255,197,49,0.45)'},
+              {x: 1600, y: 250, r: 480, c: 'rgba(242,85,127,0.3)'},
+            ].map((b, i) => (
+              <div key={i} style={{position: 'absolute', left: b.x - b.r, top: b.y - b.r, width: b.r * 2, height: b.r * 2, borderRadius: '50%', background: `radial-gradient(circle, ${b.c}, transparent 70%)`}} />
+            ))}
+            <svg width="1920" height="1080" style={{position: 'absolute', inset: 0, mixBlendMode: 'multiply', opacity: 0.3}}>
+              <defs>
+                <pattern id="mdots" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+                  <circle cx="11" cy="11" r="3" fill={C.over} />
+                </pattern>
+              </defs>
+              <rect width="1920" height="1080" fill="url(#mdots)" />
+            </svg>
+          </Layer>
+        ) : null}
         <Layer depth={0.3}>
           {[
             {c: '#F1E2C2', d: 'M-50 700 C300 620 600 760 960 690 C1300 620 1600 740 1980 660 V1140 H-50 Z'},
@@ -134,7 +161,7 @@ const Ground: React.FC = () => {
 
 /** Card / exhibit panel. */
 const Card: React.FC<{w: number; h?: number; children: React.ReactNode; label?: string; tone?: string}> = ({w, h, children, label, tone}) => {
-  const v = useV();
+  const v = useV('card');
   const base: React.CSSProperties = {position: 'relative', width: w, height: h, boxSizing: 'border-box', padding: '20px 26px 24px'};
   const style: React.CSSProperties =
     v === 'soft'
@@ -152,7 +179,7 @@ const Card: React.FC<{w: number; h?: number; children: React.ReactNode; label?: 
 
 /** Big headline, letter by letter. */
 const Headline: React.FC<{text: string; at: number; x: number; y: number; size: number; hi?: string[]; center?: boolean}> = ({text, at, x, y, size, hi = [], center}) => {
-  const v = useV();
+  const v = useV('text');
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const words = text.split(' ');
@@ -188,7 +215,7 @@ const Headline: React.FC<{text: string; at: number; x: number; y: number; size: 
 
 /** Banknote character. */
 const Bill: React.FC<{value: string; w: number; mood?: 'smug' | 'meh' | 'shock' | 'sad' | 'happy'; color?: 'green' | 'pale' | 'gold'; seed?: number}> = ({value, w, mood = 'meh', color = 'green', seed = 0}) => {
-  const v = useV();
+  const v = useV('bill');
   const f = useCurrentFrame();
   const br = useBreath(seed);
   const h = w * 0.46;
@@ -255,7 +282,7 @@ const Bill: React.FC<{value: string; w: number; mood?: 'smug' | 'meh' | 'shock' 
 
 /** Big number. */
 const Num: React.FC<{text: string; size: number; color?: string}> = ({text, size, color = C.hi}) => {
-  const v = useV();
+  const v = useV('num');
   if (v === 'puffy')
     return <div style={{fontFamily: FAT, fontSize: size, lineHeight: 1, backgroundImage: `linear-gradient(180deg, #fff 0%, ${color} 40%, #E08A1E 100%)`, WebkitBackgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 6px 0 #B0601A) drop-shadow(0 4px 0 #B0601A) drop-shadow(0 14px 14px rgba(90,40,30,0.35))'}}>{text}</div>;
   if (v === 'paper')
@@ -265,7 +292,7 @@ const Num: React.FC<{text: string; size: number; color?: string}> = ({text, size
 
 /** Stamp / sticker that lands. */
 const Stamp: React.FC<{text: string; at: number; x: number; y: number; rot?: number; size?: number}> = ({text, at, x, y, rot = -8, size = 64}) => {
-  const v = useV();
+  const v = useV('stamp');
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   if (v === 'paper') {
@@ -312,7 +339,7 @@ const Stamp: React.FC<{text: string; at: number; x: number; y: number; rot?: num
 
 /** Shaded icons in a 200x200 box. */
 const Icon: React.FC<{kind: 'fabric' | 'hourglass' | 'note' | 'penny'}> = ({kind}) => {
-  const v = useV();
+  const v = useV('icon');
   const f = useCurrentFrame();
   const o = v === 'puffy' ? 'none' : C.ink;
   const sw = v === 'puffy' ? 0 : v === 'soft' ? 7 : 3;
@@ -387,7 +414,7 @@ const Icon: React.FC<{kind: 'fabric' | 'hourglass' | 'note' | 'penny'}> = ({kind
 /* ---------------- scenes ---------------- */
 
 const Mono: React.FC<{children: React.ReactNode; size?: number; style?: React.CSSProperties}> = ({children, size = 26, style}) => {
-  const v = useV();
+  const v = useV('mono');
   return <div style={{fontFamily: MONO, fontWeight: 800, fontSize: size, color: v === 'puffy' ? '#9A5B3A' : C.ink, ...style}}>{children}</div>;
 };
 
@@ -440,7 +467,7 @@ const S1: React.FC = () => {
 
 /** A wallet that opens, the $1 peeks out. */
 const S2: React.FC = () => {
-  const v = useV();
+  const v = useV('wallet');
   const f = useCurrentFrame();
   const open = interpolate(f, [20, 46], [0, 1], {...cl, easing: Easing.out(Easing.back(1.6))});
   const peek = interpolate(f, [40, 60], [0, 1], {...cl, easing: Easing.out(Easing.back(2))});
@@ -514,7 +541,7 @@ const ST: React.FC<{i: number}> = ({i}) => {
 };
 
 const Caption: React.FC = () => {
-  const v = useV();
+  const v = useV('caption');
   const {page, ms} = useCaptionPage();
   if (!page) return null;
   const t = interpolate(ms - page.startMs, [0, 220], [0, 1], {...cl, easing: Easing.out(Easing.back(2))});
@@ -544,14 +571,14 @@ const CUTS: {from: number; to: number; trans: Trans; el: React.ReactNode}[] = [
 ];
 const SFX: Record<Trans, string | null> = {flip: 'archive/paper', slide: 'archive/paper', ink: 'archive/whoosh', whip: 'archive/whoosh', drop: 'archive/thud', burn: 'archive/flash', zoom: 'archive/whoosh', none: null};
 
-const VolumeSample: React.FC<{v: V}> = ({v}) => {
+const VolumeSample: React.FC<{v: VM}> = ({v}) => {
   const f = useCurrentFrame();
   // paper: the whole set tilts a little, like a camera over a diorama
-  const tilt = v === 'paper' ? `perspective(2600px) rotateX(${Math.sin(f / 70) * 4 + 7}deg) rotateY(${Math.cos(f / 90) * 5}deg) scale(1.1)` : undefined;
-  const stamps = v === 'paper' ? [] : [T.again, T.gold + 44, T.coin + 44];
+  const tilt = v === 'mix' ? `perspective(2600px) rotateX(${Math.sin(f / 70) * 3 + 5}deg) rotateY(${Math.cos(f / 90) * 4}deg) scale(1.08)` : v === 'paper' ? `perspective(2600px) rotateX(${Math.sin(f / 70) * 4 + 7}deg) rotateY(${Math.cos(f / 90) * 5}deg) scale(1.1)` : undefined;
+  const stamps = v === 'paper' || v === 'mix' ? [] : [T.again, T.gold + 44, T.coin + 44];
   return (
     <VCtx.Provider value={v}>
-      <AbsoluteFill style={{background: v === 'puffy' ? '#FBD9B5' : v === 'paper' ? '#2A211A' : C.paper, overflow: 'hidden'}}>
+      <AbsoluteFill style={{background: v === 'puffy' ? '#FBD9B5' : v === 'paper' || v === 'mix' ? '#2A211A' : C.paper, overflow: 'hidden'}}>
         <svg width="0" height="0" style={{position: 'absolute'}}>
           <filter id="vrough">
             <feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="3" result="n" />
@@ -573,7 +600,7 @@ const VolumeSample: React.FC<{v: V}> = ({v}) => {
             {at: 18, file: 'archive/whoosh', volume: 0.3},
             {at: 36, file: 'archive/whoosh', volume: 0.3},
             ...stamps.map((s) => ({at: s, file: 'archive/stamp', volume: 0.5})),
-            ...(v === 'paper' ? [T.again, T.gold + 44, T.coin + 44].map((s) => ({at: s, file: 'archive/press', volume: 0.5})) : []),
+            ...(v === 'paper' || v === 'mix' ? [T.again, T.gold + 44, T.coin + 44].map((s) => ({at: s, file: 'archive/press', volume: 0.5})) : []),
             ...CUTS.filter((c) => SFX[c.trans]).map((c) => ({at: c.from, file: SFX[c.trans]!, volume: 0.4})),
             {at: T.weird + 40, file: 'pop', volume: 0.4},
           ]}
@@ -586,4 +613,5 @@ const VolumeSample: React.FC<{v: V}> = ({v}) => {
 export const StyleVolSoft: React.FC = () => <VolumeSample v="soft" />;
 export const StyleVolPaper: React.FC = () => <VolumeSample v="paper" />;
 export const StyleVolPuffy: React.FC = () => <VolumeSample v="puffy" />;
+export const StyleVolMix: React.FC = () => <VolumeSample v="mix" />;
 export {HAND};
