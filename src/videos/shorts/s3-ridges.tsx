@@ -61,7 +61,7 @@ const B2: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const q = useCue('quarters', 0.15);
   const h = useCue('half dollars', 0.3);
-  const ninety = useCue('ninety percent', 0.7);
+  const ninety = useCue('90', 0.7);
   const coins = [
     {at: 0, label: '10¢', s: 0.75, x: -340},
     {at: q, label: '25¢', s: 0.95, x: -20},
