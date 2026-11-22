@@ -295,7 +295,7 @@ const B8: React.FC<SP> = ({d}) => {
         <Press text="THE RIDGES *STAYED.*" from={4} size={110} color={C.paper} />
       </Center>
       <Center y={400} r={-4}>
-        <Note text="¯\_(ツ)_/¯" at={16} size={90} color="#FFB199" />
+        <Note text="¯\_(o_o)_/¯" at={16} size={90} color="#FFB199" />
       </Center>
     </AbsoluteFill>
   );
