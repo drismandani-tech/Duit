@@ -1,12 +1,5 @@
 [
   {
-    "text": "\"",
-    "startMs": 100,
-    "endMs": 190,
-    "timestampMs": 100,
-    "confidence": 0.326832
-  },
-  {
     "text": "Your",
     "startMs": 190,
     "endMs": 530,
@@ -35,7 +28,7 @@
     "confidence": 0.971252
   },
   {
-    "text": "!\"",
+    "text": "!",
     "startMs": 2900,
     "endMs": 3020,
     "timestampMs": 2600,
@@ -721,7 +714,7 @@
     "confidence": 0.596551
   },
   {
-    "text": " \"",
+    "text": " ",
     "startMs": 32680,
     "endMs": 33010,
     "timestampMs": 33020,
@@ -805,7 +798,7 @@
     "confidence": 0.998685
   },
   {
-    "text": ".\"",
+    "text": ".",
     "startMs": 36500,
     "endMs": 36900,
     "timestampMs": 36880,

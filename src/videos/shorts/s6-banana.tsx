@@ -136,8 +136,8 @@ const B4: React.FC<SP> = ({d}) => {
         <Press text="IS THAT A *LOT?*" from={0} size={130} color={C.paper} />
       </Center>
       <Center y={150}>
-        <div style={{background: C.paper, padding: '50px 60px', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: 'rotate(-3deg)', opacity: f >= nope ? 1 : 0}}>
-          <Stamp text="NOPE" at={nope} size={200} r={-6} />
+        <div style={{background: C.paper, padding: '50px 60px', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', transform: 'rotate(-3deg)', opacity: f >= nope - 6 ? 1 : 0}}>
+          <Stamp text="NOPE" at={nope - 6} size={200} r={-6} />
         </div>
       </Center>
     </AbsoluteFill>
@@ -204,7 +204,7 @@ const B6: React.FC<SP> = ({d}) => {
             <Lines n={6} w={820} seed="s6b6" />
           </div>
           <div style={{position: 'absolute', left: 0, right: 0, bottom: 120, display: 'flex', justifyContent: 'center'}}>
-            <Stamp text="SAFE TO EAT" at={risk} size={110} r={-8} color={C.green} />
+            <Stamp text="SAFE TO EAT" at={risk} size={84} r={-8} color={C.green} />
           </div>
         </Page>
       </Center>
