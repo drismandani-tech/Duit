@@ -12,3 +12,7 @@ import {SHORT_NEUTRON} from './s5-neutron';
 export const ShortNeutron = makeShort(SHORT_NEUTRON);
 import {SHORT_BANANA} from './s6-banana';
 export const ShortBanana = makeShort(SHORT_BANANA);
+import {SHORT_BANANA_V2, SHORT_NEUTRON_V2, SHORT_VENUS_V2} from './week2-v2';
+export const ShortVenusV2 = makeShort(SHORT_VENUS_V2);
+export const ShortNeutronV2 = makeShort(SHORT_NEUTRON_V2);
+export const ShortBananaV2 = makeShort(SHORT_BANANA_V2);

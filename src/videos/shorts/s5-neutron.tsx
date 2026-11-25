@@ -9,7 +9,7 @@ import captions from './captions/neutron.json';
 const SCI = 'The Science Gazette';
 
 /* 0 · "This sugar cube weighs as much as a mountain." */
-const B0: React.FC<SP> = ({d}) => {
+export const B0: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const mtn = useCue('a mountain', 0.6);
   const m = prog(f, mtn, 14, back);
@@ -35,7 +35,7 @@ const B0: React.FC<SP> = ({d}) => {
 };
 
 /* 1 · "Well, it would, if it were made of neutron star." */
-const B1: React.FC<SP> = ({d}) => {
+export const B1: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const ns = useCue('neutron star', 0.6);
   const g = prog(f, ns, 18);
@@ -61,7 +61,7 @@ const B1: React.FC<SP> = ({d}) => {
 };
 
 /* 2 · "When a giant star runs out of fuel, its core can collapse into a neutron star." */
-const B2: React.FC<SP> = ({d}) => {
+export const B2: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const fuel = useCue('out of fuel', 0.3);
   const col = useCue('collapse', 0.6);
@@ -104,7 +104,7 @@ const B2: React.FC<SP> = ({d}) => {
 };
 
 /* 3 · "Up to two times the mass of our Sun, squeezed into a ball about 12 miles wide. That's the size of a city." */
-const B3: React.FC<SP> = ({d}) => {
+export const B3: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const sq = useCue('squeezed', 0.35);
   const miles = useCue('12 miles', 0.55);
@@ -150,7 +150,7 @@ const B3: React.FC<SP> = ({d}) => {
 };
 
 /* 4 · "It's so dense that one sugar cube of it would weigh about a billion tons on Earth." */
-const B4: React.FC<SP> = ({d}) => {
+export const B4: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const bil = useCue('billion tons', 0.7);
   const n = Math.round(interpolate(f, [6, Math.max(12, bil)], [0, 9], {...cl, easing: Easing.in(Easing.quad)}));
@@ -186,7 +186,7 @@ const B4: React.FC<SP> = ({d}) => {
 };
 
 /* 5 · "And some of them spin like crazy. The fastest known one spins 43,000 times every minute." */
-const B5: React.FC<SP> = ({d}) => {
+export const B5: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const fast = useCue('fastest known', 0.45);
   const speed = interpolate(f, [0, fast, fast + 30], [4, 10, 40], cl);
@@ -215,7 +215,7 @@ const B5: React.FC<SP> = ({d}) => {
 };
 
 /* 6 · "So, one lump or two? Actually, skip it." */
-const B6: React.FC<SP> = ({d}) => {
+export const B6: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const skip = useCue('skip it', 0.7);
   return (
@@ -241,7 +241,7 @@ const B6: React.FC<SP> = ({d}) => {
 };
 
 /* 7 · "Your spoon would never be seen again." */
-const B7: React.FC<SP> = ({d}) => {
+export const B7: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const drop = prog(f, 8, 22, Easing.in(Easing.cubic));
   return (
@@ -271,7 +271,7 @@ const B7: React.FC<SP> = ({d}) => {
 };
 
 /* 8 · "Follow for more weird science." */
-const B8: React.FC<SP> = ({d}) => {
+export const B8: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const s = usePush(d, 1, 1.05);
   return (

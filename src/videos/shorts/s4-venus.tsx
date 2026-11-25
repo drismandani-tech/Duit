@@ -9,7 +9,7 @@ import captions from './captions/venus.json';
 const SCI = 'The Science Gazette';
 
 /* 0 · "On Venus, a day is longer than a year. And no, that's not a typo." */
-const B0: React.FC<SP> = ({d}) => {
+export const B0: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const typo = useCue('not a typo', 0.75);
   const s = usePush(d, 1.04, 1.1);
@@ -37,7 +37,7 @@ const B0: React.FC<SP> = ({d}) => {
 };
 
 /* 1 · "Venus takes 225 Earth days to go around the Sun. That's one Venus year." */
-const B1: React.FC<SP> = ({d}) => {
+export const B1: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const yearAt = useCue('one venus year', 0.75);
   const lap = prog(f, 4, Math.max(30, yearAt - 4), Easing.inOut(Easing.cubic));
@@ -74,7 +74,7 @@ const B1: React.FC<SP> = ({d}) => {
 };
 
 /* 2 · "But it spins so slowly that one full turn takes 243 Earth days." */
-const B2: React.FC<SP> = ({d}) => {
+export const B2: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const slow = useCue('so slowly', 0.25);
   const turn = useCue('one full turn', 0.55);
@@ -107,7 +107,7 @@ const B2: React.FC<SP> = ({d}) => {
 };
 
 /* 3 · "So one spin takes longer than one whole year." */
-const B3: React.FC<SP> = ({d}) => {
+export const B3: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const g = prog(f, 4, 26, out);
   const win = Math.min(d - 10, 34);
@@ -142,7 +142,7 @@ const B3: React.FC<SP> = ({d}) => {
 };
 
 /* 4 · "And it gets weirder. Venus spins backwards, so the Sun rises in the west and sets in the east." */
-const B4: React.FC<SP> = ({d}) => {
+export const B4: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const back1 = useCue('spins backwards', 0.25);
   const rise = useCue('rises in the west', 0.45);
@@ -179,7 +179,7 @@ const B4: React.FC<SP> = ({d}) => {
 };
 
 /* 5 · "Thanks to that backwards spin, sunrise to sunrise takes about 117 Earth days." */
-const B5: React.FC<SP> = ({d}) => {
+export const B5: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const num = useCue('117', 0.6);
   const flips = Math.floor(interpolate(f, [4, Math.max(10, num)], [0, 12], cl));
@@ -209,7 +209,7 @@ const B5: React.FC<SP> = ({d}) => {
 };
 
 /* 6 · "So a single Monday would last almost four months." */
-const B6: React.FC<SP> = ({d}) => {
+export const B6: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const four = useCue('four months', 0.6);
   const months = ['JAN', 'FEB', 'MAR', 'APR'];
@@ -242,7 +242,7 @@ const B6: React.FC<SP> = ({d}) => {
 };
 
 /* 7 · "Oh, and it's the hottest planet in the solar system. Hot enough to melt lead." */
-const B7: React.FC<SP> = ({d}) => {
+export const B7: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const melt = useCue('melt lead', 0.7);
   const heat = prog(f, 0, Math.max(20, melt - 4), Easing.out(Easing.cubic));
@@ -273,7 +273,7 @@ const B7: React.FC<SP> = ({d}) => {
 };
 
 /* 8 · "Long Mondays, and no air conditioning. Hard pass." */
-const B8: React.FC<SP> = ({d}) => {
+export const B8: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const pass = useCue('hard pass', 0.75);
   const ac = useCue('no air conditioning', 0.4);
@@ -303,7 +303,7 @@ const B8: React.FC<SP> = ({d}) => {
 };
 
 /* 9 · "Follow for more weird science." */
-const B9: React.FC<SP> = ({d}) => {
+export const B9: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const s = usePush(d, 1, 1.05);
   return (

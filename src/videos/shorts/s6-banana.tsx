@@ -9,7 +9,7 @@ import captions from './captions/banana.json';
 const SCI = 'The Science Gazette';
 
 /* 0 · "Your banana is radioactive." */
-const B0: React.FC<SP> = ({d}) => {
+export const B0: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const rad = useCue('radioactive', 0.6);
   const s = usePush(d, 1.04, 1.1);
@@ -41,7 +41,7 @@ const B0: React.FC<SP> = ({d}) => {
 };
 
 /* 1 · "Like, actually radioactive." */
-const B1: React.FC<SP> = ({d}) => {
+export const B1: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const v = 0.35 + Math.abs(Math.sin(f / 2.7)) * 0.3 + random(`gg${f}`) * 0.1;
   return (
@@ -61,7 +61,7 @@ const B1: React.FC<SP> = ({d}) => {
 };
 
 /* 2 · "Bananas are packed with potassium, and a tiny fraction of all potassium is naturally radioactive." */
-const B2: React.FC<SP> = ({d}) => {
+export const B2: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const frac = useCue('tiny fraction', 0.5);
   const nat = useCue('naturally radioactive', 0.8);
@@ -100,7 +100,7 @@ const B2: React.FC<SP> = ({d}) => {
 };
 
 /* 3 · "So every banana gives you a little dose of radiation. About 0.1 microsieverts." */
-const B3: React.FC<SP> = ({d}) => {
+export const B3: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const micro = useCue('microsieverts', 0.7);
   return (
@@ -126,7 +126,7 @@ const B3: React.FC<SP> = ({d}) => {
 };
 
 /* 4 · "Is that a lot? Nope." */
-const B4: React.FC<SP> = ({d}) => {
+export const B4: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const nope = useCue('nope', 0.6);
   return (
@@ -146,7 +146,7 @@ const B4: React.FC<SP> = ({d}) => {
 
 /* 5 · "According to the EPA, you'd have to eat about 100 bananas to match the natural radiation
        you already get from your surroundings in a single day." */
-const B5: React.FC<SP> = ({d}) => {
+export const B5: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const hundred = useCue('100 bananas', 0.3);
   const day = useCue('single day', 0.85);
@@ -184,7 +184,7 @@ const B5: React.FC<SP> = ({d}) => {
 };
 
 /* 6 · "And the EPA says foods like this pose no radiation risk at all." */
-const B6: React.FC<SP> = ({d}) => {
+export const B6: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const risk = useCue('no radiation risk', 0.6);
   const s = usePush(d, 1, 1.05);
@@ -213,7 +213,7 @@ const B6: React.FC<SP> = ({d}) => {
 };
 
 /* 7 · "So keep eating bananas. The only truly dangerous part is the peel on the floor." */
-const B7: React.FC<SP> = ({d}) => {
+export const B7: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const peel = useCue('peel on the floor', 0.6);
   const slip = prog(f, peel + 4, 14, Easing.in(Easing.quad));
@@ -245,7 +245,7 @@ const B7: React.FC<SP> = ({d}) => {
 };
 
 /* 8 · "Follow for more weird science." */
-const B8: React.FC<SP> = ({d}) => {
+export const B8: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const s = usePush(d, 1, 1.05);
   return (

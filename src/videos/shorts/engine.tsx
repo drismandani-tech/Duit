@@ -25,6 +25,8 @@ export type ShortDef = {
   captions: Caption[];
   beats: Beat[];
   music: {file: string; gain: number; startSec?: number};
+  /** Hide the running subtitles during beat 0 (the hook headline already shows the words). */
+  hookOwnsText?: boolean;
 };
 
 /* ---------------- timing ---------------- */
@@ -309,7 +311,13 @@ export const makeShort = (def: ShortDef) => {
           );
         })}
         <VFilmLook />
-        <VCaptions captions={caps} />
+        {def.hookOwnsText ? (
+          <Sequence from={T.starts[1]} layout="none">
+            <VCaptions captions={caps.map((c) => ({...c, startMs: c.startMs - (T.starts[1] / FPS) * 1000, endMs: c.endMs - (T.starts[1] / FPS) * 1000}))} />
+          </Sequence>
+        ) : (
+          <VCaptions captions={caps} />
+        )}
         {hasVoice ? <Audio src={staticFile(def.voice)} /> : null}
         <Audio src={staticFile(`music/${def.music.file}.mp3`)} startFrom={Math.round((def.music.startSec ?? 0) * FPS)} loop volume={musicVolume} />
       </AbsoluteFill>
