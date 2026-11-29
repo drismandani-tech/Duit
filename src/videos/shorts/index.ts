@@ -22,3 +22,7 @@ export const ShortNeutronLoop = makeShort(SHORT_NEUTRON_LOOP);
 export const ShortBananaLoop = makeShort(SHORT_BANANA_LOOP);
 import {SHORT_VENUS_V5} from './s4-venus-v5';
 export const ShortVenusV5 = makeShort(SHORT_VENUS_V5);
+import {SHORT_NEUTRON_V5} from './s5-neutron-v5';
+export const ShortNeutronV5 = makeShort(SHORT_NEUTRON_V5);
+import {SHORT_BANANA_V5} from './s6-banana-v5';
+export const ShortBananaV5 = makeShort(SHORT_BANANA_V5);

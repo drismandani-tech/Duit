@@ -18,12 +18,12 @@ import venusCaps from './captions/venus.json';
 import v5 from './venus-v5.json';
 
 const W = 1080;
-const SAFE = Math.round(W * 0.08); // 86 px each side
+export const SAFE = Math.round(W * 0.08); // 86 px each side
 
 /* ---------------- shared pieces ---------------- */
 
 /** Title inside the safe area. `*word*` = red on a cream chip so it reads on any background. */
-const Title: React.FC<{text: string; size: number; color?: string; top?: number; delay?: number}> = ({text, size, color = C.paper, top = 130, delay = 0}) => {
+export const Title: React.FC<{text: string; size: number; color?: string; top?: number; delay?: number}> = ({text, size, color = C.paper, top = 130, delay = 0}) => {
   const f = useCurrentFrame();
   const words = text.split(' ');
   return (
@@ -50,14 +50,14 @@ const Title: React.FC<{text: string; size: number; color?: string; top?: number;
 };
 
 /** Slow camera drift + push, so nothing is ever perfectly still. */
-const Cam: React.FC<{d: number; from?: number; to?: number; drift?: number; children: React.ReactNode}> = ({d, from = 1, to = 1.07, drift = 14, children}) => {
+export const Cam: React.FC<{d: number; from?: number; to?: number; drift?: number; children: React.ReactNode}> = ({d, from = 1, to = 1.07, drift = 14, children}) => {
   const f = useCurrentFrame();
   const s = interpolate(f, [0, d + 12], [from, to], cl);
   return <AbsoluteFill style={{transform: `scale(${s}) translate(${Math.sin(f / 40) * drift}px, ${Math.cos(f / 52) * drift * 0.6}px)`}}>{children}</AbsoluteFill>;
 };
 
 /** Dark-blue paper with tiny twinkling stars. */
-const SpaceBG: React.FC = () => {
+export const SpaceBG: React.FC = () => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{background: 'radial-gradient(ellipse 90% 70% at 50% 45%, #1F3557 0%, #142640 55%, #0B1628 100%)'}}>
@@ -77,7 +77,7 @@ const SpaceBG: React.FC = () => {
 };
 
 /** Earth, drawn in the same hand-inked style as Venus. `spin` scrolls the continents. */
-const Earth: React.FC<{s?: number; spin?: number; face?: 'happy' | 'party'}> = ({s = 1, spin = 0, face = 'happy'}) => {
+export const Earth: React.FC<{s?: number; spin?: number; face?: 'happy' | 'party'}> = ({s = 1, spin = 0, face = 'happy'}) => {
   const id = `ea${Math.round(s * 100)}`;
   const off = ((spin % 300) + 300) % 300;
   const land = (x: number) => (
@@ -115,7 +115,7 @@ const Earth: React.FC<{s?: number; spin?: number; face?: 'happy' | 'party'}> = (
 };
 
 /** Striped party hat with a pom-pom. */
-const PartyHat: React.FC<{s?: number}> = ({s = 1}) => (
+export const PartyHat: React.FC<{s?: number}> = ({s = 1}) => (
   <svg width={140 * s} height={170 * s} viewBox="0 0 140 170" style={{overflow: 'visible'}}>
     <path d="M70 10 L 125 160 L 15 160 Z" fill={C.red} stroke={C.ink} strokeWidth="6" strokeLinejoin="round" />
     {[0, 1, 2].map((i) => (
@@ -126,7 +126,7 @@ const PartyHat: React.FC<{s?: number}> = ({s = 1}) => (
 );
 
 /** Small confetti burst from `at`. */
-const Confetti: React.FC<{at: number; x: number; y: number}> = ({at, x, y}) => {
+export const Confetti: React.FC<{at: number; x: number; y: number}> = ({at, x, y}) => {
   const f = useCurrentFrame();
   if (f < at) return null;
   const t = f - at;
@@ -144,7 +144,7 @@ const Confetti: React.FC<{at: number; x: number; y: number}> = ({at, x, y}) => {
 };
 
 /** Desk calendar stuck on one day, pages tearing off. */
-const DeskCal: React.FC<{s?: number; label?: string; every?: number; start?: number}> = ({s = 1, label = 'MONDAY', every = 8, start = 1}) => {
+export const DeskCal: React.FC<{s?: number; label?: string; every?: number; start?: number}> = ({s = 1, label = 'MONDAY', every = 8, start = 1}) => {
   const f = useCurrentFrame();
   const k = (f % every) / every;
   const n = start + Math.floor(f / every);
@@ -164,14 +164,14 @@ const DeskCal: React.FC<{s?: number; label?: string; every?: number; start?: num
   );
 };
 
-const Card: React.FC<{big: string; small: string; color?: string; size?: number; r?: number}> = ({big, small, color = C.red, size = 96, r = -2}) => (
+export const Card: React.FC<{big: string; small: string; color?: string; size?: number; r?: number}> = ({big, small, color = C.red, size = 96, r = -2}) => (
   <div style={{background: C.paper, border: `5px solid ${C.ink}`, padding: '10px 28px 14px', textAlign: 'center', boxShadow: '0 16px 34px rgba(0,0,0,0.6)', transform: `rotate(${r}deg)`}}>
     <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: size, color, lineHeight: 1}}>{big}</div>
     <div style={{fontFamily: TYPE, fontSize: 28, color: C.faded, letterSpacing: '0.1em'}}>{small}</div>
   </div>
 );
 
-const pop = (f: number, at: number) => (f >= at ? lerp(1.5, 1, prog(f, at, 9, back)) : 0);
+export const pop = (f: number, at: number) => (f >= at ? lerp(1.5, 1, prog(f, at, 9, back)) : 0);
 
 /* ---------------- scenes ---------------- */
 

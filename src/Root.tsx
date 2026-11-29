@@ -1,6 +1,6 @@
 import {Composition, Still} from 'remotion';
 import {CoverV2} from './videos/shorts/week2-v2';
-import {ShortVenusV5, ShortBananaLoop, ShortNeutronLoop, ShortVenusLoop, ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
+import {ShortVenusV5, ShortNeutronV5, ShortBananaV5, ShortBananaLoop, ShortNeutronLoop, ShortVenusLoop, ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
 import {PennyVideo, PENNY_DURATION} from './videos/penny/PennyVideo';
 import {MoneyVideo, MONEY_DURATION} from './videos/money/MoneyVideo';
 import {MoneyPro} from './videos/money/MoneyPro';
@@ -97,6 +97,8 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CoverVenusV2" component={CoverV2} defaultProps={{id: 'venus' as const}} width={1080} height={1920} />
       <Still id="CoverNeutronV2" component={CoverV2} defaultProps={{id: 'neutron' as const}} width={1080} height={1920} />
       <Still id="CoverBananaV2" component={CoverV2} defaultProps={{id: 'banana' as const}} width={1080} height={1920} />
+      <Composition id="ShortNeutronV5" component={ShortNeutronV5.Comp} durationInFrames={ShortNeutronV5.duration} fps={30} width={1080} height={1920} />
+      <Composition id="ShortBananaV5" component={ShortBananaV5.Comp} durationInFrames={ShortBananaV5.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortVenusV5" component={ShortVenusV5.Comp} durationInFrames={ShortVenusV5.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortVenusLoop" component={ShortVenusLoop.Comp} durationInFrames={ShortVenusLoop.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortNeutronLoop" component={ShortNeutronLoop.Comp} durationInFrames={ShortNeutronLoop.duration} fps={30} width={1080} height={1920} />
