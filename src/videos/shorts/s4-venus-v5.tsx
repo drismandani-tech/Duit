@@ -468,7 +468,7 @@ const head = cutCaptions(venusCaps, keeps.slice(0, 3));
 const headMs = keeps.slice(0, 3).reduce((a, [x, y]) => a + (y - x), 0);
 const lineWords = v5.line.split(' ');
 const per = (v5.lineMs - 300) / lineWords.length;
-const line: Caption[] = lineWords.map((w, i) => ({text: ` ${w}`, startMs: headMs + 150 + i * per, endMs: headMs + 150 + (i + 1) * per, timestampMs: headMs + 150 + i * per, confidence: 1}));
+const line: Caption[] = lineWords.map((w, i) => ({text: ` ${w}`, startMs: headMs + 60 + i * per, endMs: headMs + 60 + (i + 1) * per, timestampMs: headMs + 60 + i * per, confidence: 1}));
 const tail = cutCaptions(venusCaps, keeps.slice(3)).map((c) => ({...c, startMs: c.startMs + headMs + v5.lineMs, endMs: c.endMs + headMs + v5.lineMs, timestampMs: (c.timestampMs ?? c.startMs) + headMs + v5.lineMs}));
 
 
