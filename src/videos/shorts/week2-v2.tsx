@@ -24,6 +24,26 @@ const Tag: React.FC<{big: string; small: string; color: string; size: number}> =
   </div>
 );
 
+
+/** Desk calendar stuck on MONDAY, pages tearing off fast (everyday anchor for Venus). */
+const DeskCal: React.FC<{s?: number}> = ({s = 1}) => {
+  const f = useCurrentFrame();
+  const k = (f % 8) / 8;
+  const page = (n: number, extra: React.CSSProperties = {}) => (
+    <div style={{position: 'absolute', inset: 0, background: C.paper, border: `5px solid ${C.ink}`, display: 'flex', flexDirection: 'column', alignItems: 'center', ...extra}}>
+      <div style={{width: '100%', background: C.red, color: C.paper, fontFamily: TYPE, fontSize: 34, textAlign: 'center', padding: '6px 0', letterSpacing: '0.12em'}}>MONDAY</div>
+      <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 120, color: C.ink, lineHeight: 1.1}}>{n}</div>
+    </div>
+  );
+  const n = 1 + Math.floor(f / 8);
+  return (
+    <div style={{position: 'relative', width: 230 * s, height: 220 * s, transform: `scale(${s}) rotate(8deg)`, transformOrigin: 'top left', filter: 'drop-shadow(0 14px 22px rgba(0,0,0,0.6))'}}>
+      {page(n + 1)}
+      {page(n, {transformOrigin: 'top center', transform: `translateY(${-k * 260}px) rotate(${k * -14}deg)`, opacity: k > 0.8 ? (1 - k) * 5 : 1})}
+    </div>
+  );
+};
+
 /* Venus hook · "On Venus, a day is longer than a year." */
 const VenusHook: React.FC<SP> = () => {
   const f = useCurrentFrame();
@@ -37,11 +57,12 @@ const VenusHook: React.FC<SP> = () => {
           <Venus s={2} spin={-f * 1.2} face="hot" />
         </div>
       </Center>
+
       <Center y={560}>
         <div style={{display: 'flex', alignItems: 'center', gap: 26}}>
-          <Tag big="1 DAY" small="ON VENUS" color={C.red} size={96} />
-          <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 150, color: C.paper, transform: `scale(${gt})`, textShadow: '0 8px 24px rgba(0,0,0,0.7)'}}>&gt;</div>
-          <Tag big="1 YEAR" small="ON VENUS" color={C.ink} size={72} />
+          <DeskCal s={1.1} />
+          <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 130, color: C.paper, transform: `scale(${gt})`, textShadow: '0 8px 24px rgba(0,0,0,0.7)'}}>=</div>
+          <Tag big="4 MONTHS" small="ONE MONDAY ON VENUS" color={C.red} size={84} />
         </div>
       </Center>
     </HookZoom>
@@ -69,7 +90,7 @@ const BananaHook: React.FC<SP> = () => {
   const v = 0.55 + Math.abs(Math.sin(f / 2.3)) * 0.3 + random(`bh${f}`) * 0.12;
   const pulse = 1 + Math.abs(Math.sin(f / 4)) * 0.08;
   return (
-    <HookZoom headline={<HookHeadline kicker="BREAKING" text="YOUR BANANA IS *RADIOACTIVE*" size={128} />}>
+    <HookZoom headline={<HookHeadline kicker="YES, THE ONE IN YOUR KITCHEN" text="YOUR BANANA IS *RADIOACTIVE*" size={128} />}>
       <VDesk tone="#1E1A0A" />
       <Burst color="rgba(242,207,74,0.16)" />
       <Center y={220}>
@@ -139,4 +160,23 @@ export const SHORT_BANANA_V2: ShortDef = {
     {anchor: 'so keep eating', C: B.B7, trans: 'slide', sfx: [{at: 40, file: 'thud', volume: 0.45}]},
     {anchor: 'follow for more', C: B.B8, trans: 'rise'},
   ],
+};
+
+/* ---------- Facebook covers: text kept in the centre so 4:5 / 1:1 crops still show it ---------- */
+const COVERS = {
+  venus: {tone: '#2A170C', burst: 'rgba(255,170,90,0.16)', kicker: 'ONE MONDAY ≈ 4 MONTHS', text: 'A *DAY* ON VENUS IS LONGER THAN A *YEAR*', size: 112, art: <Venus s={2} face="hot" />},
+  neutron: {tone: '#120E14', burst: 'rgba(140,200,255,0.12)', kicker: 'ONE SUGAR CUBE...', text: 'WEIGHS AS MUCH AS A *MOUNTAIN*', size: 120, art: <div style={{display: 'flex', alignItems: 'flex-end', gap: 40}}><SugarCube s={1.5} glow={0.7} /><div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 130, color: C.paper}}>=</div><Mountain w={460} /></div>},
+  banana: {tone: '#1E1A0A', burst: 'rgba(242,207,74,0.16)', kicker: 'YES, THE ONE IN YOUR KITCHEN', text: 'YOUR BANANA IS *RADIOACTIVE*', size: 128, art: <div style={{position: 'relative'}}><Banana s={2.1} /><div style={{position: 'absolute', right: -70, top: -50}}><Trefoil s={0.7} /></div></div>},
+};
+
+export const CoverV2: React.FC<{id: keyof typeof COVERS}> = ({id}) => {
+  const c = COVERS[id];
+  return (
+    <AbsoluteFill>
+      <VDesk tone={c.tone} />
+      <Burst color={c.burst} />
+      <div style={{position: 'absolute', top: 1180, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>{c.art}</div>
+      <HookHeadline kicker={c.kicker} text={c.text} size={c.size} y={470} />
+    </AbsoluteFill>
+  );
 };

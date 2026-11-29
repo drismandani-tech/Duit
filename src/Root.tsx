@@ -1,4 +1,5 @@
-import {Composition} from 'remotion';
+import {Composition, Still} from 'remotion';
+import {CoverV2} from './videos/shorts/week2-v2';
 import {ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
 import {PennyVideo, PENNY_DURATION} from './videos/penny/PennyVideo';
 import {MoneyVideo, MONEY_DURATION} from './videos/money/MoneyVideo';
@@ -93,6 +94,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ShortBanana" component={ShortBanana.Comp} durationInFrames={ShortBanana.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortVenusV2" component={ShortVenusV2.Comp} durationInFrames={ShortVenusV2.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortNeutronV2" component={ShortNeutronV2.Comp} durationInFrames={ShortNeutronV2.duration} fps={30} width={1080} height={1920} />
+      <Still id="CoverVenusV2" component={CoverV2} defaultProps={{id: 'venus' as const}} width={1080} height={1920} />
+      <Still id="CoverNeutronV2" component={CoverV2} defaultProps={{id: 'neutron' as const}} width={1080} height={1920} />
+      <Still id="CoverBananaV2" component={CoverV2} defaultProps={{id: 'banana' as const}} width={1080} height={1920} />
       <Composition id="ShortBananaV2" component={ShortBananaV2.Comp} durationInFrames={ShortBananaV2.duration} fps={30} width={1080} height={1920} />
       </>
   );
