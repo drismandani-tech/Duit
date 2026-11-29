@@ -4,7 +4,7 @@
  * Before the voiceover exists, timing is estimated from the script (words per second).
  */
 import React, {createContext, useContext, useMemo} from 'react';
-import {AbsoluteFill, Audio, Easing, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Freeze, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
 import type {Caption} from '@remotion/captions';
 import {createTikTokStyleCaptions} from '@remotion/captions';
 import {BeatCtx, C, DISPLAY, Grain, OLD, Sheet, cl, ease, lerp, prog} from '../money/archive/kit';
@@ -27,7 +27,11 @@ export type ShortDef = {
   music: {file: string; gain: number; startSec?: number};
   /** Hide the running subtitles during beat 0 (the hook headline already shows the words). */
   hookOwnsText?: boolean;
+  /** Seamless loop: no outro tail, music does not fade out, last frames cut back to beat 0's first frame. */
+  loop?: boolean;
 };
+
+export const LOOP_TAIL = 12;
 
 /* ---------------- timing ---------------- */
 const norm = (t: string) => t.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -66,7 +70,7 @@ export const timingOf = (def: ShortDef) => {
     from = idx + 1;
   }
   const endMs = def.captions.length ? Math.max(...def.captions.map((c) => c.endMs)) : words[words.length - 1].ms + 600;
-  const duration = Math.round((endMs / 1000) * FPS) + 45;
+  const duration = Math.round((endMs / 1000) * FPS) + (def.loop ? LOOP_TAIL + 6 : 45);
   return {words, starts, duration, len: (i: number) => (starts[i + 1] ?? duration) - starts[i]};
 };
 
@@ -280,7 +284,7 @@ export const makeShort = (def: ShortDef) => {
       if (d < dist) dist = d;
     }
     const duck = interpolate(dist, [0, 350], [0.11, 0.24], cl);
-    const fade = interpolate(f, [0, 6, T.duration - 40, T.duration - 1], [0, 1, 1, 0], cl);
+    const fade = def.loop ? interpolate(f, [0, 3, T.duration - 5, T.duration - 1], [0.4, 1, 1, 0.4], cl) : interpolate(f, [0, 6, T.duration - 40, T.duration - 1], [0, 1, 1, 0], cl);
     return duck * fade * def.music.gain;
   };
   const Comp: React.FC = () => (
@@ -310,7 +314,19 @@ export const makeShort = (def: ShortDef) => {
             </Sequence>
           );
         })}
+        {def.loop ? (
+          <Sequence from={T.duration - LOOP_TAIL} durationInFrames={LOOP_TAIL} name="loop back to hook">
+            <BeatCtx.Provider value={{start: 0, d: T.len(0)}}>
+              <VBeatWrap d={LOOP_TAIL + 99} trans="zoom" seed={3}>
+                <Freeze frame={0}>
+                  {React.createElement(def.beats[0].C, {d: T.len(0)})}
+                </Freeze>
+              </VBeatWrap>
+            </BeatCtx.Provider>
+          </Sequence>
+        ) : null}
         <VFilmLook />
+        <Sequence durationInFrames={def.loop ? T.duration - LOOP_TAIL : T.duration} layout="none">
         {def.hookOwnsText ? (
           <Sequence from={T.starts[1]} layout="none">
             <VCaptions captions={caps.map((c) => ({...c, startMs: c.startMs - (T.starts[1] / FPS) * 1000, endMs: c.endMs - (T.starts[1] / FPS) * 1000}))} />
@@ -318,6 +334,7 @@ export const makeShort = (def: ShortDef) => {
         ) : (
           <VCaptions captions={caps} />
         )}
+        </Sequence>
         {hasVoice ? <Audio src={staticFile(def.voice)} /> : null}
         <Audio src={staticFile(`music/${def.music.file}.mp3`)} startFrom={Math.round((def.music.startSec ?? 0) * FPS)} loop volume={musicVolume} />
       </AbsoluteFill>

@@ -16,3 +16,7 @@ import {SHORT_BANANA_V2, SHORT_NEUTRON_V2, SHORT_VENUS_V2} from './week2-v2';
 export const ShortVenusV2 = makeShort(SHORT_VENUS_V2);
 export const ShortNeutronV2 = makeShort(SHORT_NEUTRON_V2);
 export const ShortBananaV2 = makeShort(SHORT_BANANA_V2);
+import {SHORT_BANANA_LOOP, SHORT_NEUTRON_LOOP, SHORT_VENUS_LOOP} from './week2-v2';
+export const ShortVenusLoop = makeShort(SHORT_VENUS_LOOP);
+export const ShortNeutronLoop = makeShort(SHORT_NEUTRON_LOOP);
+export const ShortBananaLoop = makeShort(SHORT_BANANA_LOOP);

@@ -180,3 +180,16 @@ export const CoverV2: React.FC<{id: keyof typeof COVERS}> = ({id}) => {
     </AbsoluteFill>
   );
 };
+
+/* ---------- v4: seamless loops (no "follow" outro, last line flows into the hook) ---------- */
+const loopOf = (def: ShortDef, key: string, caps: typeof venusCaps): ShortDef => ({
+  ...def,
+  id: key,
+  voice: `shorts/${key}-voice.mp3`,
+  captions: cutCaptions(caps, (cuts as unknown as Record<string, [number, number][]>)[key]),
+  loop: true,
+  beats: def.beats.filter((b) => b.anchor !== 'follow for more'),
+});
+export const SHORT_VENUS_LOOP = loopOf(SHORT_VENUS_V2, 'venus-loop', venusCaps);
+export const SHORT_NEUTRON_LOOP = loopOf(SHORT_NEUTRON_V2, 'neutron-loop', neutronCaps);
+export const SHORT_BANANA_LOOP = loopOf(SHORT_BANANA_V2, 'banana-loop', bananaCaps);
