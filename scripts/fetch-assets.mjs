@@ -12,7 +12,10 @@ const ok = (lic) => /public domain|^pd|cc0|cc[- ]by(-sa)?[- ]?\d|^cc by/i.test(l
 const strip = (h = '') => h.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
 const credits = fs.existsSync(path.join(outDir, 'credits.json')) ? JSON.parse(fs.readFileSync(path.join(outDir, 'credits.json'), 'utf8')) : {};
 
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 for (const [key, q] of Object.entries(queries)) {
+  if (Object.keys(credits).some((k) => k.startsWith(`${key}-`))) continue;
+  await sleep(3000);
   const url = `https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch=${encodeURIComponent(q + ' filetype:bitmap')}&prop=imageinfo&iiprop=url|extmetadata|mime&iiurlwidth=${width}`;
   let pages = [];
   try {
@@ -33,9 +36,13 @@ for (const [key, q] of Object.entries(queries)) {
     if (!ok(lic)) continue;
     const ext = ii.mime.includes('png') ? 'png' : 'jpg';
     const name = `${key}-${n + 1}.${ext}`;
+    await sleep(1500);
     try {
       const img = await fetch(ii.thumburl ?? ii.url, {headers: {'User-Agent': UA}});
-      if (!img.ok) continue;
+      if (!img.ok) {
+        console.log(`! ${name}: HTTP ${img.status}`);
+        continue;
+      }
       fs.writeFileSync(path.join(outDir, name), Buffer.from(await img.arrayBuffer()));
     } catch {
       continue;
