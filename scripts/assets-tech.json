@@ -1,0 +1,33 @@
+{
+  "perQuery": 4,
+  "width": 1280,
+  "queries": {
+    "dwingeloo": "Dwingeloo radio telescope",
+    "westerbork": "Westerbork Synthesis Radio Telescope",
+    "parkes": "Parkes radio telescope",
+    "blackhole": "black hole artist impression NASA",
+    "csiro": "CSIRO radiophysics laboratory",
+    "router": "wireless router antennas",
+    "jelling": "Jelling stone Harald Bluetooth",
+    "jellingrunes": "Jelling runestone runes inscription close",
+    "vikinghelmet": "Gjermundbu helmet",
+    "earbuds": "wireless earbuds charging case",
+    "magnetron": "cavity magnetron",
+    "radar": "SCR-584 radar",
+    "radarange": "Radarange microwave oven",
+    "amana": "Amana Radarange countertop microwave",
+    "candybar": "chocolate bar wrapper",
+    "popcorn": "popcorn popping kernels",
+    "bubblewrap": "bubble wrap",
+    "showercurtain": "shower curtain plastic",
+    "greenhouse": "greenhouse glass vintage photograph",
+    "ibm1401": "IBM 1401",
+    "engelbartmouse": "Engelbart mouse prototype",
+    "engelbart": "Douglas Engelbart 1968",
+    "superglue": "cyanoacrylate super glue tube",
+    "sabre": "F-86 Sabre canopy",
+    "vietnammedic": "Vietnam War medic wounded soldier",
+    "kodak": "Tennessee Eastman Kingsport",
+    "riflescope": "M1903 Springfield sniper scope"
+  }
+}

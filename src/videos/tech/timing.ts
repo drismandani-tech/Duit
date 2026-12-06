@@ -19,7 +19,7 @@ export const BEATS: Beat[] = [
   {anchor: 'see that'},
   {anchor: 'they never found'},
   {anchor: 'in the next few'},
-  {anchor: 'australia the', chapter: 'The black hole hunt behind Wi-Fi'},
+  {anchor: 'the 1970s an', chapter: 'The black hole hunt behind Wi-Fi'},
   {anchor: 'the problem those'},
   {anchor: 'the result zero'},
   {anchor: 'fast forward to'},

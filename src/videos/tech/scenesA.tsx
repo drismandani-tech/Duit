@@ -198,7 +198,7 @@ export const W1: React.FC<SP> = ({d}) => {
         </At>
         <At x={-560} y={-260}>
           <div style={{background: C.paper, padding: '10px 26px', fontFamily: TYPE, fontSize: 40, color: C.ink, transform: 'rotate(-2deg)', boxShadow: '0 10px 30px rgba(0,0,0,0.5)'}}>
-            <Typed text="AUSTRALIA · 1970s" from={4} cps={1.2} />
+            <Typed text="THE NETHERLANDS · 1970s" from={4} cps={1.2} />
           </div>
         </At>
         <At x={420} y={-180}>

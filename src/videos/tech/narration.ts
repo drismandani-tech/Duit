@@ -4,7 +4,7 @@ export const NARRATION = `See that Wi-Fi icon on your phone? A big part of the t
 
 In the next few minutes: the Wi-Fi that came from a space hunt, the Viking king hiding in your earbuds, the snack that melted its way into your kitchen, the wallpaper nobody wanted, the wooden box with a tail, and the glue that got rejected for being too good at its job. Let's dig in.
 
-Australia, the 1970s. A radio astronomer named John O'Sullivan and his team are listening to the sky for something wild: tiny black holes, smaller than atoms, that might explode and send out a faint radio blip.
+The 1970s. An Australian radio astronomer named John O'Sullivan, working in the Netherlands, is part of a team listening to the sky for something wild: tiny black holes, smaller than atoms, that might explode and send out a faint radio blip.
 
 The problem? Those signals would arrive smeared and scrambled. So the team leaned on heavy math called fast Fourier transforms. Basically, a way to unscramble messy waves.
 
