@@ -3,7 +3,7 @@ import {AbsoluteFill, Audio, Sequence, interpolate, staticFile} from 'remotion';
 import {BEATS, HAS_VOICE, TECH_DURATION, STARTS, VOICE_FILE, beatLength, musicVolume} from './timing';
 import {ArchiveCaptions, BeatWrap, CHAPTER_LEN, ChapterPaper, Desk, FilmLook, OVERLAP, Trans} from './frame';
 import {BeatCtx, C, TYPE} from './kit';
-import {SCENES} from './scenes';
+import {SCENES, SCENES_ILLUS, SceneDef} from './scenes';
 
 
 type Sfx = {at: number; file: string; volume?: number};
@@ -73,7 +73,7 @@ const Missing: React.FC<{name: string}> = ({name}) => (
   </AbsoluteFill>
 );
 
-export const TechVideo: React.FC = () => {
+export const TechVideo: React.FC<{scenes?: SceneDef[]}> = ({scenes = SCENES}) => {
   let chapterNum = 0;
   return (
     <AbsoluteFill style={{backgroundColor: C.desk}}>
@@ -82,7 +82,7 @@ export const TechVideo: React.FC = () => {
         const hasCard = Boolean(b.chapter);
         if (hasCard) chapterNum++;
         const offset = hasCard ? Math.min(CHAPTER_LEN - 18, Math.max(0, d - 8)) : 0;
-        const sc = SCENES[i];
+        const sc = scenes[i];
         const trans: Trans = i === 0 ? 'none' : hasCard ? 'none' : sc?.trans ?? 'slide';
         const sd = d - offset;
         const Scene = sc?.C;
@@ -124,3 +124,6 @@ export const TechVideo: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
+/** Option 3 preview: same video, illustration-only scenes. */
+export const TechIllus: React.FC = () => <TechVideo scenes={SCENES_ILLUS} />;
