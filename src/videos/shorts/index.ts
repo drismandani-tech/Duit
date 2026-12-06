@@ -26,3 +26,7 @@ import {SHORT_NEUTRON_V5} from './s5-neutron-v5';
 export const ShortNeutronV5 = makeShort(SHORT_NEUTRON_V5);
 import {SHORT_BANANA_V5} from './s6-banana-v5';
 export const ShortBananaV5 = makeShort(SHORT_BANANA_V5);
+import {SHORT_BUG, SHORT_COFFEE, SHORT_SMS} from './week3-tech';
+export const ShortBug = makeShort(SHORT_BUG);
+export const ShortCoffee = makeShort(SHORT_COFFEE);
+export const ShortSms = makeShort(SHORT_SMS);
