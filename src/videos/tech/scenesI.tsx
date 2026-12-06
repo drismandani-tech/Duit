@@ -291,12 +291,14 @@ export const W3i: React.FC<SP> = ({d}) => {
           </div>
         </At>
         <At x={470} y={-20} r={2}>
-          <div style={{background: C.paper, width: 680, padding: '30px 40px', boxShadow: '0 30px 70px rgba(0,0,0,0.55)', textAlign: 'center'}}>
+          <div style={{position: 'relative', background: C.paper, width: 680, padding: '30px 40px 170px', boxShadow: '0 30px 70px rgba(0,0,0,0.55)', textAlign: 'center'}}>
             <div style={{fontFamily: TYPE, fontSize: 30, color: C.red, letterSpacing: '0.1em', borderBottom: `2px solid ${C.ink}`, paddingBottom: 8}}>FINAL RESULT</div>
             <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 60, color: C.ink, lineHeight: 1.05, marginTop: 10}}>Exploding black holes detected:</div>
-            <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 340, color: n === 0 ? C.red : C.ink, lineHeight: 1}}>{n}</div>
+            <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 260, color: n === 0 ? C.red : C.ink, lineHeight: 1}}>{n}</div>
+            <div style={{position: 'absolute', left: 0, right: 0, bottom: 30, textAlign: 'center'}}>
+              <Stamp text="Total bust" at={bust} size={84} r={-6} />
+            </div>
           </div>
-          <Stamp text="Total bust" at={bust} size={110} r={-12} style={{position: 'absolute', left: 120, top: 470}} />
         </At>
         <At x={420} y={430}>
           <Note text="science can be rough" at={rough} size={60} r={3} color="#F2E8D2" />
