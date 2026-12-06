@@ -43,38 +43,40 @@ export const PhoneHD: React.FC<{h: number; bars?: number; glow?: number}> = ({h,
   </svg>
 );
 
-/** Black hole, "movie" look: black shadow, thin bright photon ring, disk in front and its lensed image arching over the top. */
+/** Black hole with a glowing, tilted accretion disk and lensed back ring. */
 export const BlackHoleHD: React.FC<{size: number; spin?: number; burst?: number}> = ({size, spin = 0, burst = 0}) => (
   <svg width={size} height={size} viewBox="-200 -200 400 400" style={{overflow: 'visible'}}>
     <defs>
       <radialGradient id="bhglow">
-        <stop offset="0.25" stopColor="#FFE6B0" stopOpacity="0.75" />
-        <stop offset="0.5" stopColor="#E07A2E" stopOpacity="0.35" />
+        <stop offset="0.3" stopColor="#FFE6B0" stopOpacity="0.9" />
+        <stop offset="0.55" stopColor="#E07A2E" stopOpacity="0.5" />
         <stop offset="1" stopColor="#7A2A10" stopOpacity="0" />
       </radialGradient>
       <linearGradient id="bhdisk" x1="0" x2="1">
-        <stop offset="0" stopColor="#8A3412" stopOpacity="0.2" />
-        <stop offset="0.25" stopColor="#F4A24E" />
-        <stop offset="0.5" stopColor="#FFF6E0" />
-        <stop offset="0.75" stopColor="#F4A24E" />
-        <stop offset="1" stopColor="#8A3412" stopOpacity="0.2" />
+        <stop offset="0" stopColor="#7A2A10" />
+        <stop offset="0.3" stopColor="#F4B45E" />
+        <stop offset="0.5" stopColor="#FFF3D6" />
+        <stop offset="0.7" stopColor="#F4B45E" />
+        <stop offset="1" stopColor="#7A2A10" />
       </linearGradient>
-      <filter id="bhb"><feGaussianBlur stdDeviation="5" /></filter>
+      <filter id="bhb"><feGaussianBlur stdDeviation="4" /></filter>
     </defs>
     <circle r="190" fill="url(#bhglow)" />
-    {/* lensed image of the far side of the disk: arches over the top and under the bottom */}
-    <path d="M -150 -6 C -150 -150, 150 -150, 150 -6" fill="none" stroke="url(#bhdisk)" strokeWidth="34" strokeLinecap="round" filter="url(#bhb)" />
-    <path d="M -150 -6 C -150 -150, 150 -150, 150 -6" fill="none" stroke="url(#bhdisk)" strokeWidth="16" strokeLinecap="round" />
-    <path d="M -110 10 C -110 112, 110 112, 110 10" fill="none" stroke="url(#bhdisk)" strokeWidth="6" opacity="0.6" />
-    <circle r="82" fill="#000" />
-    <circle r="86" fill="none" stroke="#FFF3D6" strokeWidth="4" opacity="0.9" />
-    {/* disk in front */}
-    <path d="M -196 0 A 196 30 0 0 0 196 0" fill="none" stroke="url(#bhdisk)" strokeWidth="34" filter="url(#bhb)" opacity="0.7" />
-    <path d="M -196 0 A 196 30 0 0 0 196 0" fill="none" stroke="url(#bhdisk)" strokeWidth="22" />
-    {new Array(10).fill(0).map((_, i) => {
-      const a = ((spin * 2 + i * 36) % 360) * (Math.PI / 180);
-      return <circle key={i} cx={Math.cos(a) * 186} cy={Math.sin(a) * 28} r="3.5" fill="#FFF6E0" opacity={Math.sin(a) > 0 ? 0.9 : 0} />;
-    })}
+    {/* lensed ring behind */}
+    <ellipse rx="92" ry="92" fill="none" stroke="#FFE6B0" strokeWidth="10" opacity="0.85" filter="url(#bhb)" />
+    {/* back half of the disk */}
+    <g transform={`rotate(${-12})`}>
+      <path d="M -190 0 A 190 42 0 0 1 190 0" fill="none" stroke="url(#bhdisk)" strokeWidth="26" opacity="0.8" />
+    </g>
+    <circle r="80" fill="#000" />
+    {/* front half of the disk */}
+    <g transform={`rotate(${-12})`}>
+      <path d="M -190 0 A 190 42 0 0 0 190 0" fill="none" stroke="url(#bhdisk)" strokeWidth="30" />
+      {new Array(10).fill(0).map((_, i) => {
+        const a = ((spin * 2 + i * 36) % 360) * (Math.PI / 180);
+        return <circle key={i} cx={Math.cos(a) * 180} cy={Math.sin(a) * 38} r="4" fill="#FFF3D6" opacity={Math.sin(a) > 0 ? 0.9 : 0} />;
+      })}
+    </g>
     {burst > 0 ? (
       <g>
         <circle r={80 + burst * 220} fill="#FFF3D6" opacity={(1 - burst) * 0.85} />
