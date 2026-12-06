@@ -310,12 +310,11 @@ export const W3i: React.FC<SP> = ({d}) => {
 /** Cut-away room: shaded fridge, desk, wall, router. */
 const Room: React.FC<{p: number; f: number}> = ({p, f}) => {
   const pts = [
-    [330, 560],
-    [760, 170],
-    [1060, 640],
-    [1330, 230],
-    [1500, 600],
-    [1180, 760],
+    [330, 560], // router
+    [760, 190], // bounces off the wall
+    [1240, 330], // ...off the fridge
+    [1200, 640], // ...off the desk
+    [1035, 595], // arrives at the laptop
   ];
   const d = 'M' + pts.map((q) => q.join(' ')).join(' L');
   return (
@@ -364,12 +363,23 @@ const Room: React.FC<{p: number; f: number}> = ({p, f}) => {
       {[0, 1, 2].map((k) => <circle key={k} cx={290 + k * 40} cy="575" r="6" fill={(Math.floor(f / 6) + k) % 3 ? '#7CFF9A' : '#2E5A36'} />)}
       {/* bouncing signal */}
       <path d={d} pathLength={1} strokeDasharray="1" strokeDashoffset={1 - p} stroke={C.red} strokeWidth="12" fill="none" strokeLinejoin="round" strokeLinecap="round" />
-      {pts.slice(1, 5).map((q, k) => {
-        const at = (k + 1) / 5;
+      {pts.slice(1, 4).map((q, k) => {
+        const at = (k + 1) / 4;
         if (p < at) return null;
         const t = Math.min(1, (p - at) * 5);
         return <circle key={k} cx={q[0]} cy={q[1]} r={20 + t * 60} fill="none" stroke={C.red} strokeWidth="6" opacity={1 - t} />;
       })}
+      {/* arrival at the laptop: it lands, but jumbled */}
+      {p >= 1 ? (
+        <g>
+          <circle cx="1035" cy="595" r={30 + ((f % 20) / 20) * 50} fill="none" stroke={C.red} strokeWidth="6" opacity={1 - (f % 20) / 20} />
+          <g transform="translate(900 440)">
+            <rect x="0" y="0" width="270" height="90" rx="10" fill="#F4EEDF" stroke="#3A3229" strokeWidth="4" />
+            <path d={new Array(27).fill(0).map((_, i) => `${i ? 'L' : 'M'} ${12 + i * 9.4} ${45 + Math.sin(i * 1.7 + f / 3) * 22 + Math.cos(i * 3.1 + f / 2) * 12}`).join(' ')} fill="none" stroke={C.red} strokeWidth="4" />
+          </g>
+          <path d="M1035 530 L1035 552" stroke="#3A3229" strokeWidth="4" />
+        </g>
+      ) : null}
     </svg>
   );
 };
