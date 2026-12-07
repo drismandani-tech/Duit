@@ -12,6 +12,7 @@ import {BrickPhone, Bubble, CoffeeMachine, CRT, ErrorScreen, Gavel, Logbook, Mot
 import {SP, ShortDef, VDesk, shake, useCue} from './engine';
 import {Cam, Card, Earth, SAFE, Title, pop} from './s4-venus-v5';
 import {HookArt, HookCard} from './s5-neutron-v5';
+import {Burst, HookHeadline} from './hook';
 
 const R = ({children}: {children: React.ReactNode}) => <span style={{color: C.red}}>{children}</span>;
 const flap = (f: number, speed = 2.2) => Math.sin(f / speed);
@@ -27,7 +28,10 @@ const PStamp: React.FC<{text: string; at: number; size?: number; r?: number}> = 
 };
 
 /** Loads captions/<id>.json once the voiceover has been transcribed; empty before that. */
-const CAPS: Record<string, Caption[]> = {};
+import bugCaps from './captions/bug.json';
+import coffeeCaps from './captions/coffee.json';
+import smsCaps from './captions/sms.json';
+const CAPS: Record<string, Caption[]> = {bug: bugCaps as Caption[], coffee: coffeeCaps as Caption[], sms: smsCaps as Caption[]};
 const capsOf = (id: string): Caption[] => CAPS[id] ?? [];
 
 /* ============================ SHORT 7 · THE FIRST COMPUTER BUG ============================ */
@@ -513,7 +517,7 @@ const T0: React.FC<SP> = ({d}) => {
         <XmasLights y={500} />
         <div style={{position: 'absolute', left: 310, top: 700, transform: `rotate(${-4 + Math.sin(f / 4) * (f < 20 ? 2.5 : 0.5)}deg)`}}>
           <Phone s={1}>
-            <LockScreen at={0} />
+            <LockScreen at={-12} />
           </Phone>
         </div>
       </HookArt>
@@ -707,4 +711,24 @@ export const SHORT_SMS: ShortDef = {
     {anchor: 'in 2021', C: T4, trans: 'flip'},
     {anchor: 'so text people back', C: T5, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
   ],
+};
+
+/* ---------- Facebook covers (text in the middle, safe from 4:5 / 1:1 crops) ---------- */
+const COVERS3 = {
+  bug: {tone: '#21170F', burst: 'rgba(255,214,150,0.16)', kicker: 'HARVARD, 1947', text: 'THE FIRST COMPUTER BUG WAS A REAL *BUG*', size: 112, art: <Moth s={2.2} />},
+  coffee: {tone: '#22180F', burst: 'rgba(255,200,140,0.16)', kicker: "THE WORLD'S FIRST WEBCAM", text: 'IT WATCHED A *COFFEE* *POT*', size: 124, art: <div style={{display: 'flex', alignItems: 'flex-end', gap: 30}}><OldCam s={0.9} /><CoffeeMachine s={1} level={0.6} /></div>},
+  sms: {tone: '#1E1610', burst: 'rgba(255,214,150,0.14)', kicker: 'THE FIRST TEXT EVER SENT', text: 'IT SAID *"MERRY* *CHRISTMAS"*', size: 120, art: <BrickPhone s={0.95} lcd={<span>MERRY<br />CHRISTMAS</span>} />},
+};
+
+export const CoverWeek3: React.FC<{id: keyof typeof COVERS3}> = ({id}) => {
+  const c = COVERS3[id];
+  return (
+    <AbsoluteFill>
+      <VDesk tone={c.tone} />
+      <Burst color={c.burst} />
+      {id === 'sms' ? <XmasLights y={300} /> : null}
+      <div style={{position: 'absolute', top: 1120, left: 0, right: 0, display: 'flex', justifyContent: 'center'}}>{c.art}</div>
+      <HookHeadline kicker={c.kicker} text={c.text} size={c.size} y={470} />
+    </AbsoluteFill>
+  );
 };

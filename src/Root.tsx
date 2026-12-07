@@ -1,5 +1,6 @@
 import {Composition, Still} from 'remotion';
 import {CoverV2} from './videos/shorts/week2-v2';
+import {CoverWeek3} from './videos/shorts/week3-tech';
 import {ShortBug, ShortCoffee, ShortSms, ShortVenusV5, ShortNeutronV5, ShortBananaV5, ShortBananaLoop, ShortNeutronLoop, ShortVenusLoop, ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
 import {PennyVideo, PENNY_DURATION} from './videos/penny/PennyVideo';
 import {MoneyVideo, MONEY_DURATION} from './videos/money/MoneyVideo';
@@ -94,6 +95,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ShortBanana" component={ShortBanana.Comp} durationInFrames={ShortBanana.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortVenusV2" component={ShortVenusV2.Comp} durationInFrames={ShortVenusV2.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortNeutronV2" component={ShortNeutronV2.Comp} durationInFrames={ShortNeutronV2.duration} fps={30} width={1080} height={1920} />
+      <Still id="CoverBug" component={CoverWeek3} defaultProps={{id: 'bug' as const}} width={1080} height={1920} />
+      <Still id="CoverCoffee" component={CoverWeek3} defaultProps={{id: 'coffee' as const}} width={1080} height={1920} />
+      <Still id="CoverSms" component={CoverWeek3} defaultProps={{id: 'sms' as const}} width={1080} height={1920} />
       <Still id="CoverVenusV2" component={CoverV2} defaultProps={{id: 'venus' as const}} width={1080} height={1920} />
       <Still id="CoverNeutronV2" component={CoverV2} defaultProps={{id: 'neutron' as const}} width={1080} height={1920} />
       <Still id="CoverBananaV2" component={CoverV2} defaultProps={{id: 'banana' as const}} width={1080} height={1920} />
