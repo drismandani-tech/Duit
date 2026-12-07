@@ -33,9 +33,6 @@ export const TechThumb: React.FC = () => (
     <div style={{position: 'absolute', left: 1020, top: 330, transform: 'rotate(8deg)', filter: 'drop-shadow(0 40px 50px rgba(0,0,0,0.65))'}}>
       <PhoneHD h={700} bars={3} glow={1} />
     </div>
-    <div style={{position: 'absolute', left: 1380, top: 860}}>
-      <Stamp text="True story" at={0} size={76} r={-8} />
-    </div>
     <Halftone o={0.07} />
     <AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 80% at 50% 50%, transparent 60%, rgba(0,0,0,0.45))'}} />
   </AbsoluteFill>
