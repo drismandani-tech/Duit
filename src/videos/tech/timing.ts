@@ -23,7 +23,7 @@ export const BEATS: Beat[] = [
   {anchor: 'the problem those'},
   {anchor: 'the result zero'},
   {anchor: 'fast forward to'},
-  {anchor: 'so they used the same'},
+  {anchor: 'so they use the same'},
   {anchor: 'in 1996 the'},
   {anchor: 'oh and the name'},
   {anchor: 'speaking of names', chapter: 'The Viking in your earbuds'},
