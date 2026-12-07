@@ -646,6 +646,12 @@ export const R1: React.FC<SP> = ({d}) => {
   return (
     <AbsoluteFill>
       <Desk />
+      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', opacity: 1 - prog(f, cues[0] - 6, 10)}}>
+        <div style={{background: C.paper, padding: '24px 70px', boxShadow: '0 30px 70px rgba(0,0,0,0.55)', transform: `rotate(-2deg) scale(${lerp(1.15, 1, prog(f, 0, 14, out))})`}}>
+          <div style={{fontFamily: TYPE, fontSize: 34, color: C.red, textAlign: 'center', letterSpacing: '0.15em'}}>SIX STORIES, ONE LESSON</div>
+          <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 150, color: C.ink, lineHeight: 1}}>Quick recap</div>
+        </div>
+      </AbsoluteFill>
       <Stage cam={cam}>
         {RECAP.map((r, i) => {
           const p = pos(i);

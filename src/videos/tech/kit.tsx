@@ -236,8 +236,12 @@ export const Halftone: React.FC<{o?: number; size?: number}> = ({o = 0.22, size 
 );
 
 /** Documentary camera: eases between framing keyframes (x/y in px, s = scale, r = degrees). */
+/** When on, cameras pan and zoom less (keeps whole cards in the picture). */
+export const CamSafe = createContext(false);
+
 export const useCam = (keys: {f: number; x?: number; y?: number; s?: number; r?: number}[]) => {
   const f = useCurrentFrame();
+  const safe = useContext(CamSafe);
   const fs = keys.map((k) => k.f);
   const o = {...cl, easing: ease};
   const v = (k: 'x' | 'y' | 's' | 'r', def: number) => (keys.length < 2 ? keys[0]?.[k] ?? def : interpolate(f, fs, keys.map((kk) => kk[k] ?? def), o));
@@ -245,6 +249,7 @@ export const useCam = (keys: {f: number; x?: number; y?: number; s?: number; r?:
   const y = v('y', 0);
   const s = v('s', 1);
   const r = v('r', 0);
+  if (safe) return `translate(${x * 0.5}px, ${y * 0.5}px) scale(${0.86 + (s - 1) * 0.4}) rotate(${r}deg)`;
   return `translate(${x}px, ${y}px) scale(${s}) rotate(${r}deg)`;
 };
 

@@ -376,9 +376,9 @@ export const W5: React.FC<SP> = ({d}) => {
   const cam = useCam([
     {f: 0, x: 0, y: 0, s: 0.95},
     {f: split + 10, x: 0, y: 0, s: 0.88},
-    {f: side + 10, x: -100, y: 0, s: 1.0},
-    {f: stitch + 10, x: 280, y: 0, s: 1.02},
-    {f: d, x: 300, y: 0, s: 1.08},
+    {f: side + 10, x: -40, y: 0, s: 0.96},
+    {f: stitch + 10, x: 0, y: 0, s: 0.94},
+    {f: d, x: 0, y: 0, s: 0.96},
   ]);
   const N = 8;
   return (

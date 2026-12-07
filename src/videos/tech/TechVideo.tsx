@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile} from 'remotion';
 import {BEATS, HAS_VOICE, TECH_DURATION, STARTS, VOICE_FILE, beatLength, musicVolume} from './timing';
 import {ArchiveCaptions, BeatWrap, CHAPTER_LEN, ChapterPaper, Desk, FilmLook, OVERLAP, Trans} from './frame';
-import {BeatCtx, C, TYPE} from './kit';
+import {BeatCtx, C, CamSafe, TYPE} from './kit';
 import {SCENES, SCENES_ILLUS, SceneDef} from './scenes';
 
 
@@ -73,7 +73,7 @@ const Missing: React.FC<{name: string}> = ({name}) => (
   </AbsoluteFill>
 );
 
-export const TechVideo: React.FC<{scenes?: SceneDef[]}> = ({scenes = SCENES}) => {
+export const TechVideo: React.FC<{scenes?: SceneDef[]; safeFrom?: number}> = ({scenes = SCENES, safeFrom = 999}) => {
   let chapterNum = 0;
   return (
     <AbsoluteFill style={{backgroundColor: C.desk}}>
@@ -91,9 +91,11 @@ export const TechVideo: React.FC<{scenes?: SceneDef[]}> = ({scenes = SCENES}) =>
           <Sequence key={i} from={STARTS[i]} durationInFrames={d + OVERLAP} name={`${i}. ${b.anchor}`}>
             <Sequence from={offset} durationInFrames={sd + OVERLAP} layout="none">
               <BeatCtx.Provider value={{start: STARTS[i] + offset, d: sd}}>
-                <BeatWrap d={sd} trans={trans} seed={i + 3}>
-                  {Scene ? <Scene d={sd} /> : <Missing name={b.anchor} />}
-                </BeatWrap>
+                <CamSafe.Provider value={i >= safeFrom}>
+                  <BeatWrap d={sd} trans={trans} seed={i + 3}>
+                    {Scene ? <Scene d={sd} /> : <Missing name={b.anchor} />}
+                  </BeatWrap>
+                </CamSafe.Provider>
               </BeatCtx.Provider>
               {tsfx ? (
                 <Sequence from={tsfx.at} layout="none">
@@ -126,4 +128,4 @@ export const TechVideo: React.FC<{scenes?: SceneDef[]}> = ({scenes = SCENES}) =>
 };
 
 /** Option 3 preview: same video, illustration-only scenes. */
-export const TechIllus: React.FC = () => <TechVideo scenes={SCENES_ILLUS} />;
+export const TechIllus: React.FC = () => <TechVideo scenes={SCENES_ILLUS} safeFrom={7} />;
