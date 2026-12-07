@@ -267,11 +267,11 @@ export const K2: React.FC<SP> = ({d}) => {
   const wood = useCue('a wooden box', 0.7);
   const wheels = useCue('two metal wheels', 0.8);
   const cam = useCam([
-    {f: 0, x: 380, y: 0, s: 0.98},
-    {f: eng, x: 300, y: 0, s: 0.92},
-    {f: wood, x: -300, y: 0, s: 1.0},
-    {f: wheels + 6, x: -320, y: 40, s: 1.2},
-    {f: d, x: -320, y: 40, s: 1.25},
+    {f: 0, x: -400, y: 0, s: 1.0},
+    {f: eng, x: -380, y: 0, s: 0.98},
+    {f: wood, x: 0, y: 0, s: 0.9},
+    {f: wheels + 6, x: 60, y: 20, s: 0.95},
+    {f: d, x: 60, y: 20, s: 0.98},
   ]);
   return (
     <AbsoluteFill>
@@ -314,11 +314,11 @@ export const K3: React.FC<SP> = ({d}) => {
   const catchy = useCue('catchy', 0.92);
   const ears = prog(f, tail, 20);
   const cam = useCam([
-    {f: 0, x: 380, y: 0, s: 1.0},
-    {f: tail + 20, x: 380, y: 0, s: 1.1},
-    {f: twist + 6, x: -340, y: 0, s: 0.95},
-    {f: off + 10, x: -340, y: 120, s: 1.12},
-    {f: d, x: -340, y: 120, s: 1.16},
+    {f: 0, x: -380, y: 0, s: 1.0},
+    {f: tail + 20, x: -380, y: 0, s: 1.05},
+    {f: twist + 6, x: 0, y: 0, s: 0.9},
+    {f: off + 10, x: -60, y: 0, s: 0.93},
+    {f: d, x: -60, y: 0, s: 0.95},
   ]);
   return (
     <AbsoluteFill>
@@ -328,7 +328,7 @@ export const K3: React.FC<SP> = ({d}) => {
           <div style={{transform: `rotate(${Math.sin(f / 12) * 4}deg)`, filter: 'drop-shadow(0 30px 30px rgba(0,0,0,0.5))'}}>
             <WoodMouse w={560} ears={ears} />
           </div>
-          <Note text='"It just looked like a mouse with a tail."' at={tail + 10} size={46} r={-3} color="#F2E8D2" style={{position: 'absolute', left: -120, top: 560}} />
+          <Note text='"It just looked like a mouse with a tail."' at={tail + 10} size={46} r={-3} color="#F2E8D2" style={{position: 'absolute', left: 0, top: 590, width: 560, textAlign: 'center', whiteSpace: 'normal'}} />
         </At>
         <At x={-380} y={0} r={-1.5}>
           <div style={{opacity: prog(f, twist - 6, 10), position: 'relative', width: 760, height: 900}}>
@@ -345,7 +345,7 @@ export const K3: React.FC<SP> = ({d}) => {
             </Sheet>
           </div>
         </At>
-        <At x={-220} y={500}>
+        <At x={380} y={-380}>
           <Note text="catchy." at={catchy} size={70} r={-5} color="#F2E8D2" />
         </At>
       </Stage>
@@ -426,9 +426,9 @@ export const G2: React.FC<SP> = ({d}) => {
   const stick = useCue('they stick to', 0.6);
   const rej = useCue('rejected too sticky', 0.8);
   const cam = useCam([
-    {f: 0, x: 380, y: 0, s: 1.0},
-    {f: finds, x: 300, y: 0, s: 0.92},
-    {f: stick + 6, x: -320, y: 0, s: 1.05},
+    {f: 0, x: -400, y: 0, s: 1.0},
+    {f: finds, x: -380, y: 0, s: 0.98},
+    {f: stick + 6, x: 0, y: 0, s: 0.92},
     {f: rej, x: -100, y: 60, s: 0.9},
     {f: d, x: -100, y: 60, s: 0.95},
   ]);
@@ -481,11 +481,11 @@ export const G3: React.FC<SP> = ({d}) => {
   const nohp = useCue('no heat and', 0.85);
   const bond = prog(f, magic + 10, 10, Easing.in(Easing.cubic));
   const cam = useCam([
-    {f: 0, x: 300, y: 0, s: 0.95},
-    {f: shows, x: 300, y: 0, s: 1.02},
-    {f: magic, x: -300, y: 0, s: 1.0},
-    {f: nohp, x: -300, y: 60, s: 1.12},
-    {f: d, x: -300, y: 60, s: 1.16},
+    {f: 0, x: -380, y: 0, s: 1.0},
+    {f: shows, x: -380, y: 0, s: 1.04},
+    {f: magic, x: 0, y: 0, s: 0.92},
+    {f: nohp, x: 0, y: 20, s: 0.96},
+    {f: d, x: 0, y: 20, s: 0.98},
   ]);
   return (
     <AbsoluteFill>
@@ -530,10 +530,10 @@ export const G4: React.FC<SP> = ({d}) => {
   const sup = useCue('the world later', 0.35);
   const viet = useCue('and in the vietnam', 0.6);
   const cam = useCam([
-    {f: 0, x: 380, y: 0, s: 1.0},
-    {f: sup + 6, x: 380, y: 0, s: 1.1},
-    {f: viet, x: -340, y: 0, s: 0.98},
-    {f: d, x: -360, y: 20, s: 1.04},
+    {f: 0, x: -380, y: 0, s: 1.0},
+    {f: sup + 6, x: -300, y: 0, s: 1.02},
+    {f: viet, x: 0, y: 0, s: 0.92},
+    {f: d, x: 0, y: 10, s: 0.96},
   ]);
   const rename = prog(f, sup, 16);
   return (

@@ -112,7 +112,7 @@ export const musicVolume = (f: number) => {
       const d = ms < c.startMs ? c.startMs - ms : ms > c.endMs ? ms - c.endMs : 0;
       if (d < dist) dist = d;
     }
-    duck = interpolate(dist, [0, 350], [0.09, 0.2], cl);
+    duck = interpolate(dist, [0, 350], [0.075, 0.18], cl);
   }
   const fade = interpolate(f, [0, 15, TECH_DURATION - 60, TECH_DURATION - 1], [0, 1, 1, 0], cl);
   return duck * fade;

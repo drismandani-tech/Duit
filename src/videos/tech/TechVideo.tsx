@@ -29,7 +29,7 @@ const CHAPTERS = BEATS.map((b, i) => ({b, i})).filter((x) => x.b.chapter);
 const TRACKS: {file: string; gain: number}[] = [
   {file: 'temple-of-air', gain: 1.17}, // hook: airy, space mystery
   {file: 'twinkle', gain: 0.88}, // ch1: black hole hunt, gentle wonder
-  {file: 'sanctus', gain: 1.19}, // ch2: the Viking king, epic
+  {file: 'sanctus', gain: 0.6}, // ch2: the Viking king (dense choir: kept low under the voice)
   {file: 'funk-it', gain: 0.93}, // ch3: playful kitchen experiments
   {file: 'patience', gain: 1.02}, // ch4: bright, bubble wrap
   {file: 'a-stroll', gain: 0.89}, // ch5: quirky wooden mouse

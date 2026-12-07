@@ -29,6 +29,7 @@ import {StyleVolMix, StyleVolPaper, StyleVolPuffy, StyleVolSoft} from './videos/
 import {DossierVideo} from './videos/money/dossier/DossierVideo';
 import {StyleGlassCgi} from './videos/money/styles/GlassCgi';
 import {TechIllus, TechVideo} from './videos/tech/TechVideo';
+import {TechThumb} from './videos/tech/Thumb';
 import {TECH_DURATION} from './videos/tech/timing';
 import {SAMPLE_LEN} from './videos/money/styles/common';
 
@@ -83,6 +84,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="StyleGlassCgi" component={StyleGlassCgi} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
       <Composition id="MoneyThumb" component={MoneyThumb} durationInFrames={30} fps={30} width={1920} height={1080} />
       <Composition id="TechArchive" component={TechVideo} durationInFrames={TECH_DURATION} fps={30} width={1920} height={1080} />
+      <Composition id="TechThumb" component={TechThumb} durationInFrames={30} fps={30} width={1920} height={1080} />
       <Composition id="TechIllus" component={TechIllus} durationInFrames={TECH_DURATION} fps={30} width={1920} height={1080} />
       <Composition id="MoneyArchive" component={ArchiveVideo} durationInFrames={MONEY_DURATION} fps={30} width={1920} height={1080} />
       <Composition id="StyleVolSoft" component={StyleVolSoft} durationInFrames={SAMPLE_LEN} fps={30} width={1920} height={1080} />
