@@ -1,1 +1,9809 @@
-[]
+[
+  {
+    "text": "See",
+    "startMs": 190,
+    "endMs": 230,
+    "timestampMs": 380,
+    "confidence": 0.94041
+  },
+  {
+    "text": " that",
+    "startMs": 230,
+    "endMs": 530,
+    "timestampMs": 680,
+    "confidence": 0.987988
+  },
+  {
+    "text": " Wi",
+    "startMs": 530,
+    "endMs": 680,
+    "timestampMs": 880,
+    "confidence": 0.372029
+  },
+  {
+    "text": "-",
+    "startMs": 680,
+    "endMs": 750,
+    "timestampMs": 920,
+    "confidence": 0.994979
+  },
+  {
+    "text": "Fi",
+    "startMs": 750,
+    "endMs": 960,
+    "timestampMs": 1080,
+    "confidence": 0.996098
+  },
+  {
+    "text": " icon",
+    "startMs": 960,
+    "endMs": 1200,
+    "timestampMs": 1440,
+    "confidence": 0.998786
+  },
+  {
+    "text": " on",
+    "startMs": 1200,
+    "endMs": 1350,
+    "timestampMs": 1600,
+    "confidence": 0.99459
+  },
+  {
+    "text": " your",
+    "startMs": 1350,
+    "endMs": 1650,
+    "timestampMs": 1740,
+    "confidence": 0.997124
+  },
+  {
+    "text": " phone",
+    "startMs": 1650,
+    "endMs": 2030,
+    "timestampMs": 1980,
+    "confidence": 0.996497
+  },
+  {
+    "text": "?",
+    "startMs": 2030,
+    "endMs": 2320,
+    "timestampMs": 2360,
+    "confidence": 0.993517
+  },
+  {
+    "text": " A",
+    "startMs": 2320,
+    "endMs": 2520,
+    "timestampMs": 2640,
+    "confidence": 0.745872
+  },
+  {
+    "text": " big",
+    "startMs": 2520,
+    "endMs": 2540,
+    "timestampMs": 2940,
+    "confidence": 0.997257
+  },
+  {
+    "text": " part",
+    "startMs": 2540,
+    "endMs": 2770,
+    "timestampMs": 3160,
+    "confidence": 0.99861
+  },
+  {
+    "text": " of",
+    "startMs": 2770,
+    "endMs": 2880,
+    "timestampMs": 3260,
+    "confidence": 0.996675
+  },
+  {
+    "text": " the",
+    "startMs": 2880,
+    "endMs": 3050,
+    "timestampMs": 3400,
+    "confidence": 0.992685
+  },
+  {
+    "text": " trick",
+    "startMs": 3050,
+    "endMs": 3360,
+    "timestampMs": 3540,
+    "confidence": 0.993583
+  },
+  {
+    "text": " that",
+    "startMs": 3360,
+    "endMs": 3600,
+    "timestampMs": 3700,
+    "confidence": 0.993013
+  },
+  {
+    "text": " makes",
+    "startMs": 3600,
+    "endMs": 3760,
+    "timestampMs": 3880,
+    "confidence": 0.983239
+  },
+  {
+    "text": " it",
+    "startMs": 3760,
+    "endMs": 4140,
+    "timestampMs": 4040,
+    "confidence": 0.975028
+  },
+  {
+    "text": " fast",
+    "startMs": 4140,
+    "endMs": 4480,
+    "timestampMs": 4480,
+    "confidence": 0.855659
+  },
+  {
+    "text": " came",
+    "startMs": 4480,
+    "endMs": 4650,
+    "timestampMs": 4760,
+    "confidence": 0.634438
+  },
+  {
+    "text": " from",
+    "startMs": 4650,
+    "endMs": 4880,
+    "timestampMs": 5060,
+    "confidence": 0.811417
+  },
+  {
+    "text": " scientists",
+    "startMs": 4880,
+    "endMs": 5660,
+    "timestampMs": 5480,
+    "confidence": 0.985879
+  },
+  {
+    "text": " hunting",
+    "startMs": 5660,
+    "endMs": 6200,
+    "timestampMs": 5860,
+    "confidence": 0.997946
+  },
+  {
+    "text": " for",
+    "startMs": 6200,
+    "endMs": 6430,
+    "timestampMs": 6120,
+    "confidence": 0.999519
+  },
+  {
+    "text": " exploding",
+    "startMs": 6430,
+    "endMs": 7150,
+    "timestampMs": 6800,
+    "confidence": 0.988587
+  },
+  {
+    "text": " black",
+    "startMs": 7150,
+    "endMs": 7520,
+    "timestampMs": 7180,
+    "confidence": 0.983738
+  },
+  {
+    "text": " holes",
+    "startMs": 7520,
+    "endMs": 7910,
+    "timestampMs": 7620,
+    "confidence": 0.99579
+  },
+  {
+    "text": ".",
+    "startMs": 7910,
+    "endMs": 8350,
+    "timestampMs": 8220,
+    "confidence": 0.860805
+  },
+  {
+    "text": " They",
+    "startMs": 8350,
+    "endMs": 8460,
+    "timestampMs": 8520,
+    "confidence": 0.959856
+  },
+  {
+    "text": " never",
+    "startMs": 8460,
+    "endMs": 8850,
+    "timestampMs": 8720,
+    "confidence": 0.993021
+  },
+  {
+    "text": " found",
+    "startMs": 8850,
+    "endMs": 9220,
+    "timestampMs": 9000,
+    "confidence": 0.996789
+  },
+  {
+    "text": " a",
+    "startMs": 9220,
+    "endMs": 9290,
+    "timestampMs": 9220,
+    "confidence": 0.993835
+  },
+  {
+    "text": " single",
+    "startMs": 9290,
+    "endMs": 9750,
+    "timestampMs": 9480,
+    "confidence": 0.999226
+  },
+  {
+    "text": " one",
+    "startMs": 9750,
+    "endMs": 10160,
+    "timestampMs": 9920,
+    "confidence": 0.998319
+  },
+  {
+    "text": ",",
+    "startMs": 10160,
+    "endMs": 10270,
+    "timestampMs": 10140,
+    "confidence": 0.312741
+  },
+  {
+    "text": " but",
+    "startMs": 10270,
+    "endMs": 10400,
+    "timestampMs": 10540,
+    "confidence": 0.792946
+  },
+  {
+    "text": " they",
+    "startMs": 10400,
+    "endMs": 10670,
+    "timestampMs": 10840,
+    "confidence": 0.972544
+  },
+  {
+    "text": " did",
+    "startMs": 10670,
+    "endMs": 10880,
+    "timestampMs": 11020,
+    "confidence": 0.963424
+  },
+  {
+    "text": " help",
+    "startMs": 10880,
+    "endMs": 11120,
+    "timestampMs": 11260,
+    "confidence": 0.617709
+  },
+  {
+    "text": " fix",
+    "startMs": 11120,
+    "endMs": 11360,
+    "timestampMs": 11500,
+    "confidence": 0.670662
+  },
+  {
+    "text": " your",
+    "startMs": 11360,
+    "endMs": 11660,
+    "timestampMs": 11680,
+    "confidence": 0.998597
+  },
+  {
+    "text": " buff",
+    "startMs": 11660,
+    "endMs": 11960,
+    "timestampMs": 11880,
+    "confidence": 0.995968
+  },
+  {
+    "text": "ering",
+    "startMs": 11960,
+    "endMs": 12570,
+    "timestampMs": 12080,
+    "confidence": 0.999275
+  },
+  {
+    "text": ".",
+    "startMs": 12570,
+    "endMs": 12590,
+    "timestampMs": 12500,
+    "confidence": 0.431765
+  },
+  {
+    "text": " Kind",
+    "startMs": 12590,
+    "endMs": 12870,
+    "timestampMs": 12840,
+    "confidence": 0.925327
+  },
+  {
+    "text": " of",
+    "startMs": 12870,
+    "endMs": 13280,
+    "timestampMs": 13020,
+    "confidence": 0.988946
+  },
+  {
+    "text": ".",
+    "startMs": 13280,
+    "endMs": 13410,
+    "timestampMs": 13380,
+    "confidence": 0.961129
+  },
+  {
+    "text": " In",
+    "startMs": 13410,
+    "endMs": 13470,
+    "timestampMs": 13580,
+    "confidence": 0.960831
+  },
+  {
+    "text": " the",
+    "startMs": 13470,
+    "endMs": 13610,
+    "timestampMs": 13680,
+    "confidence": 0.998232
+  },
+  {
+    "text": " next",
+    "startMs": 13610,
+    "endMs": 13880,
+    "timestampMs": 13880,
+    "confidence": 0.997139
+  },
+  {
+    "text": " few",
+    "startMs": 13880,
+    "endMs": 14080,
+    "timestampMs": 14060,
+    "confidence": 0.997798
+  },
+  {
+    "text": " minutes",
+    "startMs": 14080,
+    "endMs": 14680,
+    "timestampMs": 14420,
+    "confidence": 0.998037
+  },
+  {
+    "text": ",",
+    "startMs": 14680,
+    "endMs": 14760,
+    "timestampMs": 14640,
+    "confidence": 0.574885
+  },
+  {
+    "text": " the",
+    "startMs": 14760,
+    "endMs": 14880,
+    "timestampMs": 15000,
+    "confidence": 0.989625
+  },
+  {
+    "text": " Wi",
+    "startMs": 14880,
+    "endMs": 15010,
+    "timestampMs": 15180,
+    "confidence": 0.928493
+  },
+  {
+    "text": "-",
+    "startMs": 15010,
+    "endMs": 15070,
+    "timestampMs": 15360,
+    "confidence": 0.99582
+  },
+  {
+    "text": "Fi",
+    "startMs": 15070,
+    "endMs": 15270,
+    "timestampMs": 15360,
+    "confidence": 0.995211
+  },
+  {
+    "text": " that",
+    "startMs": 15270,
+    "endMs": 15470,
+    "timestampMs": 15560,
+    "confidence": 0.995072
+  },
+  {
+    "text": " came",
+    "startMs": 15470,
+    "endMs": 15740,
+    "timestampMs": 15780,
+    "confidence": 0.99774
+  },
+  {
+    "text": " from",
+    "startMs": 15740,
+    "endMs": 16010,
+    "timestampMs": 15960,
+    "confidence": 0.997584
+  },
+  {
+    "text": " a",
+    "startMs": 16010,
+    "endMs": 16070,
+    "timestampMs": 16220,
+    "confidence": 0.993127
+  },
+  {
+    "text": " space",
+    "startMs": 16070,
+    "endMs": 16400,
+    "timestampMs": 16460,
+    "confidence": 0.948125
+  },
+  {
+    "text": " hunt",
+    "startMs": 16400,
+    "endMs": 16660,
+    "timestampMs": 16700,
+    "confidence": 0.974046
+  },
+  {
+    "text": ",",
+    "startMs": 16660,
+    "endMs": 17020,
+    "timestampMs": 17020,
+    "confidence": 0.971021
+  },
+  {
+    "text": " the",
+    "startMs": 17020,
+    "endMs": 17040,
+    "timestampMs": 17260,
+    "confidence": 0.953952
+  },
+  {
+    "text": " Viking",
+    "startMs": 17040,
+    "endMs": 17520,
+    "timestampMs": 17520,
+    "confidence": 0.91256
+  },
+  {
+    "text": " King",
+    "startMs": 17520,
+    "endMs": 17790,
+    "timestampMs": 17880,
+    "confidence": 0.81763
+  },
+  {
+    "text": " hiding",
+    "startMs": 17790,
+    "endMs": 18200,
+    "timestampMs": 18320,
+    "confidence": 0.997794
+  },
+  {
+    "text": " in",
+    "startMs": 18200,
+    "endMs": 18330,
+    "timestampMs": 18520,
+    "confidence": 0.99293
+  },
+  {
+    "text": " your",
+    "startMs": 18330,
+    "endMs": 18600,
+    "timestampMs": 18660,
+    "confidence": 0.998072
+  },
+  {
+    "text": " ear",
+    "startMs": 18600,
+    "endMs": 18800,
+    "timestampMs": 18880,
+    "confidence": 0.998258
+  },
+  {
+    "text": "b",
+    "startMs": 18800,
+    "endMs": 18860,
+    "timestampMs": 19060,
+    "confidence": 0.952427
+  },
+  {
+    "text": "uds",
+    "startMs": 18860,
+    "endMs": 19050,
+    "timestampMs": 19140,
+    "confidence": 0.999737
+  },
+  {
+    "text": ",",
+    "startMs": 19050,
+    "endMs": 19190,
+    "timestampMs": 19520,
+    "confidence": 0.995759
+  },
+  {
+    "text": " the",
+    "startMs": 19190,
+    "endMs": 19560,
+    "timestampMs": 19740,
+    "confidence": 0.99803
+  },
+  {
+    "text": " snack",
+    "startMs": 19560,
+    "endMs": 19730,
+    "timestampMs": 20020,
+    "confidence": 0.991896
+  },
+  {
+    "text": " that",
+    "startMs": 19730,
+    "endMs": 20040,
+    "timestampMs": 20220,
+    "confidence": 0.999112
+  },
+  {
+    "text": " melted",
+    "startMs": 20040,
+    "endMs": 20410,
+    "timestampMs": 20660,
+    "confidence": 0.996831
+  },
+  {
+    "text": " its",
+    "startMs": 20410,
+    "endMs": 20630,
+    "timestampMs": 20860,
+    "confidence": 0.984917
+  },
+  {
+    "text": " way",
+    "startMs": 20630,
+    "endMs": 20840,
+    "timestampMs": 21060,
+    "confidence": 0.999108
+  },
+  {
+    "text": " into",
+    "startMs": 20840,
+    "endMs": 21080,
+    "timestampMs": 21240,
+    "confidence": 0.983633
+  },
+  {
+    "text": " your",
+    "startMs": 21080,
+    "endMs": 21350,
+    "timestampMs": 21440,
+    "confidence": 0.993991
+  },
+  {
+    "text": " kitchen",
+    "startMs": 21350,
+    "endMs": 21830,
+    "timestampMs": 21760,
+    "confidence": 0.998997
+  },
+  {
+    "text": ",",
+    "startMs": 21830,
+    "endMs": 22160,
+    "timestampMs": 22180,
+    "confidence": 0.994799
+  },
+  {
+    "text": " the",
+    "startMs": 22160,
+    "endMs": 22220,
+    "timestampMs": 22400,
+    "confidence": 0.990033
+  },
+  {
+    "text": " wallpaper",
+    "startMs": 22220,
+    "endMs": 22880,
+    "timestampMs": 22800,
+    "confidence": 0.997276
+  },
+  {
+    "text": " nobody",
+    "startMs": 22880,
+    "endMs": 23360,
+    "timestampMs": 23320,
+    "confidence": 0.508164
+  },
+  {
+    "text": " wanted",
+    "startMs": 23360,
+    "endMs": 23750,
+    "timestampMs": 23800,
+    "confidence": 0.989047
+  },
+  {
+    "text": ",",
+    "startMs": 23750,
+    "endMs": 24070,
+    "timestampMs": 24140,
+    "confidence": 0.997444
+  },
+  {
+    "text": " the",
+    "startMs": 24070,
+    "endMs": 24210,
+    "timestampMs": 24380,
+    "confidence": 0.998114
+  },
+  {
+    "text": " wooden",
+    "startMs": 24210,
+    "endMs": 24460,
+    "timestampMs": 24580,
+    "confidence": 0.996694
+  },
+  {
+    "text": " box",
+    "startMs": 24460,
+    "endMs": 24650,
+    "timestampMs": 24880,
+    "confidence": 0.998814
+  },
+  {
+    "text": " with",
+    "startMs": 24650,
+    "endMs": 24910,
+    "timestampMs": 25040,
+    "confidence": 0.998856
+  },
+  {
+    "text": " a",
+    "startMs": 24910,
+    "endMs": 24970,
+    "timestampMs": 25260,
+    "confidence": 0.981972
+  },
+  {
+    "text": " tail",
+    "startMs": 24970,
+    "endMs": 25230,
+    "timestampMs": 25500,
+    "confidence": 0.988112
+  },
+  {
+    "text": ",",
+    "startMs": 25230,
+    "endMs": 25360,
+    "timestampMs": 25780,
+    "confidence": 0.9139
+  },
+  {
+    "text": " and",
+    "startMs": 25360,
+    "endMs": 25540,
+    "timestampMs": 26000,
+    "confidence": 0.996124
+  },
+  {
+    "text": " the",
+    "startMs": 25540,
+    "endMs": 25870,
+    "timestampMs": 26120,
+    "confidence": 0.997737
+  },
+  {
+    "text": " glue",
+    "startMs": 25870,
+    "endMs": 26000,
+    "timestampMs": 26380,
+    "confidence": 0.994511
+  },
+  {
+    "text": " that",
+    "startMs": 26000,
+    "endMs": 26260,
+    "timestampMs": 26540,
+    "confidence": 0.99865
+  },
+  {
+    "text": " got",
+    "startMs": 26260,
+    "endMs": 26450,
+    "timestampMs": 26700,
+    "confidence": 0.997387
+  },
+  {
+    "text": " rejected",
+    "startMs": 26450,
+    "endMs": 26970,
+    "timestampMs": 27160,
+    "confidence": 0.998772
+  },
+  {
+    "text": " for",
+    "startMs": 26970,
+    "endMs": 27160,
+    "timestampMs": 27400,
+    "confidence": 0.992975
+  },
+  {
+    "text": " being",
+    "startMs": 27160,
+    "endMs": 27480,
+    "timestampMs": 27600,
+    "confidence": 0.9991
+  },
+  {
+    "text": " too",
+    "startMs": 27480,
+    "endMs": 27690,
+    "timestampMs": 27960,
+    "confidence": 0.976809
+  },
+  {
+    "text": " good",
+    "startMs": 27690,
+    "endMs": 27930,
+    "timestampMs": 28180,
+    "confidence": 0.997037
+  },
+  {
+    "text": " at",
+    "startMs": 27930,
+    "endMs": 28060,
+    "timestampMs": 28300,
+    "confidence": 0.995828
+  },
+  {
+    "text": " its",
+    "startMs": 28060,
+    "endMs": 28250,
+    "timestampMs": 28480,
+    "confidence": 0.989572
+  },
+  {
+    "text": " job",
+    "startMs": 28250,
+    "endMs": 28430,
+    "timestampMs": 28820,
+    "confidence": 0.9976
+  },
+  {
+    "text": ".",
+    "startMs": 28430,
+    "endMs": 28720,
+    "timestampMs": 29160,
+    "confidence": 0.919477
+  },
+  {
+    "text": " Let",
+    "startMs": 29300,
+    "endMs": 29440,
+    "timestampMs": 29540,
+    "confidence": 0.986993
+  },
+  {
+    "text": "'s",
+    "startMs": 29440,
+    "endMs": 29660,
+    "timestampMs": 29680,
+    "confidence": 0.997931
+  },
+  {
+    "text": " dig",
+    "startMs": 29660,
+    "endMs": 29710,
+    "timestampMs": 29860,
+    "confidence": 0.995205
+  },
+  {
+    "text": " in",
+    "startMs": 29710,
+    "endMs": 29820,
+    "timestampMs": 30360,
+    "confidence": 0.995475
+  },
+  {
+    "text": ".",
+    "startMs": 29820,
+    "endMs": 29990,
+    "timestampMs": 30780,
+    "confidence": 0.621113
+  },
+  {
+    "text": " The",
+    "startMs": 29990,
+    "endMs": 30690,
+    "timestampMs": 30840,
+    "confidence": 0.870145
+  },
+  {
+    "text": " 1970",
+    "startMs": 30690,
+    "endMs": 32400,
+    "timestampMs": 31440,
+    "confidence": 0.988959
+  },
+  {
+    "text": "s",
+    "startMs": 32400,
+    "endMs": 32540,
+    "timestampMs": 32260,
+    "confidence": 0.929493
+  },
+  {
+    "text": ".",
+    "startMs": 32540,
+    "endMs": 32560,
+    "timestampMs": 32600,
+    "confidence": 0.909372
+  },
+  {
+    "text": " An",
+    "startMs": 32560,
+    "endMs": 32670,
+    "timestampMs": 32640,
+    "confidence": 0.891178
+  },
+  {
+    "text": " Australian",
+    "startMs": 32670,
+    "endMs": 33220,
+    "timestampMs": 33160,
+    "confidence": 0.989768
+  },
+  {
+    "text": " radio",
+    "startMs": 33220,
+    "endMs": 33500,
+    "timestampMs": 33620,
+    "confidence": 0.994896
+  },
+  {
+    "text": " astronomer",
+    "startMs": 33500,
+    "endMs": 34080,
+    "timestampMs": 34100,
+    "confidence": 0.994685
+  },
+  {
+    "text": " named",
+    "startMs": 34080,
+    "endMs": 34430,
+    "timestampMs": 34380,
+    "confidence": 0.95507
+  },
+  {
+    "text": " John",
+    "startMs": 34430,
+    "endMs": 34710,
+    "timestampMs": 34760,
+    "confidence": 0.839213
+  },
+  {
+    "text": " O",
+    "startMs": 34710,
+    "endMs": 34780,
+    "timestampMs": 34960,
+    "confidence": 0.995556
+  },
+  {
+    "text": "'",
+    "startMs": 34780,
+    "endMs": 34850,
+    "timestampMs": 35300,
+    "confidence": 0.997126
+  },
+  {
+    "text": "Sullivan",
+    "startMs": 34850,
+    "endMs": 35510,
+    "timestampMs": 35300,
+    "confidence": 0.983224
+  },
+  {
+    "text": ",",
+    "startMs": 35510,
+    "endMs": 35530,
+    "timestampMs": 35580,
+    "confidence": 0.681643
+  },
+  {
+    "text": " working",
+    "startMs": 35530,
+    "endMs": 35760,
+    "timestampMs": 35760,
+    "confidence": 0.555203
+  },
+  {
+    "text": " in",
+    "startMs": 35760,
+    "endMs": 35840,
+    "timestampMs": 35940,
+    "confidence": 0.904942
+  },
+  {
+    "text": " the",
+    "startMs": 35840,
+    "endMs": 36050,
+    "timestampMs": 36060,
+    "confidence": 0.975937
+  },
+  {
+    "text": " Netherlands",
+    "startMs": 36050,
+    "endMs": 36850,
+    "timestampMs": 36400,
+    "confidence": 0.998778
+  },
+  {
+    "text": ",",
+    "startMs": 36850,
+    "endMs": 37050,
+    "timestampMs": 36860,
+    "confidence": 0.97963
+  },
+  {
+    "text": " is",
+    "startMs": 37050,
+    "endMs": 37100,
+    "timestampMs": 36960,
+    "confidence": 0.993475
+  },
+  {
+    "text": " part",
+    "startMs": 37100,
+    "endMs": 37380,
+    "timestampMs": 37140,
+    "confidence": 0.991692
+  },
+  {
+    "text": " of",
+    "startMs": 37380,
+    "endMs": 37520,
+    "timestampMs": 37240,
+    "confidence": 0.999687
+  },
+  {
+    "text": " a",
+    "startMs": 37520,
+    "endMs": 37590,
+    "timestampMs": 37420,
+    "confidence": 0.993149
+  },
+  {
+    "text": " team",
+    "startMs": 37590,
+    "endMs": 37880,
+    "timestampMs": 37560,
+    "confidence": 0.999687
+  },
+  {
+    "text": " listening",
+    "startMs": 37880,
+    "endMs": 38500,
+    "timestampMs": 37960,
+    "confidence": 0.998906
+  },
+  {
+    "text": " to",
+    "startMs": 38500,
+    "endMs": 38640,
+    "timestampMs": 38140,
+    "confidence": 0.998837
+  },
+  {
+    "text": " the",
+    "startMs": 38640,
+    "endMs": 38850,
+    "timestampMs": 38300,
+    "confidence": 0.999012
+  },
+  {
+    "text": " sky",
+    "startMs": 38850,
+    "endMs": 39060,
+    "timestampMs": 38520,
+    "confidence": 0.999554
+  },
+  {
+    "text": " for",
+    "startMs": 39060,
+    "endMs": 39270,
+    "timestampMs": 38760,
+    "confidence": 0.999161
+  },
+  {
+    "text": " something",
+    "startMs": 39270,
+    "endMs": 40180,
+    "timestampMs": 39060,
+    "confidence": 0.999218
+  },
+  {
+    "text": " wild",
+    "startMs": 40180,
+    "endMs": 40210,
+    "timestampMs": 39580,
+    "confidence": 0.989517
+  },
+  {
+    "text": ".",
+    "startMs": 40210,
+    "endMs": 40390,
+    "timestampMs": 40260,
+    "confidence": 0.480512
+  },
+  {
+    "text": " Tiny",
+    "startMs": 40390,
+    "endMs": 40670,
+    "timestampMs": 40640,
+    "confidence": 0.984001
+  },
+  {
+    "text": " black",
+    "startMs": 40670,
+    "endMs": 41030,
+    "timestampMs": 41040,
+    "confidence": 0.961918
+  },
+  {
+    "text": " holes",
+    "startMs": 41030,
+    "endMs": 41760,
+    "timestampMs": 41460,
+    "confidence": 0.968889
+  },
+  {
+    "text": ",",
+    "startMs": 41760,
+    "endMs": 41760,
+    "timestampMs": 41840,
+    "confidence": 0.857124
+  },
+  {
+    "text": " smaller",
+    "startMs": 41760,
+    "endMs": 42240,
+    "timestampMs": 42180,
+    "confidence": 0.999226
+  },
+  {
+    "text": " than",
+    "startMs": 42240,
+    "endMs": 42510,
+    "timestampMs": 42440,
+    "confidence": 0.998891
+  },
+  {
+    "text": " atoms",
+    "startMs": 42510,
+    "endMs": 42850,
+    "timestampMs": 42820,
+    "confidence": 0.999655
+  },
+  {
+    "text": ",",
+    "startMs": 42850,
+    "endMs": 43200,
+    "timestampMs": 43180,
+    "confidence": 0.936579
+  },
+  {
+    "text": " that",
+    "startMs": 43200,
+    "endMs": 43250,
+    "timestampMs": 43320,
+    "confidence": 0.998281
+  },
+  {
+    "text": " might",
+    "startMs": 43250,
+    "endMs": 43590,
+    "timestampMs": 43600,
+    "confidence": 0.998715
+  },
+  {
+    "text": " explode",
+    "startMs": 43590,
+    "endMs": 44070,
+    "timestampMs": 44060,
+    "confidence": 0.999382
+  },
+  {
+    "text": " and",
+    "startMs": 44070,
+    "endMs": 44260,
+    "timestampMs": 44340,
+    "confidence": 0.996174
+  },
+  {
+    "text": " send",
+    "startMs": 44260,
+    "endMs": 44540,
+    "timestampMs": 44500,
+    "confidence": 0.996538
+  },
+  {
+    "text": " out",
+    "startMs": 44540,
+    "endMs": 44810,
+    "timestampMs": 44620,
+    "confidence": 0.998018
+  },
+  {
+    "text": " a",
+    "startMs": 44810,
+    "endMs": 44860,
+    "timestampMs": 44880,
+    "confidence": 0.99865
+  },
+  {
+    "text": " faint",
+    "startMs": 44860,
+    "endMs": 45150,
+    "timestampMs": 45040,
+    "confidence": 0.983693
+  },
+  {
+    "text": " radio",
+    "startMs": 45150,
+    "endMs": 45490,
+    "timestampMs": 45440,
+    "confidence": 0.997999
+  },
+  {
+    "text": " bl",
+    "startMs": 45490,
+    "endMs": 45620,
+    "timestampMs": 45660,
+    "confidence": 0.924535
+  },
+  {
+    "text": "ip",
+    "startMs": 45620,
+    "endMs": 46080,
+    "timestampMs": 45700,
+    "confidence": 0.998799
+  },
+  {
+    "text": ".",
+    "startMs": 46080,
+    "endMs": 46190,
+    "timestampMs": 46240,
+    "confidence": 0.997603
+  },
+  {
+    "text": " The",
+    "startMs": 46190,
+    "endMs": 46360,
+    "timestampMs": 46340,
+    "confidence": 0.767451
+  },
+  {
+    "text": " problem",
+    "startMs": 46360,
+    "endMs": 47040,
+    "timestampMs": 46640,
+    "confidence": 0.996063
+  },
+  {
+    "text": "?",
+    "startMs": 47040,
+    "endMs": 47150,
+    "timestampMs": 47140,
+    "confidence": 0.978618
+  },
+  {
+    "text": " Those",
+    "startMs": 47150,
+    "endMs": 47360,
+    "timestampMs": 47400,
+    "confidence": 0.898191
+  },
+  {
+    "text": " signals",
+    "startMs": 47360,
+    "endMs": 47680,
+    "timestampMs": 47740,
+    "confidence": 0.822554
+  },
+  {
+    "text": " would",
+    "startMs": 47680,
+    "endMs": 48010,
+    "timestampMs": 47940,
+    "confidence": 0.999153
+  },
+  {
+    "text": " arrive",
+    "startMs": 48010,
+    "endMs": 48400,
+    "timestampMs": 48220,
+    "confidence": 0.998049
+  },
+  {
+    "text": " sm",
+    "startMs": 48400,
+    "endMs": 48540,
+    "timestampMs": 48620,
+    "confidence": 0.990715
+  },
+  {
+    "text": "eared",
+    "startMs": 48540,
+    "endMs": 48870,
+    "timestampMs": 48740,
+    "confidence": 0.999495
+  },
+  {
+    "text": " and",
+    "startMs": 48870,
+    "endMs": 49070,
+    "timestampMs": 48960,
+    "confidence": 0.998041
+  },
+  {
+    "text": " scrambled",
+    "startMs": 49070,
+    "endMs": 49870,
+    "timestampMs": 49480,
+    "confidence": 0.998576
+  },
+  {
+    "text": ".",
+    "startMs": 49870,
+    "endMs": 49980,
+    "timestampMs": 49980,
+    "confidence": 0.907182
+  },
+  {
+    "text": " So",
+    "startMs": 49980,
+    "endMs": 50000,
+    "timestampMs": 50240,
+    "confidence": 0.995634
+  },
+  {
+    "text": ",",
+    "startMs": 50000,
+    "endMs": 50130,
+    "timestampMs": 50380,
+    "confidence": 0.578537
+  },
+  {
+    "text": " the",
+    "startMs": 50130,
+    "endMs": 50330,
+    "timestampMs": 50420,
+    "confidence": 0.998445
+  },
+  {
+    "text": " team",
+    "startMs": 50330,
+    "endMs": 50600,
+    "timestampMs": 50640,
+    "confidence": 0.9995
+  },
+  {
+    "text": " leaned",
+    "startMs": 50600,
+    "endMs": 51000,
+    "timestampMs": 50900,
+    "confidence": 0.998026
+  },
+  {
+    "text": " on",
+    "startMs": 51000,
+    "endMs": 51200,
+    "timestampMs": 51080,
+    "confidence": 0.999108
+  },
+  {
+    "text": " heavy",
+    "startMs": 51200,
+    "endMs": 51460,
+    "timestampMs": 51420,
+    "confidence": 0.994401
+  },
+  {
+    "text": " math",
+    "startMs": 51460,
+    "endMs": 51770,
+    "timestampMs": 51740,
+    "confidence": 0.996117
+  },
+  {
+    "text": " called",
+    "startMs": 51770,
+    "endMs": 52170,
+    "timestampMs": 52000,
+    "confidence": 0.975018
+  },
+  {
+    "text": " fast",
+    "startMs": 52170,
+    "endMs": 52420,
+    "timestampMs": 52460,
+    "confidence": 0.5937
+  },
+  {
+    "text": " Fou",
+    "startMs": 52420,
+    "endMs": 52600,
+    "timestampMs": 52760,
+    "confidence": 0.882159
+  },
+  {
+    "text": "rier",
+    "startMs": 52600,
+    "endMs": 52960,
+    "timestampMs": 52940,
+    "confidence": 0.999949
+  },
+  {
+    "text": " transforms",
+    "startMs": 52960,
+    "endMs": 53960,
+    "timestampMs": 53600,
+    "confidence": 0.819614
+  },
+  {
+    "text": ".",
+    "startMs": 53960,
+    "endMs": 54140,
+    "timestampMs": 54100,
+    "confidence": 0.605299
+  },
+  {
+    "text": " Basically",
+    "startMs": 54140,
+    "endMs": 54670,
+    "timestampMs": 54520,
+    "confidence": 0.995053
+  },
+  {
+    "text": ",",
+    "startMs": 54670,
+    "endMs": 54810,
+    "timestampMs": 54680,
+    "confidence": 0.86917
+  },
+  {
+    "text": " a",
+    "startMs": 54810,
+    "endMs": 54870,
+    "timestampMs": 54820,
+    "confidence": 0.997383
+  },
+  {
+    "text": " way",
+    "startMs": 54870,
+    "endMs": 55100,
+    "timestampMs": 54920,
+    "confidence": 0.999657
+  },
+  {
+    "text": " to",
+    "startMs": 55100,
+    "endMs": 55250,
+    "timestampMs": 55120,
+    "confidence": 0.9991
+  },
+  {
+    "text": " unsc",
+    "startMs": 55250,
+    "endMs": 55550,
+    "timestampMs": 55500,
+    "confidence": 0.997592
+  },
+  {
+    "text": "ram",
+    "startMs": 55550,
+    "endMs": 55780,
+    "timestampMs": 55620,
+    "confidence": 0.99938
+  },
+  {
+    "text": "ble",
+    "startMs": 55780,
+    "endMs": 56020,
+    "timestampMs": 55760,
+    "confidence": 0.997122
+  },
+  {
+    "text": " messy",
+    "startMs": 56020,
+    "endMs": 56380,
+    "timestampMs": 56080,
+    "confidence": 0.989568
+  },
+  {
+    "text": " waves",
+    "startMs": 56380,
+    "endMs": 56960,
+    "timestampMs": 56460,
+    "confidence": 0.998681
+  },
+  {
+    "text": ".",
+    "startMs": 56960,
+    "endMs": 57000,
+    "timestampMs": 57020,
+    "confidence": 0.993017
+  },
+  {
+    "text": " The",
+    "startMs": 57000,
+    "endMs": 57230,
+    "timestampMs": 57120,
+    "confidence": 0.996531
+  },
+  {
+    "text": " result",
+    "startMs": 57230,
+    "endMs": 57830,
+    "timestampMs": 57460,
+    "confidence": 0.99859
+  },
+  {
+    "text": "?",
+    "startMs": 57830,
+    "endMs": 57920,
+    "timestampMs": 58040,
+    "confidence": 0.989783
+  },
+  {
+    "text": " Zero",
+    "startMs": 57920,
+    "endMs": 58220,
+    "timestampMs": 58300,
+    "confidence": 0.979757
+  },
+  {
+    "text": " exploding",
+    "startMs": 58220,
+    "endMs": 58910,
+    "timestampMs": 58920,
+    "confidence": 0.993381
+  },
+  {
+    "text": " black",
+    "startMs": 58910,
+    "endMs": 59300,
+    "timestampMs": 59260,
+    "confidence": 0.997862
+  },
+  {
+    "text": " holes",
+    "startMs": 59300,
+    "endMs": 59660,
+    "timestampMs": 59600,
+    "confidence": 0.99918
+  },
+  {
+    "text": ".",
+    "startMs": 59660,
+    "endMs": 60000,
+    "timestampMs": 60120,
+    "confidence": 0.970065
+  },
+  {
+    "text": " Total",
+    "startMs": 60000,
+    "endMs": 60360,
+    "timestampMs": 60340,
+    "confidence": 0.995918
+  },
+  {
+    "text": " bust",
+    "startMs": 60360,
+    "endMs": 60650,
+    "timestampMs": 60720,
+    "confidence": 0.994704
+  },
+  {
+    "text": ".",
+    "startMs": 60650,
+    "endMs": 61250,
+    "timestampMs": 61300,
+    "confidence": 0.970443
+  },
+  {
+    "text": " Science",
+    "startMs": 61250,
+    "endMs": 61360,
+    "timestampMs": 61580,
+    "confidence": 0.996314
+  },
+  {
+    "text": " can",
+    "startMs": 61360,
+    "endMs": 61570,
+    "timestampMs": 61740,
+    "confidence": 0.998628
+  },
+  {
+    "text": " be",
+    "startMs": 61570,
+    "endMs": 61710,
+    "timestampMs": 61920,
+    "confidence": 0.999729
+  },
+  {
+    "text": " rough",
+    "startMs": 61710,
+    "endMs": 62070,
+    "timestampMs": 62200,
+    "confidence": 0.996386
+  },
+  {
+    "text": ".",
+    "startMs": 62070,
+    "endMs": 62570,
+    "timestampMs": 62780,
+    "confidence": 0.982051
+  },
+  {
+    "text": " Fast",
+    "startMs": 62570,
+    "endMs": 62800,
+    "timestampMs": 63020,
+    "confidence": 0.982396
+  },
+  {
+    "text": " forward",
+    "startMs": 62800,
+    "endMs": 63090,
+    "timestampMs": 63280,
+    "confidence": 0.858954
+  },
+  {
+    "text": " to",
+    "startMs": 63090,
+    "endMs": 63210,
+    "timestampMs": 63460,
+    "confidence": 0.998852
+  },
+  {
+    "text": " the",
+    "startMs": 63210,
+    "endMs": 63420,
+    "timestampMs": 63580,
+    "confidence": 0.995687
+  },
+  {
+    "text": " 1990",
+    "startMs": 63420,
+    "endMs": 64270,
+    "timestampMs": 64040,
+    "confidence": 0.998199
+  },
+  {
+    "text": "s",
+    "startMs": 64270,
+    "endMs": 64350,
+    "timestampMs": 64460,
+    "confidence": 0.995999
+  },
+  {
+    "text": ".",
+    "startMs": 64350,
+    "endMs": 64640,
+    "timestampMs": 64880,
+    "confidence": 0.906293
+  },
+  {
+    "text": " O",
+    "startMs": 64640,
+    "endMs": 64750,
+    "timestampMs": 65000,
+    "confidence": 0.970745
+  },
+  {
+    "text": "'",
+    "startMs": 64750,
+    "endMs": 64860,
+    "timestampMs": 65240,
+    "confidence": 0.998694
+  },
+  {
+    "text": "Sullivan",
+    "startMs": 64860,
+    "endMs": 65220,
+    "timestampMs": 65240,
+    "confidence": 0.996303
+  },
+  {
+    "text": "'s",
+    "startMs": 65220,
+    "endMs": 65360,
+    "timestampMs": 65500,
+    "confidence": 0.996162
+  },
+  {
+    "text": " team",
+    "startMs": 65360,
+    "endMs": 65600,
+    "timestampMs": 65640,
+    "confidence": 0.963304
+  },
+  {
+    "text": " at",
+    "startMs": 65600,
+    "endMs": 65880,
+    "timestampMs": 65840,
+    "confidence": 0.972542
+  },
+  {
+    "text": " CS",
+    "startMs": 65880,
+    "endMs": 66230,
+    "timestampMs": 66200,
+    "confidence": 0.99159
+  },
+  {
+    "text": "IRO",
+    "startMs": 66230,
+    "endMs": 66580,
+    "timestampMs": 66700,
+    "confidence": 0.998557
+  },
+  {
+    "text": ",",
+    "startMs": 66580,
+    "endMs": 66880,
+    "timestampMs": 67020,
+    "confidence": 0.93511
+  },
+  {
+    "text": " Australia",
+    "startMs": 66880,
+    "endMs": 67400,
+    "timestampMs": 67440,
+    "confidence": 0.745287
+  },
+  {
+    "text": "'s",
+    "startMs": 67400,
+    "endMs": 67520,
+    "timestampMs": 67660,
+    "confidence": 0.998064
+  },
+  {
+    "text": " national",
+    "startMs": 67520,
+    "endMs": 68120,
+    "timestampMs": 67980,
+    "confidence": 0.714297
+  },
+  {
+    "text": " science",
+    "startMs": 68120,
+    "endMs": 68640,
+    "timestampMs": 68380,
+    "confidence": 0.997489
+  },
+  {
+    "text": " agency",
+    "startMs": 68640,
+    "endMs": 69250,
+    "timestampMs": 68840,
+    "confidence": 0.999382
+  },
+  {
+    "text": ",",
+    "startMs": 69250,
+    "endMs": 69250,
+    "timestampMs": 69200,
+    "confidence": 0.963207
+  },
+  {
+    "text": " faces",
+    "startMs": 69250,
+    "endMs": 69620,
+    "timestampMs": 69460,
+    "confidence": 0.998464
+  },
+  {
+    "text": " a",
+    "startMs": 69620,
+    "endMs": 69690,
+    "timestampMs": 69720,
+    "confidence": 0.999607
+  },
+  {
+    "text": " new",
+    "startMs": 69690,
+    "endMs": 69910,
+    "timestampMs": 69920,
+    "confidence": 0.999752
+  },
+  {
+    "text": " problem",
+    "startMs": 69910,
+    "endMs": 70660,
+    "timestampMs": 70360,
+    "confidence": 0.99963
+  },
+  {
+    "text": ".",
+    "startMs": 70660,
+    "endMs": 70900,
+    "timestampMs": 70880,
+    "confidence": 0.985567
+  },
+  {
+    "text": " Indo",
+    "startMs": 70900,
+    "endMs": 70960,
+    "timestampMs": 71200,
+    "confidence": 0.943811
+  },
+  {
+    "text": "ors",
+    "startMs": 70960,
+    "endMs": 71180,
+    "timestampMs": 71420,
+    "confidence": 0.999945
+  },
+  {
+    "text": ",",
+    "startMs": 71180,
+    "endMs": 71330,
+    "timestampMs": 71680,
+    "confidence": 0.968897
+  },
+  {
+    "text": " radio",
+    "startMs": 71330,
+    "endMs": 71700,
+    "timestampMs": 71940,
+    "confidence": 0.997558
+  },
+  {
+    "text": " signals",
+    "startMs": 71700,
+    "endMs": 72230,
+    "timestampMs": 72320,
+    "confidence": 0.998833
+  },
+  {
+    "text": " bounce",
+    "startMs": 72230,
+    "endMs": 72670,
+    "timestampMs": 72640,
+    "confidence": 0.997196
+  },
+  {
+    "text": " off",
+    "startMs": 72670,
+    "endMs": 72920,
+    "timestampMs": 72860,
+    "confidence": 0.998037
+  },
+  {
+    "text": " walls",
+    "startMs": 72920,
+    "endMs": 73270,
+    "timestampMs": 73360,
+    "confidence": 0.991439
+  },
+  {
+    "text": ",",
+    "startMs": 73270,
+    "endMs": 73530,
+    "timestampMs": 73700,
+    "confidence": 0.985932
+  },
+  {
+    "text": " desks",
+    "startMs": 73530,
+    "endMs": 74080,
+    "timestampMs": 73920,
+    "confidence": 0.735784
+  },
+  {
+    "text": ",",
+    "startMs": 74080,
+    "endMs": 74080,
+    "timestampMs": 74060,
+    "confidence": 0.966416
+  },
+  {
+    "text": " and",
+    "startMs": 74080,
+    "endMs": 74290,
+    "timestampMs": 74340,
+    "confidence": 0.999611
+  },
+  {
+    "text": " your",
+    "startMs": 74290,
+    "endMs": 74570,
+    "timestampMs": 74480,
+    "confidence": 0.996953
+  },
+  {
+    "text": " fridge",
+    "startMs": 74570,
+    "endMs": 75110,
+    "timestampMs": 74840,
+    "confidence": 0.999283
+  },
+  {
+    "text": " and",
+    "startMs": 75110,
+    "endMs": 75200,
+    "timestampMs": 75200,
+    "confidence": 0.548884
+  },
+  {
+    "text": " arrive",
+    "startMs": 75200,
+    "endMs": 75620,
+    "timestampMs": 75540,
+    "confidence": 0.99704
+  },
+  {
+    "text": " all",
+    "startMs": 75620,
+    "endMs": 75830,
+    "timestampMs": 75800,
+    "confidence": 0.997444
+  },
+  {
+    "text": " j",
+    "startMs": 75830,
+    "endMs": 75900,
+    "timestampMs": 76120,
+    "confidence": 0.998866
+  },
+  {
+    "text": "umbled",
+    "startMs": 75900,
+    "endMs": 76310,
+    "timestampMs": 76300,
+    "confidence": 0.998338
+  },
+  {
+    "text": ".",
+    "startMs": 76310,
+    "endMs": 76760,
+    "timestampMs": 76820,
+    "confidence": 0.995402
+  },
+  {
+    "text": " Sound",
+    "startMs": 76760,
+    "endMs": 76880,
+    "timestampMs": 77000,
+    "confidence": 0.990178
+  },
+  {
+    "text": " familiar",
+    "startMs": 76880,
+    "endMs": 77440,
+    "timestampMs": 77400,
+    "confidence": 0.999676
+  },
+  {
+    "text": "?",
+    "startMs": 77440,
+    "endMs": 77650,
+    "timestampMs": 77900,
+    "confidence": 0.998517
+  },
+  {
+    "text": " So",
+    "startMs": 77650,
+    "endMs": 77930,
+    "timestampMs": 78220,
+    "confidence": 0.993604
+  },
+  {
+    "text": ",",
+    "startMs": 77930,
+    "endMs": 77980,
+    "timestampMs": 78360,
+    "confidence": 0.795065
+  },
+  {
+    "text": " they",
+    "startMs": 77980,
+    "endMs": 78210,
+    "timestampMs": 78460,
+    "confidence": 0.998266
+  },
+  {
+    "text": " use",
+    "startMs": 78210,
+    "endMs": 78420,
+    "timestampMs": 78640,
+    "confidence": 0.782198
+  },
+  {
+    "text": " the",
+    "startMs": 78420,
+    "endMs": 78680,
+    "timestampMs": 78820,
+    "confidence": 0.992263
+  },
+  {
+    "text": " same",
+    "startMs": 78680,
+    "endMs": 78910,
+    "timestampMs": 79080,
+    "confidence": 0.999645
+  },
+  {
+    "text": " kind",
+    "startMs": 78910,
+    "endMs": 79190,
+    "timestampMs": 79320,
+    "confidence": 0.995851
+  },
+  {
+    "text": " of",
+    "startMs": 79190,
+    "endMs": 79360,
+    "timestampMs": 79480,
+    "confidence": 0.994146
+  },
+  {
+    "text": " math",
+    "startMs": 79360,
+    "endMs": 80080,
+    "timestampMs": 79720,
+    "confidence": 0.986359
+  },
+  {
+    "text": ".",
+    "startMs": 80080,
+    "endMs": 80080,
+    "timestampMs": 80060,
+    "confidence": 0.714692
+  },
+  {
+    "text": " Split",
+    "startMs": 80120,
+    "endMs": 80480,
+    "timestampMs": 80420,
+    "confidence": 0.990557
+  },
+  {
+    "text": " one",
+    "startMs": 80480,
+    "endMs": 80690,
+    "timestampMs": 80800,
+    "confidence": 0.992006
+  },
+  {
+    "text": " big",
+    "startMs": 80690,
+    "endMs": 80920,
+    "timestampMs": 81060,
+    "confidence": 0.994408
+  },
+  {
+    "text": " signal",
+    "startMs": 80920,
+    "endMs": 81380,
+    "timestampMs": 81400,
+    "confidence": 0.996797
+  },
+  {
+    "text": " into",
+    "startMs": 81380,
+    "endMs": 81690,
+    "timestampMs": 81660,
+    "confidence": 0.994799
+  },
+  {
+    "text": " lots",
+    "startMs": 81690,
+    "endMs": 82040,
+    "timestampMs": 82020,
+    "confidence": 0.996877
+  },
+  {
+    "text": " of",
+    "startMs": 82040,
+    "endMs": 82150,
+    "timestampMs": 82220,
+    "confidence": 0.999455
+  },
+  {
+    "text": " small",
+    "startMs": 82150,
+    "endMs": 82520,
+    "timestampMs": 82460,
+    "confidence": 0.996934
+  },
+  {
+    "text": " ones",
+    "startMs": 82520,
+    "endMs": 83040,
+    "timestampMs": 82780,
+    "confidence": 0.997607
+  },
+  {
+    "text": ",",
+    "startMs": 83040,
+    "endMs": 83100,
+    "timestampMs": 83180,
+    "confidence": 0.966966
+  },
+  {
+    "text": " send",
+    "startMs": 83100,
+    "endMs": 83320,
+    "timestampMs": 83320,
+    "confidence": 0.97606
+  },
+  {
+    "text": " them",
+    "startMs": 83320,
+    "endMs": 83600,
+    "timestampMs": 83520,
+    "confidence": 0.995661
+  },
+  {
+    "text": " side",
+    "startMs": 83600,
+    "endMs": 83880,
+    "timestampMs": 83760,
+    "confidence": 0.99511
+  },
+  {
+    "text": " by",
+    "startMs": 83880,
+    "endMs": 84020,
+    "timestampMs": 83900,
+    "confidence": 0.730957
+  },
+  {
+    "text": " side",
+    "startMs": 84020,
+    "endMs": 84300,
+    "timestampMs": 84300,
+    "confidence": 0.998407
+  },
+  {
+    "text": ",",
+    "startMs": 84300,
+    "endMs": 84580,
+    "timestampMs": 84540,
+    "confidence": 0.925403
+  },
+  {
+    "text": " and",
+    "startMs": 84580,
+    "endMs": 84640,
+    "timestampMs": 84720,
+    "confidence": 0.772563
+  },
+  {
+    "text": " stitch",
+    "startMs": 84640,
+    "endMs": 84990,
+    "timestampMs": 85000,
+    "confidence": 0.987027
+  },
+  {
+    "text": " them",
+    "startMs": 84990,
+    "endMs": 85160,
+    "timestampMs": 85260,
+    "confidence": 0.918657
+  },
+  {
+    "text": " back",
+    "startMs": 85160,
+    "endMs": 85360,
+    "timestampMs": 85420,
+    "confidence": 0.980524
+  },
+  {
+    "text": " together",
+    "startMs": 85360,
+    "endMs": 85760,
+    "timestampMs": 85820,
+    "confidence": 0.549545
+  },
+  {
+    "text": " on",
+    "startMs": 85760,
+    "endMs": 85910,
+    "timestampMs": 85980,
+    "confidence": 0.998597
+  },
+  {
+    "text": " the",
+    "startMs": 85910,
+    "endMs": 86130,
+    "timestampMs": 86080,
+    "confidence": 0.999005
+  },
+  {
+    "text": " other",
+    "startMs": 86130,
+    "endMs": 86760,
+    "timestampMs": 86240,
+    "confidence": 0.999138
+  },
+  {
+    "text": " end",
+    "startMs": 86760,
+    "endMs": 86990,
+    "timestampMs": 86540,
+    "confidence": 0.998251
+  },
+  {
+    "text": ".",
+    "startMs": 86990,
+    "endMs": 87070,
+    "timestampMs": 87080,
+    "confidence": 0.998178
+  },
+  {
+    "text": " In",
+    "startMs": 87070,
+    "endMs": 87140,
+    "timestampMs": 87200,
+    "confidence": 0.993225
+  },
+  {
+    "text": " 1996",
+    "startMs": 87140,
+    "endMs": 88070,
+    "timestampMs": 87880,
+    "confidence": 0.998536
+  },
+  {
+    "text": ",",
+    "startMs": 88070,
+    "endMs": 88230,
+    "timestampMs": 88360,
+    "confidence": 0.980086
+  },
+  {
+    "text": " the",
+    "startMs": 88230,
+    "endMs": 88460,
+    "timestampMs": 88540,
+    "confidence": 0.991567
+  },
+  {
+    "text": " US",
+    "startMs": 88460,
+    "endMs": 88610,
+    "timestampMs": 88800,
+    "confidence": 0.633583
+  },
+  {
+    "text": " granted",
+    "startMs": 88610,
+    "endMs": 89160,
+    "timestampMs": 89200,
+    "confidence": 0.993494
+  },
+  {
+    "text": " CS",
+    "startMs": 89160,
+    "endMs": 89310,
+    "timestampMs": 89620,
+    "confidence": 0.998163
+  },
+  {
+    "text": "IRO",
+    "startMs": 89310,
+    "endMs": 89540,
+    "timestampMs": 89980,
+    "confidence": 0.999274
+  },
+  {
+    "text": " a",
+    "startMs": 89540,
+    "endMs": 89650,
+    "timestampMs": 90340,
+    "confidence": 0.995543
+  },
+  {
+    "text": " patent",
+    "startMs": 89650,
+    "endMs": 90080,
+    "timestampMs": 90560,
+    "confidence": 0.999508
+  },
+  {
+    "text": ".",
+    "startMs": 90080,
+    "endMs": 90320,
+    "timestampMs": 91180,
+    "confidence": 0.988542
+  },
+  {
+    "text": " When",
+    "startMs": 90320,
+    "endMs": 90640,
+    "timestampMs": 91340,
+    "confidence": 0.997078
+  },
+  {
+    "text": " big",
+    "startMs": 90640,
+    "endMs": 91160,
+    "timestampMs": 91600,
+    "confidence": 0.991136
+  },
+  {
+    "text": " tech",
+    "startMs": 91160,
+    "endMs": 91190,
+    "timestampMs": 91820,
+    "confidence": 0.994552
+  },
+  {
+    "text": " companies",
+    "startMs": 91190,
+    "endMs": 91870,
+    "timestampMs": 92180,
+    "confidence": 0.999169
+  },
+  {
+    "text": " used",
+    "startMs": 91870,
+    "endMs": 92180,
+    "timestampMs": 92420,
+    "confidence": 0.986007
+  },
+  {
+    "text": " it",
+    "startMs": 92180,
+    "endMs": 92480,
+    "timestampMs": 92540,
+    "confidence": 0.994328
+  },
+  {
+    "text": " without",
+    "startMs": 92480,
+    "endMs": 92800,
+    "timestampMs": 92760,
+    "confidence": 0.968965
+  },
+  {
+    "text": " paying",
+    "startMs": 92800,
+    "endMs": 93380,
+    "timestampMs": 93140,
+    "confidence": 0.999096
+  },
+  {
+    "text": ",",
+    "startMs": 93380,
+    "endMs": 93460,
+    "timestampMs": 93560,
+    "confidence": 0.98653
+  },
+  {
+    "text": " CS",
+    "startMs": 93460,
+    "endMs": 93520,
+    "timestampMs": 93800,
+    "confidence": 0.998715
+  },
+  {
+    "text": "IRO",
+    "startMs": 93520,
+    "endMs": 93740,
+    "timestampMs": 94200,
+    "confidence": 0.999163
+  },
+  {
+    "text": " went",
+    "startMs": 93740,
+    "endMs": 94030,
+    "timestampMs": 94440,
+    "confidence": 0.997847
+  },
+  {
+    "text": " to",
+    "startMs": 94030,
+    "endMs": 94170,
+    "timestampMs": 94680,
+    "confidence": 0.999493
+  },
+  {
+    "text": " court",
+    "startMs": 94170,
+    "endMs": 94600,
+    "timestampMs": 94940,
+    "confidence": 0.998235
+  },
+  {
+    "text": ".",
+    "startMs": 94600,
+    "endMs": 94760,
+    "timestampMs": 95380,
+    "confidence": 0.994344
+  },
+  {
+    "text": " By",
+    "startMs": 94760,
+    "endMs": 95450,
+    "timestampMs": 95560,
+    "confidence": 0.996892
+  },
+  {
+    "text": " 2015",
+    "startMs": 95450,
+    "endMs": 95790,
+    "timestampMs": 96180,
+    "confidence": 0.998285
+  },
+  {
+    "text": ",",
+    "startMs": 95790,
+    "endMs": 95930,
+    "timestampMs": 96660,
+    "confidence": 0.988342
+  },
+  {
+    "text": " the",
+    "startMs": 95930,
+    "endMs": 96150,
+    "timestampMs": 96800,
+    "confidence": 0.995843
+  },
+  {
+    "text": " settlements",
+    "startMs": 96150,
+    "endMs": 96960,
+    "timestampMs": 97100,
+    "confidence": 0.996599
+  },
+  {
+    "text": " had",
+    "startMs": 96960,
+    "endMs": 97180,
+    "timestampMs": 97320,
+    "confidence": 0.987667
+  },
+  {
+    "text": " brought",
+    "startMs": 97180,
+    "endMs": 97700,
+    "timestampMs": 97480,
+    "confidence": 0.988979
+  },
+  {
+    "text": " in",
+    "startMs": 97700,
+    "endMs": 97840,
+    "timestampMs": 97660,
+    "confidence": 0.996348
+  },
+  {
+    "text": " more",
+    "startMs": 97840,
+    "endMs": 98130,
+    "timestampMs": 97780,
+    "confidence": 0.998201
+  },
+  {
+    "text": " than",
+    "startMs": 98130,
+    "endMs": 98460,
+    "timestampMs": 98000,
+    "confidence": 0.997748
+  },
+  {
+    "text": " $",
+    "startMs": 98460,
+    "endMs": 98490,
+    "timestampMs": 99140,
+    "confidence": 0.756416
+  },
+  {
+    "text": "450",
+    "startMs": 98490,
+    "endMs": 99280,
+    "timestampMs": 99140,
+    "confidence": 0.998837
+  },
+  {
+    "text": " million",
+    "startMs": 99280,
+    "endMs": 99760,
+    "timestampMs": 99700,
+    "confidence": 0.847146
+  },
+  {
+    "text": ".",
+    "startMs": 99760,
+    "endMs": 99760,
+    "timestampMs": 100480,
+    "confidence": 0.88865
+  },
+  {
+    "text": " Not",
+    "startMs": 99760,
+    "endMs": 100020,
+    "timestampMs": 100960,
+    "confidence": 0.997904
+  },
+  {
+    "text": " bad",
+    "startMs": 100020,
+    "endMs": 100280,
+    "timestampMs": 101240,
+    "confidence": 0.999073
+  },
+  {
+    "text": " for",
+    "startMs": 100280,
+    "endMs": 100540,
+    "timestampMs": 101440,
+    "confidence": 0.996942
+  },
+  {
+    "text": " a",
+    "startMs": 100540,
+    "endMs": 100760,
+    "timestampMs": 101600,
+    "confidence": 0.997672
+  },
+  {
+    "text": " black",
+    "startMs": 100760,
+    "endMs": 101050,
+    "timestampMs": 101800,
+    "confidence": 0.99357
+  },
+  {
+    "text": " hole",
+    "startMs": 101050,
+    "endMs": 101390,
+    "timestampMs": 102000,
+    "confidence": 0.960048
+  },
+  {
+    "text": " search",
+    "startMs": 101390,
+    "endMs": 101910,
+    "timestampMs": 102260,
+    "confidence": 0.991045
+  },
+  {
+    "text": " that",
+    "startMs": 101910,
+    "endMs": 102250,
+    "timestampMs": 102480,
+    "confidence": 0.997973
+  },
+  {
+    "text": " found",
+    "startMs": 102250,
+    "endMs": 102680,
+    "timestampMs": 102720,
+    "confidence": 0.997801
+  },
+  {
+    "text": " nothing",
+    "startMs": 102680,
+    "endMs": 103600,
+    "timestampMs": 103140,
+    "confidence": 0.998018
+  },
+  {
+    "text": ".",
+    "startMs": 103600,
+    "endMs": 103690,
+    "timestampMs": 103640,
+    "confidence": 0.94135
+  },
+  {
+    "text": " Oh",
+    "startMs": 103690,
+    "endMs": 103760,
+    "timestampMs": 103900,
+    "confidence": 0.967658
+  },
+  {
+    "text": ",",
+    "startMs": 103760,
+    "endMs": 103910,
+    "timestampMs": 104000,
+    "confidence": 0.942633
+  },
+  {
+    "text": " and",
+    "startMs": 103910,
+    "endMs": 104170,
+    "timestampMs": 104200,
+    "confidence": 0.994989
+  },
+  {
+    "text": " the",
+    "startMs": 104170,
+    "endMs": 104420,
+    "timestampMs": 104320,
+    "confidence": 0.997908
+  },
+  {
+    "text": " name",
+    "startMs": 104420,
+    "endMs": 105040,
+    "timestampMs": 104560,
+    "confidence": 0.999359
+  },
+  {
+    "text": "?",
+    "startMs": 105040,
+    "endMs": 105070,
+    "timestampMs": 105160,
+    "confidence": 0.996426
+  },
+  {
+    "text": " Wi",
+    "startMs": 105070,
+    "endMs": 105210,
+    "timestampMs": 105420,
+    "confidence": 0.542435
+  },
+  {
+    "text": "-",
+    "startMs": 105210,
+    "endMs": 105290,
+    "timestampMs": 105420,
+    "confidence": 0.991662
+  },
+  {
+    "text": "Fi",
+    "startMs": 105290,
+    "endMs": 105460,
+    "timestampMs": 105540,
+    "confidence": 0.86623
+  },
+  {
+    "text": " does",
+    "startMs": 105460,
+    "endMs": 105840,
+    "timestampMs": 105740,
+    "confidence": 0.980784
+  },
+  {
+    "text": " not",
+    "startMs": 105840,
+    "endMs": 106080,
+    "timestampMs": 106100,
+    "confidence": 0.947643
+  },
+  {
+    "text": " stand",
+    "startMs": 106080,
+    "endMs": 106400,
+    "timestampMs": 106380,
+    "confidence": 0.750075
+  },
+  {
+    "text": " for",
+    "startMs": 106400,
+    "endMs": 106570,
+    "timestampMs": 106640,
+    "confidence": 0.999588
+  },
+  {
+    "text": " wireless",
+    "startMs": 106570,
+    "endMs": 107030,
+    "timestampMs": 107140,
+    "confidence": 0.723899
+  },
+  {
+    "text": " fidelity",
+    "startMs": 107030,
+    "endMs": 107490,
+    "timestampMs": 107600,
+    "confidence": 0.985567
+  },
+  {
+    "text": ".",
+    "startMs": 107490,
+    "endMs": 107650,
+    "timestampMs": 108180,
+    "confidence": 0.978487
+  },
+  {
+    "text": " One",
+    "startMs": 107650,
+    "endMs": 107940,
+    "timestampMs": 108300,
+    "confidence": 0.996295
+  },
+  {
+    "text": " of",
+    "startMs": 107940,
+    "endMs": 108110,
+    "timestampMs": 108380,
+    "confidence": 0.997619
+  },
+  {
+    "text": " the",
+    "startMs": 108110,
+    "endMs": 108140,
+    "timestampMs": 108480,
+    "confidence": 0.995775
+  },
+  {
+    "text": " people",
+    "startMs": 108140,
+    "endMs": 108470,
+    "timestampMs": 108660,
+    "confidence": 0.998776
+  },
+  {
+    "text": " who",
+    "startMs": 108470,
+    "endMs": 108620,
+    "timestampMs": 108800,
+    "confidence": 0.995847
+  },
+  {
+    "text": " picked",
+    "startMs": 108620,
+    "endMs": 108960,
+    "timestampMs": 109040,
+    "confidence": 0.996447
+  },
+  {
+    "text": " it",
+    "startMs": 108960,
+    "endMs": 109080,
+    "timestampMs": 109220,
+    "confidence": 0.991473
+  },
+  {
+    "text": " said",
+    "startMs": 109080,
+    "endMs": 109300,
+    "timestampMs": 109380,
+    "confidence": 0.909635
+  },
+  {
+    "text": " it",
+    "startMs": 109300,
+    "endMs": 109410,
+    "timestampMs": 109620,
+    "confidence": 0.996542
+  },
+  {
+    "text": " plainly",
+    "startMs": 109410,
+    "endMs": 109810,
+    "timestampMs": 109880,
+    "confidence": 0.999085
+  },
+  {
+    "text": ".",
+    "startMs": 109810,
+    "endMs": 110090,
+    "timestampMs": 110260,
+    "confidence": 0.837152
+  },
+  {
+    "text": " It",
+    "startMs": 110090,
+    "endMs": 110360,
+    "timestampMs": 110480,
+    "confidence": 0.977545
+  },
+  {
+    "text": " doesn",
+    "startMs": 110360,
+    "endMs": 110370,
+    "timestampMs": 110660,
+    "confidence": 0.939499
+  },
+  {
+    "text": "'t",
+    "startMs": 110370,
+    "endMs": 110560,
+    "timestampMs": 110660,
+    "confidence": 0.999825
+  },
+  {
+    "text": " stand",
+    "startMs": 110560,
+    "endMs": 110880,
+    "timestampMs": 110940,
+    "confidence": 0.761505
+  },
+  {
+    "text": " for",
+    "startMs": 110880,
+    "endMs": 111150,
+    "timestampMs": 111140,
+    "confidence": 0.999664
+  },
+  {
+    "text": " anything",
+    "startMs": 111150,
+    "endMs": 112000,
+    "timestampMs": 111480,
+    "confidence": 0.998003
+  },
+  {
+    "text": ".",
+    "startMs": 112000,
+    "endMs": 112150,
+    "timestampMs": 111920,
+    "confidence": 0.831322
+  },
+  {
+    "text": " The",
+    "startMs": 112150,
+    "endMs": 112420,
+    "timestampMs": 112240,
+    "confidence": 0.994332
+  },
+  {
+    "text": " real",
+    "startMs": 112420,
+    "endMs": 112790,
+    "timestampMs": 112440,
+    "confidence": 0.994082
+  },
+  {
+    "text": " technical",
+    "startMs": 112790,
+    "endMs": 113600,
+    "timestampMs": 112840,
+    "confidence": 0.99346
+  },
+  {
+    "text": " name",
+    "startMs": 113600,
+    "endMs": 114010,
+    "timestampMs": 113140,
+    "confidence": 0.998407
+  },
+  {
+    "text": " was",
+    "startMs": 114010,
+    "endMs": 114230,
+    "timestampMs": 113520,
+    "confidence": 0.99731
+  },
+  {
+    "text": " IEEE",
+    "startMs": 114230,
+    "endMs": 114640,
+    "timestampMs": 114320,
+    "confidence": 0.973546
+  },
+  {
+    "text": " 802",
+    "startMs": 114640,
+    "endMs": 115410,
+    "timestampMs": 115120,
+    "confidence": 0.931319
+  },
+  {
+    "text": ".",
+    "startMs": 115410,
+    "endMs": 115680,
+    "timestampMs": 115480,
+    "confidence": 0.975135
+  },
+  {
+    "text": "11",
+    "startMs": 115680,
+    "endMs": 116210,
+    "timestampMs": 115920,
+    "confidence": 0.999255
+  },
+  {
+    "text": "b",
+    "startMs": 116210,
+    "endMs": 116500,
+    "timestampMs": 116240,
+    "confidence": 0.807428
+  },
+  {
+    "text": " direct",
+    "startMs": 116500,
+    "endMs": 116900,
+    "timestampMs": 116860,
+    "confidence": 0.377596
+  },
+  {
+    "text": " sequence",
+    "startMs": 116900,
+    "endMs": 117920,
+    "timestampMs": 117440,
+    "confidence": 0.951815
+  },
+  {
+    "text": ".",
+    "startMs": 117920,
+    "endMs": 117980,
+    "timestampMs": 118000,
+    "confidence": 0.974193
+  },
+  {
+    "text": " So",
+    "startMs": 117980,
+    "endMs": 118200,
+    "timestampMs": 118380,
+    "confidence": 0.924852
+  },
+  {
+    "text": ",",
+    "startMs": 118200,
+    "endMs": 118480,
+    "timestampMs": 118680,
+    "confidence": 0.57365
+  },
+  {
+    "text": " yeah",
+    "startMs": 118480,
+    "endMs": 118830,
+    "timestampMs": 118840,
+    "confidence": 0.924717
+  },
+  {
+    "text": ".",
+    "startMs": 118830,
+    "endMs": 119200,
+    "timestampMs": 119280,
+    "confidence": 0.569333
+  },
+  {
+    "text": " Good",
+    "startMs": 119200,
+    "endMs": 119360,
+    "timestampMs": 119440,
+    "confidence": 0.913232
+  },
+  {
+    "text": " call",
+    "startMs": 119360,
+    "endMs": 119680,
+    "timestampMs": 119720,
+    "confidence": 0.97395
+  },
+  {
+    "text": ",",
+    "startMs": 119680,
+    "endMs": 119680,
+    "timestampMs": 119880,
+    "confidence": 0.936326
+  },
+  {
+    "text": " marketing",
+    "startMs": 119680,
+    "endMs": 120600,
+    "timestampMs": 120120,
+    "confidence": 0.927511
+  },
+  {
+    "text": ".",
+    "startMs": 120600,
+    "endMs": 120990,
+    "timestampMs": 121000,
+    "confidence": 0.849927
+  },
+  {
+    "text": " Speaking",
+    "startMs": 120990,
+    "endMs": 121270,
+    "timestampMs": 121480,
+    "confidence": 0.985124
+  },
+  {
+    "text": " of",
+    "startMs": 121270,
+    "endMs": 121360,
+    "timestampMs": 121760,
+    "confidence": 0.999546
+  },
+  {
+    "text": " names",
+    "startMs": 121360,
+    "endMs": 121740,
+    "timestampMs": 122180,
+    "confidence": 0.998205
+  },
+  {
+    "text": ",",
+    "startMs": 121740,
+    "endMs": 121890,
+    "timestampMs": 122440,
+    "confidence": 0.932718
+  },
+  {
+    "text": " let",
+    "startMs": 121890,
+    "endMs": 122120,
+    "timestampMs": 122640,
+    "confidence": 0.986101
+  },
+  {
+    "text": "'s",
+    "startMs": 122120,
+    "endMs": 122280,
+    "timestampMs": 122740,
+    "confidence": 0.998932
+  },
+  {
+    "text": " meet",
+    "startMs": 122280,
+    "endMs": 122570,
+    "timestampMs": 122920,
+    "confidence": 0.983933
+  },
+  {
+    "text": " the",
+    "startMs": 122570,
+    "endMs": 122800,
+    "timestampMs": 123180,
+    "confidence": 0.983535
+  },
+  {
+    "text": " Viking",
+    "startMs": 122800,
+    "endMs": 123260,
+    "timestampMs": 123460,
+    "confidence": 0.718652
+  },
+  {
+    "text": " in",
+    "startMs": 123260,
+    "endMs": 123410,
+    "timestampMs": 123660,
+    "confidence": 0.995452
+  },
+  {
+    "text": " your",
+    "startMs": 123410,
+    "endMs": 123710,
+    "timestampMs": 123800,
+    "confidence": 0.998422
+  },
+  {
+    "text": " pocket",
+    "startMs": 123710,
+    "endMs": 124160,
+    "timestampMs": 124140,
+    "confidence": 0.994681
+  },
+  {
+    "text": ".",
+    "startMs": 124160,
+    "endMs": 124660,
+    "timestampMs": 124640,
+    "confidence": 0.756445
+  },
+  {
+    "text": " In",
+    "startMs": 124660,
+    "endMs": 124670,
+    "timestampMs": 124780,
+    "confidence": 0.738429
+  },
+  {
+    "text": " 1996",
+    "startMs": 124670,
+    "endMs": 125800,
+    "timestampMs": 125620,
+    "confidence": 0.998942
+  },
+  {
+    "text": ",",
+    "startMs": 125800,
+    "endMs": 126080,
+    "timestampMs": 126200,
+    "confidence": 0.993642
+  },
+  {
+    "text": " engineers",
+    "startMs": 126080,
+    "endMs": 126480,
+    "timestampMs": 126440,
+    "confidence": 0.94077
+  },
+  {
+    "text": " from",
+    "startMs": 126480,
+    "endMs": 126720,
+    "timestampMs": 126760,
+    "confidence": 0.933234
+  },
+  {
+    "text": " Intel",
+    "startMs": 126720,
+    "endMs": 127110,
+    "timestampMs": 127220,
+    "confidence": 0.996588
+  },
+  {
+    "text": ",",
+    "startMs": 127110,
+    "endMs": 127260,
+    "timestampMs": 127600,
+    "confidence": 0.991431
+  },
+  {
+    "text": " Eric",
+    "startMs": 127260,
+    "endMs": 127570,
+    "timestampMs": 127780,
+    "confidence": 0.96283
+  },
+  {
+    "text": "sson",
+    "startMs": 127570,
+    "endMs": 127880,
+    "timestampMs": 127980,
+    "confidence": 0.934146
+  },
+  {
+    "text": ",",
+    "startMs": 127880,
+    "endMs": 128090,
+    "timestampMs": 128080,
+    "confidence": 0.90684
+  },
+  {
+    "text": " and",
+    "startMs": 128090,
+    "endMs": 128260,
+    "timestampMs": 128280,
+    "confidence": 0.998372
+  },
+  {
+    "text": " Nokia",
+    "startMs": 128260,
+    "endMs": 128650,
+    "timestampMs": 128700,
+    "confidence": 0.994844
+  },
+  {
+    "text": " met",
+    "startMs": 128650,
+    "endMs": 128880,
+    "timestampMs": 129060,
+    "confidence": 0.931303
+  },
+  {
+    "text": " to",
+    "startMs": 128880,
+    "endMs": 129030,
+    "timestampMs": 129280,
+    "confidence": 0.999096
+  },
+  {
+    "text": " agree",
+    "startMs": 129030,
+    "endMs": 129420,
+    "timestampMs": 129540,
+    "confidence": 0.999275
+  },
+  {
+    "text": " on",
+    "startMs": 129420,
+    "endMs": 129570,
+    "timestampMs": 129760,
+    "confidence": 0.996504
+  },
+  {
+    "text": " one",
+    "startMs": 129570,
+    "endMs": 129800,
+    "timestampMs": 130160,
+    "confidence": 0.994784
+  },
+  {
+    "text": " short",
+    "startMs": 129800,
+    "endMs": 130190,
+    "timestampMs": 130540,
+    "confidence": 0.990985
+  },
+  {
+    "text": "-",
+    "startMs": 130190,
+    "endMs": 130260,
+    "timestampMs": 130800,
+    "confidence": 0.792597
+  },
+  {
+    "text": "range",
+    "startMs": 130260,
+    "endMs": 130650,
+    "timestampMs": 130820,
+    "confidence": 0.997078
+  },
+  {
+    "text": " radio",
+    "startMs": 130650,
+    "endMs": 131040,
+    "timestampMs": 131200,
+    "confidence": 0.998833
+  },
+  {
+    "text": " standard",
+    "startMs": 131040,
+    "endMs": 131660,
+    "timestampMs": 131640,
+    "confidence": 0.998121
+  },
+  {
+    "text": ".",
+    "startMs": 131660,
+    "endMs": 132160,
+    "timestampMs": 132000,
+    "confidence": 0.992665
+  },
+  {
+    "text": " They",
+    "startMs": 132160,
+    "endMs": 132190,
+    "timestampMs": 132300,
+    "confidence": 0.941927
+  },
+  {
+    "text": " needed",
+    "startMs": 132190,
+    "endMs": 132480,
+    "timestampMs": 132500,
+    "confidence": 0.943576
+  },
+  {
+    "text": " a",
+    "startMs": 132480,
+    "endMs": 132560,
+    "timestampMs": 132760,
+    "confidence": 0.853455
+  },
+  {
+    "text": " cod",
+    "startMs": 132560,
+    "endMs": 132820,
+    "timestampMs": 132920,
+    "confidence": 0.615304
+  },
+  {
+    "text": "ename",
+    "startMs": 132820,
+    "endMs": 133280,
+    "timestampMs": 133180,
+    "confidence": 0.993324
+  },
+  {
+    "text": ",",
+    "startMs": 133280,
+    "endMs": 133280,
+    "timestampMs": 133260,
+    "confidence": 0.831154
+  },
+  {
+    "text": " and",
+    "startMs": 133470,
+    "endMs": 133500,
+    "timestampMs": 133580,
+    "confidence": 0.99958
+  },
+  {
+    "text": " Intel",
+    "startMs": 133500,
+    "endMs": 133880,
+    "timestampMs": 133940,
+    "confidence": 0.998049
+  },
+  {
+    "text": "'s",
+    "startMs": 133880,
+    "endMs": 134030,
+    "timestampMs": 134180,
+    "confidence": 0.999413
+  },
+  {
+    "text": " Jim",
+    "startMs": 134030,
+    "endMs": 134250,
+    "timestampMs": 134400,
+    "confidence": 0.995773
+  },
+  {
+    "text": " Kard",
+    "startMs": 134250,
+    "endMs": 134550,
+    "timestampMs": 134700,
+    "confidence": 0.68372
+  },
+  {
+    "text": "ak",
+    "startMs": 134550,
+    "endMs": 134700,
+    "timestampMs": 134840,
+    "confidence": 0.348992
+  },
+  {
+    "text": " suggested",
+    "startMs": 134700,
+    "endMs": 135380,
+    "timestampMs": 135440,
+    "confidence": 0.995061
+  },
+  {
+    "text": " Bluetooth",
+    "startMs": 135380,
+    "endMs": 136060,
+    "timestampMs": 136040,
+    "confidence": 0.885311
+  },
+  {
+    "text": ".",
+    "startMs": 136060,
+    "endMs": 136430,
+    "timestampMs": 136760,
+    "confidence": 0.997858
+  },
+  {
+    "text": " It",
+    "startMs": 136430,
+    "endMs": 136430,
+    "timestampMs": 136840,
+    "confidence": 0.992332
+  },
+  {
+    "text": "'s",
+    "startMs": 136430,
+    "endMs": 136760,
+    "timestampMs": 136980,
+    "confidence": 0.992214
+  },
+  {
+    "text": " named",
+    "startMs": 136760,
+    "endMs": 136960,
+    "timestampMs": 137140,
+    "confidence": 0.999066
+  },
+  {
+    "text": " after",
+    "startMs": 136960,
+    "endMs": 137350,
+    "timestampMs": 137440,
+    "confidence": 0.99915
+  },
+  {
+    "text": " Har",
+    "startMs": 137350,
+    "endMs": 137600,
+    "timestampMs": 137760,
+    "confidence": 0.551229
+  },
+  {
+    "text": "ald",
+    "startMs": 137600,
+    "endMs": 137780,
+    "timestampMs": 137920,
+    "confidence": 0.989653
+  },
+  {
+    "text": " \"",
+    "startMs": 137780,
+    "endMs": 137850,
+    "timestampMs": 138220,
+    "confidence": 0.872357
+  },
+  {
+    "text": "Blu",
+    "startMs": 137850,
+    "endMs": 138100,
+    "timestampMs": 138280,
+    "confidence": 0.879216
+  },
+  {
+    "text": "etooth",
+    "startMs": 138100,
+    "endMs": 138520,
+    "timestampMs": 138600,
+    "confidence": 0.981768
+  },
+  {
+    "text": "\"",
+    "startMs": 138520,
+    "endMs": 138600,
+    "timestampMs": 138860,
+    "confidence": 0.984455
+  },
+  {
+    "text": " G",
+    "startMs": 138600,
+    "endMs": 138660,
+    "timestampMs": 138860,
+    "confidence": 0.957161
+  },
+  {
+    "text": "orm",
+    "startMs": 138660,
+    "endMs": 138880,
+    "timestampMs": 138920,
+    "confidence": 0.955168
+  },
+  {
+    "text": "sen",
+    "startMs": 138880,
+    "endMs": 139100,
+    "timestampMs": 139200,
+    "confidence": 0.534266
+  },
+  {
+    "text": ",",
+    "startMs": 139100,
+    "endMs": 139360,
+    "timestampMs": 139520,
+    "confidence": 0.984992
+  },
+  {
+    "text": " a",
+    "startMs": 139360,
+    "endMs": 139510,
+    "timestampMs": 139720,
+    "confidence": 0.999146
+  },
+  {
+    "text": " 10",
+    "startMs": 139510,
+    "endMs": 139790,
+    "timestampMs": 139860,
+    "confidence": 0.905098
+  },
+  {
+    "text": "th",
+    "startMs": 139790,
+    "endMs": 139940,
+    "timestampMs": 140320,
+    "confidence": 0.999478
+  },
+  {
+    "text": " century",
+    "startMs": 139940,
+    "endMs": 140350,
+    "timestampMs": 140320,
+    "confidence": 0.524654
+  },
+  {
+    "text": " king",
+    "startMs": 140350,
+    "endMs": 140600,
+    "timestampMs": 140660,
+    "confidence": 0.938826
+  },
+  {
+    "text": " who",
+    "startMs": 140600,
+    "endMs": 140790,
+    "timestampMs": 140880,
+    "confidence": 0.985432
+  },
+  {
+    "text": " united",
+    "startMs": 140790,
+    "endMs": 141160,
+    "timestampMs": 141240,
+    "confidence": 0.992154
+  },
+  {
+    "text": " Denmark",
+    "startMs": 141160,
+    "endMs": 141600,
+    "timestampMs": 141760,
+    "confidence": 0.998993
+  },
+  {
+    "text": " and",
+    "startMs": 141600,
+    "endMs": 141820,
+    "timestampMs": 142020,
+    "confidence": 0.998986
+  },
+  {
+    "text": " Norway",
+    "startMs": 141820,
+    "endMs": 142160,
+    "timestampMs": 142440,
+    "confidence": 0.999508
+  },
+  {
+    "text": ".",
+    "startMs": 142160,
+    "endMs": 142380,
+    "timestampMs": 143380,
+    "confidence": 0.995345
+  },
+  {
+    "text": " His",
+    "startMs": 142380,
+    "endMs": 142830,
+    "timestampMs": 143660,
+    "confidence": 0.894504
+  },
+  {
+    "text": " nickname",
+    "startMs": 142830,
+    "endMs": 143530,
+    "timestampMs": 144060,
+    "confidence": 0.998711
+  },
+  {
+    "text": " came",
+    "startMs": 143530,
+    "endMs": 143940,
+    "timestampMs": 144340,
+    "confidence": 0.996075
+  },
+  {
+    "text": " from",
+    "startMs": 143940,
+    "endMs": 144350,
+    "timestampMs": 144520,
+    "confidence": 0.99886
+  },
+  {
+    "text": " a",
+    "startMs": 144350,
+    "endMs": 144450,
+    "timestampMs": 144740,
+    "confidence": 0.996683
+  },
+  {
+    "text": " dead",
+    "startMs": 144450,
+    "endMs": 144880,
+    "timestampMs": 144920,
+    "confidence": 0.989087
+  },
+  {
+    "text": " tooth",
+    "startMs": 144880,
+    "endMs": 145200,
+    "timestampMs": 145280,
+    "confidence": 0.885483
+  },
+  {
+    "text": " that",
+    "startMs": 145200,
+    "endMs": 145360,
+    "timestampMs": 145500,
+    "confidence": 0.711286
+  },
+  {
+    "text": " looked",
+    "startMs": 145360,
+    "endMs": 145680,
+    "timestampMs": 145660,
+    "confidence": 0.81715
+  },
+  {
+    "text": " dark",
+    "startMs": 145680,
+    "endMs": 145970,
+    "timestampMs": 146020,
+    "confidence": 0.973996
+  },
+  {
+    "text": " blue",
+    "startMs": 145970,
+    "endMs": 146260,
+    "timestampMs": 146340,
+    "confidence": 0.94069
+  },
+  {
+    "text": "-",
+    "startMs": 146260,
+    "endMs": 146330,
+    "timestampMs": 146540,
+    "confidence": 0.797149
+  },
+  {
+    "text": "gray",
+    "startMs": 146330,
+    "endMs": 146610,
+    "timestampMs": 146620,
+    "confidence": 0.652905
+  },
+  {
+    "text": ".",
+    "startMs": 146610,
+    "endMs": 147030,
+    "timestampMs": 147200,
+    "confidence": 0.99655
+  },
+  {
+    "text": " The",
+    "startMs": 147030,
+    "endMs": 147200,
+    "timestampMs": 147340,
+    "confidence": 0.996576
+  },
+  {
+    "text": " idea",
+    "startMs": 147200,
+    "endMs": 147320,
+    "timestampMs": 147680,
+    "confidence": 0.99976
+  },
+  {
+    "text": "?",
+    "startMs": 147320,
+    "endMs": 147530,
+    "timestampMs": 148020,
+    "confidence": 0.987276
+  },
+  {
+    "text": " He",
+    "startMs": 147530,
+    "endMs": 147670,
+    "timestampMs": 148300,
+    "confidence": 0.998452
+  },
+  {
+    "text": " united",
+    "startMs": 147670,
+    "endMs": 148200,
+    "timestampMs": 148660,
+    "confidence": 0.994867
+  },
+  {
+    "text": " kingdoms",
+    "startMs": 148200,
+    "endMs": 148680,
+    "timestampMs": 149140,
+    "confidence": 0.9755
+  },
+  {
+    "text": ",",
+    "startMs": 148680,
+    "endMs": 148810,
+    "timestampMs": 149400,
+    "confidence": 0.804249
+  },
+  {
+    "text": " and",
+    "startMs": 148810,
+    "endMs": 149030,
+    "timestampMs": 149620,
+    "confidence": 0.997425
+  },
+  {
+    "text": " this",
+    "startMs": 149030,
+    "endMs": 149440,
+    "timestampMs": 149820,
+    "confidence": 0.996333
+  },
+  {
+    "text": " tech",
+    "startMs": 149440,
+    "endMs": 149610,
+    "timestampMs": 150060,
+    "confidence": 0.998502
+  },
+  {
+    "text": " would",
+    "startMs": 149610,
+    "endMs": 149970,
+    "timestampMs": 150240,
+    "confidence": 0.995638
+  },
+  {
+    "text": " unite",
+    "startMs": 149970,
+    "endMs": 150330,
+    "timestampMs": 150520,
+    "confidence": 0.99838
+  },
+  {
+    "text": " phones",
+    "startMs": 150330,
+    "endMs": 150760,
+    "timestampMs": 150900,
+    "confidence": 0.99822
+  },
+  {
+    "text": " and",
+    "startMs": 150760,
+    "endMs": 150970,
+    "timestampMs": 151100,
+    "confidence": 0.998631
+  },
+  {
+    "text": " computers",
+    "startMs": 150970,
+    "endMs": 151600,
+    "timestampMs": 151500,
+    "confidence": 0.999466
+  },
+  {
+    "text": ".",
+    "startMs": 151600,
+    "endMs": 151920,
+    "timestampMs": 152000,
+    "confidence": 0.993093
+  },
+  {
+    "text": " It",
+    "startMs": 151920,
+    "endMs": 152060,
+    "timestampMs": 152140,
+    "confidence": 0.998643
+  },
+  {
+    "text": " was",
+    "startMs": 152060,
+    "endMs": 152260,
+    "timestampMs": 152340,
+    "confidence": 0.999043
+  },
+  {
+    "text": " only",
+    "startMs": 152260,
+    "endMs": 152530,
+    "timestampMs": 152640,
+    "confidence": 0.998513
+  },
+  {
+    "text": " supposed",
+    "startMs": 152530,
+    "endMs": 153080,
+    "timestampMs": 152960,
+    "confidence": 0.997546
+  },
+  {
+    "text": " to",
+    "startMs": 153080,
+    "endMs": 153220,
+    "timestampMs": 153140,
+    "confidence": 0.999561
+  },
+  {
+    "text": " be",
+    "startMs": 153220,
+    "endMs": 153360,
+    "timestampMs": 153240,
+    "confidence": 0.999295
+  },
+  {
+    "text": " a",
+    "startMs": 153360,
+    "endMs": 153450,
+    "timestampMs": 153480,
+    "confidence": 0.997478
+  },
+  {
+    "text": " placeholder",
+    "startMs": 153450,
+    "endMs": 154390,
+    "timestampMs": 153840,
+    "confidence": 0.952407
+  },
+  {
+    "text": ".",
+    "startMs": 154390,
+    "endMs": 154400,
+    "timestampMs": 154380,
+    "confidence": 0.957894
+  },
+  {
+    "text": " The",
+    "startMs": 154400,
+    "endMs": 154610,
+    "timestampMs": 154580,
+    "confidence": 0.995786
+  },
+  {
+    "text": " favorite",
+    "startMs": 154610,
+    "endMs": 155180,
+    "timestampMs": 154860,
+    "confidence": 0.87792
+  },
+  {
+    "text": " was",
+    "startMs": 155180,
+    "endMs": 155340,
+    "timestampMs": 155100,
+    "confidence": 0.998849
+  },
+  {
+    "text": " Pan",
+    "startMs": 155340,
+    "endMs": 155530,
+    "timestampMs": 155500,
+    "confidence": 0.38873
+  },
+  {
+    "text": ",",
+    "startMs": 155530,
+    "endMs": 155900,
+    "timestampMs": 155860,
+    "confidence": 0.9328
+  },
+  {
+    "text": " but",
+    "startMs": 155900,
+    "endMs": 155950,
+    "timestampMs": 156040,
+    "confidence": 0.946146
+  },
+  {
+    "text": " it",
+    "startMs": 155950,
+    "endMs": 156160,
+    "timestampMs": 156260,
+    "confidence": 0.993657
+  },
+  {
+    "text": " already",
+    "startMs": 156160,
+    "endMs": 156510,
+    "timestampMs": 156540,
+    "confidence": 0.980845
+  },
+  {
+    "text": " had",
+    "startMs": 156510,
+    "endMs": 156780,
+    "timestampMs": 156780,
+    "confidence": 0.99235
+  },
+  {
+    "text": " tens",
+    "startMs": 156780,
+    "endMs": 157040,
+    "timestampMs": 157080,
+    "confidence": 0.734325
+  },
+  {
+    "text": " of",
+    "startMs": 157040,
+    "endMs": 157280,
+    "timestampMs": 157440,
+    "confidence": 0.842631
+  },
+  {
+    "text": " thousands",
+    "startMs": 157280,
+    "endMs": 157860,
+    "timestampMs": 157740,
+    "confidence": 0.916287
+  },
+  {
+    "text": " of",
+    "startMs": 157860,
+    "endMs": 157990,
+    "timestampMs": 157980,
+    "confidence": 0.99942
+  },
+  {
+    "text": " hits",
+    "startMs": 157990,
+    "endMs": 158250,
+    "timestampMs": 158120,
+    "confidence": 0.998738
+  },
+  {
+    "text": " online",
+    "startMs": 158250,
+    "endMs": 158830,
+    "timestampMs": 158600,
+    "confidence": 0.995023
+  },
+  {
+    "text": ".",
+    "startMs": 158830,
+    "endMs": 158830,
+    "timestampMs": 159000,
+    "confidence": 0.981017
+  },
+  {
+    "text": " A",
+    "startMs": 158830,
+    "endMs": 159070,
+    "timestampMs": 159240,
+    "confidence": 0.995653
+  },
+  {
+    "text": " trademark",
+    "startMs": 159070,
+    "endMs": 159470,
+    "timestampMs": 159620,
+    "confidence": 0.99907
+  },
+  {
+    "text": " search",
+    "startMs": 159470,
+    "endMs": 159860,
+    "timestampMs": 159880,
+    "confidence": 0.998891
+  },
+  {
+    "text": " for",
+    "startMs": 159860,
+    "endMs": 160050,
+    "timestampMs": 160220,
+    "confidence": 0.998772
+  },
+  {
+    "text": " radio",
+    "startMs": 160050,
+    "endMs": 160370,
+    "timestampMs": 160580,
+    "confidence": 0.854761
+  },
+  {
+    "text": " wire",
+    "startMs": 160370,
+    "endMs": 160630,
+    "timestampMs": 160860,
+    "confidence": 0.976055
+  },
+  {
+    "text": " couldn",
+    "startMs": 160630,
+    "endMs": 161020,
+    "timestampMs": 161140,
+    "confidence": 0.994636
+  },
+  {
+    "text": "'t",
+    "startMs": 161020,
+    "endMs": 161140,
+    "timestampMs": 161220,
+    "confidence": 0.999958
+  },
+  {
+    "text": " finish",
+    "startMs": 161140,
+    "endMs": 161530,
+    "timestampMs": 161480,
+    "confidence": 0.999504
+  },
+  {
+    "text": " in",
+    "startMs": 161530,
+    "endMs": 161650,
+    "timestampMs": 161680,
+    "confidence": 0.997181
+  },
+  {
+    "text": " time",
+    "startMs": 161650,
+    "endMs": 161920,
+    "timestampMs": 161920,
+    "confidence": 0.999542
+  },
+  {
+    "text": ".",
+    "startMs": 161920,
+    "endMs": 162280,
+    "timestampMs": 162120,
+    "confidence": 0.917403
+  },
+  {
+    "text": " So",
+    "startMs": 162280,
+    "endMs": 162330,
+    "timestampMs": 162460,
+    "confidence": 0.692331
+  },
+  {
+    "text": ",",
+    "startMs": 162330,
+    "endMs": 162480,
+    "timestampMs": 162460,
+    "confidence": 0.950389
+  },
+  {
+    "text": " the",
+    "startMs": 162480,
+    "endMs": 162700,
+    "timestampMs": 162760,
+    "confidence": 0.966431
+  },
+  {
+    "text": " Viking",
+    "startMs": 162700,
+    "endMs": 163140,
+    "timestampMs": 163140,
+    "confidence": 0.877467
+  },
+  {
+    "text": " with",
+    "startMs": 163140,
+    "endMs": 163430,
+    "timestampMs": 163340,
+    "confidence": 0.941605
+  },
+  {
+    "text": " the",
+    "startMs": 163430,
+    "endMs": 163650,
+    "timestampMs": 163520,
+    "confidence": 0.897044
+  },
+  {
+    "text": " bad",
+    "startMs": 163650,
+    "endMs": 163870,
+    "timestampMs": 163720,
+    "confidence": 0.870377
+  },
+  {
+    "text": " tooth",
+    "startMs": 163870,
+    "endMs": 164230,
+    "timestampMs": 164060,
+    "confidence": 0.99774
+  },
+  {
+    "text": " won",
+    "startMs": 164230,
+    "endMs": 164450,
+    "timestampMs": 164340,
+    "confidence": 0.987995
+  },
+  {
+    "text": " by",
+    "startMs": 164450,
+    "endMs": 164580,
+    "timestampMs": 164580,
+    "confidence": 0.994977
+  },
+  {
+    "text": " default",
+    "startMs": 164580,
+    "endMs": 165320,
+    "timestampMs": 164980,
+    "confidence": 0.999424
+  },
+  {
+    "text": ".",
+    "startMs": 165320,
+    "endMs": 165470,
+    "timestampMs": 165460,
+    "confidence": 0.852498
+  },
+  {
+    "text": " And",
+    "startMs": 165470,
+    "endMs": 165540,
+    "timestampMs": 165580,
+    "confidence": 0.981566
+  },
+  {
+    "text": " that",
+    "startMs": 165540,
+    "endMs": 165830,
+    "timestampMs": 165760,
+    "confidence": 0.982815
+  },
+  {
+    "text": " logo",
+    "startMs": 165830,
+    "endMs": 166120,
+    "timestampMs": 166100,
+    "confidence": 0.99822
+  },
+  {
+    "text": "?",
+    "startMs": 166120,
+    "endMs": 166570,
+    "timestampMs": 166580,
+    "confidence": 0.992877
+  },
+  {
+    "text": " It",
+    "startMs": 166570,
+    "endMs": 166580,
+    "timestampMs": 166680,
+    "confidence": 0.96642
+  },
+  {
+    "text": "'s",
+    "startMs": 166580,
+    "endMs": 166740,
+    "timestampMs": 166820,
+    "confidence": 0.997466
+  },
+  {
+    "text": " two",
+    "startMs": 166740,
+    "endMs": 167000,
+    "timestampMs": 167140,
+    "confidence": 0.983851
+  },
+  {
+    "text": " ancient",
+    "startMs": 167000,
+    "endMs": 167610,
+    "timestampMs": 167640,
+    "confidence": 0.978709
+  },
+  {
+    "text": " runes",
+    "startMs": 167610,
+    "endMs": 168040,
+    "timestampMs": 168060,
+    "confidence": 0.981339
+  },
+  {
+    "text": ",",
+    "startMs": 168040,
+    "endMs": 168400,
+    "timestampMs": 168420,
+    "confidence": 0.566707
+  },
+  {
+    "text": " the",
+    "startMs": 168400,
+    "endMs": 168440,
+    "timestampMs": 168580,
+    "confidence": 0.625752
+  },
+  {
+    "text": " king",
+    "startMs": 168440,
+    "endMs": 168610,
+    "timestampMs": 168720,
+    "confidence": 0.842433
+  },
+  {
+    "text": "'s",
+    "startMs": 168610,
+    "endMs": 168720,
+    "timestampMs": 168900,
+    "confidence": 0.999386
+  },
+  {
+    "text": " initials",
+    "startMs": 168720,
+    "endMs": 169350,
+    "timestampMs": 169180,
+    "confidence": 0.999314
+  },
+  {
+    "text": " \"",
+    "startMs": 169350,
+    "endMs": 169370,
+    "timestampMs": 169600,
+    "confidence": 0.373537
+  },
+  {
+    "text": "H",
+    "startMs": 169370,
+    "endMs": 169420,
+    "timestampMs": 169620,
+    "confidence": 0.918674
+  },
+  {
+    "text": "\"",
+    "startMs": 169420,
+    "endMs": 169490,
+    "timestampMs": 169620,
+    "confidence": 0.988559
+  },
+  {
+    "text": " and",
+    "startMs": 169490,
+    "endMs": 169710,
+    "timestampMs": 169840,
+    "confidence": 0.997938
+  },
+  {
+    "text": " \"",
+    "startMs": 169710,
+    "endMs": 169770,
+    "timestampMs": 170020,
+    "confidence": 0.999112
+  },
+  {
+    "text": "B",
+    "startMs": 169770,
+    "endMs": 169840,
+    "timestampMs": 170140,
+    "confidence": 0.994435
+  },
+  {
+    "text": "\"",
+    "startMs": 169840,
+    "endMs": 169920,
+    "timestampMs": 170320,
+    "confidence": 0.790468
+  },
+  {
+    "text": " mashed",
+    "startMs": 169920,
+    "endMs": 170330,
+    "timestampMs": 170660,
+    "confidence": 0.969034
+  },
+  {
+    "text": " together",
+    "startMs": 170330,
+    "endMs": 170890,
+    "timestampMs": 171100,
+    "confidence": 0.999455
+  },
+  {
+    "text": ".",
+    "startMs": 170890,
+    "endMs": 171090,
+    "timestampMs": 171620,
+    "confidence": 0.997368
+  },
+  {
+    "text": " Every",
+    "startMs": 171090,
+    "endMs": 171630,
+    "timestampMs": 171880,
+    "confidence": 0.995839
+  },
+  {
+    "text": " time",
+    "startMs": 171630,
+    "endMs": 171750,
+    "timestampMs": 172100,
+    "confidence": 0.994158
+  },
+  {
+    "text": " you",
+    "startMs": 171750,
+    "endMs": 171970,
+    "timestampMs": 172280,
+    "confidence": 0.998936
+  },
+  {
+    "text": " pair",
+    "startMs": 171970,
+    "endMs": 172220,
+    "timestampMs": 172460,
+    "confidence": 0.890877
+  },
+  {
+    "text": " your",
+    "startMs": 172220,
+    "endMs": 172500,
+    "timestampMs": 172680,
+    "confidence": 0.99464
+  },
+  {
+    "text": " ear",
+    "startMs": 172500,
+    "endMs": 172710,
+    "timestampMs": 172880,
+    "confidence": 0.998418
+  },
+  {
+    "text": "b",
+    "startMs": 172710,
+    "endMs": 172780,
+    "timestampMs": 173000,
+    "confidence": 0.960545
+  },
+  {
+    "text": "uds",
+    "startMs": 172780,
+    "endMs": 172990,
+    "timestampMs": 173060,
+    "confidence": 0.999783
+  },
+  {
+    "text": ",",
+    "startMs": 172990,
+    "endMs": 173290,
+    "timestampMs": 173340,
+    "confidence": 0.986873
+  },
+  {
+    "text": " you",
+    "startMs": 173290,
+    "endMs": 173330,
+    "timestampMs": 173460,
+    "confidence": 0.976209
+  },
+  {
+    "text": "'re",
+    "startMs": 173330,
+    "endMs": 173380,
+    "timestampMs": 173520,
+    "confidence": 0.995649
+  },
+  {
+    "text": " looking",
+    "startMs": 173380,
+    "endMs": 173650,
+    "timestampMs": 173720,
+    "confidence": 0.996512
+  },
+  {
+    "text": " at",
+    "startMs": 173650,
+    "endMs": 173760,
+    "timestampMs": 173860,
+    "confidence": 0.870426
+  },
+  {
+    "text": " a",
+    "startMs": 173760,
+    "endMs": 173920,
+    "timestampMs": 174120,
+    "confidence": 0.915473
+  },
+  {
+    "text": " thousand",
+    "startMs": 173920,
+    "endMs": 174410,
+    "timestampMs": 174440,
+    "confidence": 0.847637
+  },
+  {
+    "text": "-",
+    "startMs": 174410,
+    "endMs": 174470,
+    "timestampMs": 174580,
+    "confidence": 0.93472
+  },
+  {
+    "text": "year",
+    "startMs": 174470,
+    "endMs": 174710,
+    "timestampMs": 174620,
+    "confidence": 0.999291
+  },
+  {
+    "text": "-",
+    "startMs": 174710,
+    "endMs": 174770,
+    "timestampMs": 174760,
+    "confidence": 0.962487
+  },
+  {
+    "text": "old",
+    "startMs": 174770,
+    "endMs": 174950,
+    "timestampMs": 174780,
+    "confidence": 0.999428
+  },
+  {
+    "text": " aut",
+    "startMs": 174950,
+    "endMs": 175120,
+    "timestampMs": 175100,
+    "confidence": 0.997522
+  },
+  {
+    "text": "ograph",
+    "startMs": 175120,
+    "endMs": 175680,
+    "timestampMs": 175320,
+    "confidence": 0.99771
+  },
+  {
+    "text": ".",
+    "startMs": 175680,
+    "endMs": 175890,
+    "timestampMs": 176020,
+    "confidence": 0.984917
+  },
+  {
+    "text": " Next",
+    "startMs": 175890,
+    "endMs": 175920,
+    "timestampMs": 176180,
+    "confidence": 0.986956
+  },
+  {
+    "text": " stop",
+    "startMs": 175920,
+    "endMs": 176160,
+    "timestampMs": 176500,
+    "confidence": 0.674492
+  },
+  {
+    "text": ",",
+    "startMs": 176160,
+    "endMs": 176280,
+    "timestampMs": 176760,
+    "confidence": 0.60745
+  },
+  {
+    "text": " your",
+    "startMs": 176280,
+    "endMs": 176650,
+    "timestampMs": 176840,
+    "confidence": 0.995148
+  },
+  {
+    "text": " kitchen",
+    "startMs": 176650,
+    "endMs": 176950,
+    "timestampMs": 177260,
+    "confidence": 0.998719
+  },
+  {
+    "text": ".",
+    "startMs": 176950,
+    "endMs": 177200,
+    "timestampMs": 177940,
+    "confidence": 0.829576
+  },
+  {
+    "text": " Percy",
+    "startMs": 177200,
+    "endMs": 177900,
+    "timestampMs": 178200,
+    "confidence": 0.866838
+  },
+  {
+    "text": " Spencer",
+    "startMs": 177900,
+    "endMs": 178220,
+    "timestampMs": 178620,
+    "confidence": 0.987577
+  },
+  {
+    "text": " was",
+    "startMs": 178220,
+    "endMs": 178470,
+    "timestampMs": 178840,
+    "confidence": 0.996208
+  },
+  {
+    "text": " a",
+    "startMs": 178470,
+    "endMs": 178550,
+    "timestampMs": 179100,
+    "confidence": 0.997539
+  },
+  {
+    "text": " self",
+    "startMs": 178550,
+    "endMs": 178890,
+    "timestampMs": 179280,
+    "confidence": 0.999573
+  },
+  {
+    "text": "-",
+    "startMs": 178890,
+    "endMs": 178970,
+    "timestampMs": 179460,
+    "confidence": 0.997086
+  },
+  {
+    "text": "t",
+    "startMs": 178970,
+    "endMs": 179050,
+    "timestampMs": 179520,
+    "confidence": 0.999527
+  },
+  {
+    "text": "aught",
+    "startMs": 179050,
+    "endMs": 179520,
+    "timestampMs": 179520,
+    "confidence": 0.998807
+  },
+  {
+    "text": " farm",
+    "startMs": 179520,
+    "endMs": 179840,
+    "timestampMs": 179900,
+    "confidence": 0.933732
+  },
+  {
+    "text": " boy",
+    "startMs": 179840,
+    "endMs": 180000,
+    "timestampMs": 180080,
+    "confidence": 0.543
+  },
+  {
+    "text": " from",
+    "startMs": 180000,
+    "endMs": 180250,
+    "timestampMs": 180300,
+    "confidence": 0.999336
+  },
+  {
+    "text": " Maine",
+    "startMs": 180250,
+    "endMs": 180560,
+    "timestampMs": 180640,
+    "confidence": 0.999081
+  },
+  {
+    "text": " who",
+    "startMs": 180560,
+    "endMs": 180750,
+    "timestampMs": 180820,
+    "confidence": 0.938847
+  },
+  {
+    "text": " became",
+    "startMs": 180750,
+    "endMs": 181130,
+    "timestampMs": 181060,
+    "confidence": 0.996284
+  },
+  {
+    "text": " a",
+    "startMs": 181130,
+    "endMs": 181220,
+    "timestampMs": 181320,
+    "confidence": 0.998281
+  },
+  {
+    "text": " top",
+    "startMs": 181220,
+    "endMs": 181380,
+    "timestampMs": 181520,
+    "confidence": 0.998719
+  },
+  {
+    "text": " engineer",
+    "startMs": 181380,
+    "endMs": 181880,
+    "timestampMs": 181920,
+    "confidence": 0.998414
+  },
+  {
+    "text": " at",
+    "startMs": 181880,
+    "endMs": 182000,
+    "timestampMs": 182180,
+    "confidence": 0.998894
+  },
+  {
+    "text": " Ray",
+    "startMs": 182000,
+    "endMs": 182190,
+    "timestampMs": 182320,
+    "confidence": 0.988638
+  },
+  {
+    "text": "the",
+    "startMs": 182190,
+    "endMs": 182380,
+    "timestampMs": 182540,
+    "confidence": 0.996911
+  },
+  {
+    "text": "on",
+    "startMs": 182380,
+    "endMs": 182490,
+    "timestampMs": 182640,
+    "confidence": 0.999849
+  },
+  {
+    "text": ",",
+    "startMs": 182490,
+    "endMs": 182610,
+    "timestampMs": 182940,
+    "confidence": 0.868023
+  },
+  {
+    "text": " working",
+    "startMs": 182610,
+    "endMs": 183100,
+    "timestampMs": 183160,
+    "confidence": 0.998689
+  },
+  {
+    "text": " on",
+    "startMs": 183100,
+    "endMs": 183170,
+    "timestampMs": 183460,
+    "confidence": 0.999203
+  },
+  {
+    "text": " magnet",
+    "startMs": 183170,
+    "endMs": 183550,
+    "timestampMs": 183700,
+    "confidence": 0.876349
+  },
+  {
+    "text": "rons",
+    "startMs": 183550,
+    "endMs": 183730,
+    "timestampMs": 184060,
+    "confidence": 0.999275
+  },
+  {
+    "text": ",",
+    "startMs": 183730,
+    "endMs": 183920,
+    "timestampMs": 184420,
+    "confidence": 0.702143
+  },
+  {
+    "text": " the",
+    "startMs": 183920,
+    "endMs": 184420,
+    "timestampMs": 184560,
+    "confidence": 0.994283
+  },
+  {
+    "text": " tubes",
+    "startMs": 184420,
+    "endMs": 184430,
+    "timestampMs": 184780,
+    "confidence": 0.99563
+  },
+  {
+    "text": " that",
+    "startMs": 184430,
+    "endMs": 184670,
+    "timestampMs": 184980,
+    "confidence": 0.992714
+  },
+  {
+    "text": " powered",
+    "startMs": 184670,
+    "endMs": 185200,
+    "timestampMs": 185240,
+    "confidence": 0.996907
+  },
+  {
+    "text": " radar",
+    "startMs": 185200,
+    "endMs": 185540,
+    "timestampMs": 185620,
+    "confidence": 0.994224
+  },
+  {
+    "text": " in",
+    "startMs": 185540,
+    "endMs": 185670,
+    "timestampMs": 185840,
+    "confidence": 0.99508
+  },
+  {
+    "text": " World",
+    "startMs": 185670,
+    "endMs": 186010,
+    "timestampMs": 185980,
+    "confidence": 0.913851
+  },
+  {
+    "text": " War",
+    "startMs": 186010,
+    "endMs": 186200,
+    "timestampMs": 186180,
+    "confidence": 0.999378
+  },
+  {
+    "text": " II",
+    "startMs": 186200,
+    "endMs": 186340,
+    "timestampMs": 186460,
+    "confidence": 0.93524
+  },
+  {
+    "text": ".",
+    "startMs": 186340,
+    "endMs": 186740,
+    "timestampMs": 186980,
+    "confidence": 0.999264
+  },
+  {
+    "text": " One",
+    "startMs": 186740,
+    "endMs": 186940,
+    "timestampMs": 187160,
+    "confidence": 0.998487
+  },
+  {
+    "text": " day",
+    "startMs": 186940,
+    "endMs": 186980,
+    "timestampMs": 187420,
+    "confidence": 0.999706
+  },
+  {
+    "text": ",",
+    "startMs": 186980,
+    "endMs": 187070,
+    "timestampMs": 187720,
+    "confidence": 0.981901
+  },
+  {
+    "text": " standing",
+    "startMs": 187070,
+    "endMs": 187620,
+    "timestampMs": 187960,
+    "confidence": 0.999474
+  },
+  {
+    "text": " near",
+    "startMs": 187620,
+    "endMs": 187890,
+    "timestampMs": 188160,
+    "confidence": 0.998986
+  },
+  {
+    "text": " a",
+    "startMs": 187890,
+    "endMs": 187950,
+    "timestampMs": 188340,
+    "confidence": 0.998498
+  },
+  {
+    "text": " working",
+    "startMs": 187950,
+    "endMs": 188430,
+    "timestampMs": 188600,
+    "confidence": 0.99819
+  },
+  {
+    "text": " radar",
+    "startMs": 188430,
+    "endMs": 188770,
+    "timestampMs": 188940,
+    "confidence": 0.988896
+  },
+  {
+    "text": " set",
+    "startMs": 188770,
+    "endMs": 188970,
+    "timestampMs": 189300,
+    "confidence": 0.996949
+  },
+  {
+    "text": ",",
+    "startMs": 188970,
+    "endMs": 189100,
+    "timestampMs": 189600,
+    "confidence": 0.995053
+  },
+  {
+    "text": " he",
+    "startMs": 189100,
+    "endMs": 189230,
+    "timestampMs": 189720,
+    "confidence": 0.999245
+  },
+  {
+    "text": " noticed",
+    "startMs": 189230,
+    "endMs": 189710,
+    "timestampMs": 189960,
+    "confidence": 0.999085
+  },
+  {
+    "text": " the",
+    "startMs": 189710,
+    "endMs": 189910,
+    "timestampMs": 190220,
+    "confidence": 0.989817
+  },
+  {
+    "text": " candy",
+    "startMs": 189910,
+    "endMs": 190400,
+    "timestampMs": 190520,
+    "confidence": 0.996519
+  },
+  {
+    "text": " bar",
+    "startMs": 190400,
+    "endMs": 190560,
+    "timestampMs": 190680,
+    "confidence": 0.975418
+  },
+  {
+    "text": " in",
+    "startMs": 190560,
+    "endMs": 190720,
+    "timestampMs": 190780,
+    "confidence": 0.66354
+  },
+  {
+    "text": " his",
+    "startMs": 190720,
+    "endMs": 190800,
+    "timestampMs": 190780,
+    "confidence": 0.542023
+  },
+  {
+    "text": " pocket",
+    "startMs": 190800,
+    "endMs": 191240,
+    "timestampMs": 191220,
+    "confidence": 0.997406
+  },
+  {
+    "text": " had",
+    "startMs": 191240,
+    "endMs": 191460,
+    "timestampMs": 191400,
+    "confidence": 0.99552
+  },
+  {
+    "text": " melted",
+    "startMs": 191460,
+    "endMs": 192120,
+    "timestampMs": 191800,
+    "confidence": 0.99915
+  },
+  {
+    "text": ".",
+    "startMs": 192120,
+    "endMs": 192370,
+    "timestampMs": 192460,
+    "confidence": 0.990252
+  },
+  {
+    "text": " Most",
+    "startMs": 192370,
+    "endMs": 192410,
+    "timestampMs": 192640,
+    "confidence": 0.996139
+  },
+  {
+    "text": " people",
+    "startMs": 192410,
+    "endMs": 192870,
+    "timestampMs": 192940,
+    "confidence": 0.999222
+  },
+  {
+    "text": " would",
+    "startMs": 192870,
+    "endMs": 193220,
+    "timestampMs": 193120,
+    "confidence": 0.997185
+  },
+  {
+    "text": " just",
+    "startMs": 193220,
+    "endMs": 193510,
+    "timestampMs": 193260,
+    "confidence": 0.961617
+  },
+  {
+    "text": " be",
+    "startMs": 193510,
+    "endMs": 193650,
+    "timestampMs": 193560,
+    "confidence": 0.999497
+  },
+  {
+    "text": " sad",
+    "startMs": 193650,
+    "endMs": 193870,
+    "timestampMs": 193740,
+    "confidence": 0.996493
+  },
+  {
+    "text": " about",
+    "startMs": 193870,
+    "endMs": 194240,
+    "timestampMs": 193960,
+    "confidence": 0.999165
+  },
+  {
+    "text": " the",
+    "startMs": 194240,
+    "endMs": 194460,
+    "timestampMs": 194140,
+    "confidence": 0.995923
+  },
+  {
+    "text": " candy",
+    "startMs": 194460,
+    "endMs": 194940,
+    "timestampMs": 194460,
+    "confidence": 0.999619
+  },
+  {
+    "text": ".",
+    "startMs": 194940,
+    "endMs": 195050,
+    "timestampMs": 194960,
+    "confidence": 0.874007
+  },
+  {
+    "text": " Percy",
+    "startMs": 195050,
+    "endMs": 195420,
+    "timestampMs": 195320,
+    "confidence": 0.992517
+  },
+  {
+    "text": " got",
+    "startMs": 195420,
+    "endMs": 195690,
+    "timestampMs": 195600,
+    "confidence": 0.996972
+  },
+  {
+    "text": " curious",
+    "startMs": 195690,
+    "endMs": 196160,
+    "timestampMs": 196120,
+    "confidence": 0.998814
+  },
+  {
+    "text": ".",
+    "startMs": 196160,
+    "endMs": 196720,
+    "timestampMs": 196740,
+    "confidence": 0.979159
+  },
+  {
+    "text": " He",
+    "startMs": 196720,
+    "endMs": 196750,
+    "timestampMs": 196840,
+    "confidence": 0.781858
+  },
+  {
+    "text": " put",
+    "startMs": 196750,
+    "endMs": 196960,
+    "timestampMs": 197040,
+    "confidence": 0.954168
+  },
+  {
+    "text": " popcorn",
+    "startMs": 196960,
+    "endMs": 197440,
+    "timestampMs": 197520,
+    "confidence": 0.808416
+  },
+  {
+    "text": " kernels",
+    "startMs": 197440,
+    "endMs": 197930,
+    "timestampMs": 197880,
+    "confidence": 0.997792
+  },
+  {
+    "text": " near",
+    "startMs": 197930,
+    "endMs": 198210,
+    "timestampMs": 198100,
+    "confidence": 0.996554
+  },
+  {
+    "text": " the",
+    "startMs": 198210,
+    "endMs": 198420,
+    "timestampMs": 198300,
+    "confidence": 0.997158
+  },
+  {
+    "text": " tube",
+    "startMs": 198420,
+    "endMs": 198910,
+    "timestampMs": 198560,
+    "confidence": 0.994241
+  },
+  {
+    "text": ".",
+    "startMs": 198910,
+    "endMs": 199000,
+    "timestampMs": 199000,
+    "confidence": 0.8954
+  },
+  {
+    "text": " They",
+    "startMs": 199000,
+    "endMs": 199190,
+    "timestampMs": 199140,
+    "confidence": 0.996345
+  },
+  {
+    "text": " popped",
+    "startMs": 199190,
+    "endMs": 199820,
+    "timestampMs": 199500,
+    "confidence": 0.998296
+  },
+  {
+    "text": ".",
+    "startMs": 199820,
+    "endMs": 200040,
+    "timestampMs": 200060,
+    "confidence": 0.876502
+  },
+  {
+    "text": " Then",
+    "startMs": 200040,
+    "endMs": 200100,
+    "timestampMs": 200340,
+    "confidence": 0.993134
+  },
+  {
+    "text": ",",
+    "startMs": 200100,
+    "endMs": 200240,
+    "timestampMs": 200480,
+    "confidence": 0.544182
+  },
+  {
+    "text": " he",
+    "startMs": 200240,
+    "endMs": 200380,
+    "timestampMs": 200520,
+    "confidence": 0.998091
+  },
+  {
+    "text": " tried",
+    "startMs": 200380,
+    "endMs": 200730,
+    "timestampMs": 200740,
+    "confidence": 0.998494
+  },
+  {
+    "text": " an",
+    "startMs": 200730,
+    "endMs": 200930,
+    "timestampMs": 200940,
+    "confidence": 0.995076
+  },
+  {
+    "text": " egg",
+    "startMs": 200930,
+    "endMs": 201080,
+    "timestampMs": 201140,
+    "confidence": 0.999691
+  },
+  {
+    "text": " in",
+    "startMs": 201080,
+    "endMs": 201220,
+    "timestampMs": 201240,
+    "confidence": 0.895471
+  },
+  {
+    "text": " a",
+    "startMs": 201220,
+    "endMs": 201320,
+    "timestampMs": 201400,
+    "confidence": 0.992161
+  },
+  {
+    "text": " kettle",
+    "startMs": 201320,
+    "endMs": 201920,
+    "timestampMs": 201580,
+    "confidence": 0.999359
+  },
+  {
+    "text": ".",
+    "startMs": 201920,
+    "endMs": 202060,
+    "timestampMs": 202080,
+    "confidence": 0.959488
+  },
+  {
+    "text": " It",
+    "startMs": 202060,
+    "endMs": 202090,
+    "timestampMs": 202240,
+    "confidence": 0.995319
+  },
+  {
+    "text": " exploded",
+    "startMs": 202090,
+    "endMs": 202620,
+    "timestampMs": 202880,
+    "confidence": 0.998018
+  },
+  {
+    "text": " and",
+    "startMs": 202620,
+    "endMs": 202830,
+    "timestampMs": 203180,
+    "confidence": 0.927768
+  },
+  {
+    "text": " spl",
+    "startMs": 202830,
+    "endMs": 203040,
+    "timestampMs": 203560,
+    "confidence": 0.993279
+  },
+  {
+    "text": "attered",
+    "startMs": 203040,
+    "endMs": 203600,
+    "timestampMs": 203640,
+    "confidence": 0.995298
+  },
+  {
+    "text": " a",
+    "startMs": 203600,
+    "endMs": 203680,
+    "timestampMs": 203900,
+    "confidence": 0.787978
+  },
+  {
+    "text": " skeptical",
+    "startMs": 203680,
+    "endMs": 204450,
+    "timestampMs": 204260,
+    "confidence": 0.988212
+  },
+  {
+    "text": " co",
+    "startMs": 204450,
+    "endMs": 204620,
+    "timestampMs": 204600,
+    "confidence": 0.317201
+  },
+  {
+    "text": "-",
+    "startMs": 204620,
+    "endMs": 204700,
+    "timestampMs": 204700,
+    "confidence": 0.99907
+  },
+  {
+    "text": "worker",
+    "startMs": 204700,
+    "endMs": 205460,
+    "timestampMs": 204880,
+    "confidence": 0.997624
+  },
+  {
+    "text": ".",
+    "startMs": 205460,
+    "endMs": 205520,
+    "timestampMs": 205480,
+    "confidence": 0.920172
+  },
+  {
+    "text": " That",
+    "startMs": 205520,
+    "endMs": 205800,
+    "timestampMs": 206240,
+    "confidence": 0.792432
+  },
+  {
+    "text": " co",
+    "startMs": 205800,
+    "endMs": 205970,
+    "timestampMs": 206540,
+    "confidence": 0.913011
+  },
+  {
+    "text": "-",
+    "startMs": 205970,
+    "endMs": 206050,
+    "timestampMs": 206600,
+    "confidence": 0.999462
+  },
+  {
+    "text": "worker",
+    "startMs": 206050,
+    "endMs": 206560,
+    "timestampMs": 206740,
+    "confidence": 0.997649
+  },
+  {
+    "text": " was",
+    "startMs": 206560,
+    "endMs": 206810,
+    "timestampMs": 206960,
+    "confidence": 0.997021
+  },
+  {
+    "text": " a",
+    "startMs": 206810,
+    "endMs": 206890,
+    "timestampMs": 207120,
+    "confidence": 0.998818
+  },
+  {
+    "text": " believer",
+    "startMs": 206890,
+    "endMs": 207570,
+    "timestampMs": 207440,
+    "confidence": 0.997193
+  },
+  {
+    "text": " now",
+    "startMs": 207570,
+    "endMs": 207820,
+    "timestampMs": 207840,
+    "confidence": 0.941361
+  },
+  {
+    "text": ".",
+    "startMs": 207820,
+    "endMs": 208150,
+    "timestampMs": 208160,
+    "confidence": 0.603779
+  },
+  {
+    "text": " A",
+    "startMs": 208150,
+    "endMs": 208200,
+    "timestampMs": 208440,
+    "confidence": 0.997274
+  },
+  {
+    "text": " sticky",
+    "startMs": 208200,
+    "endMs": 208660,
+    "timestampMs": 208800,
+    "confidence": 0.941286
+  },
+  {
+    "text": " believer",
+    "startMs": 208660,
+    "endMs": 209680,
+    "timestampMs": 209220,
+    "confidence": 0.993786
+  },
+  {
+    "text": ".",
+    "startMs": 209680,
+    "endMs": 209860,
+    "timestampMs": 209940,
+    "confidence": 0.941839
+  },
+  {
+    "text": " Ray",
+    "startMs": 209860,
+    "endMs": 209880,
+    "timestampMs": 210080,
+    "confidence": 0.922301
+  },
+  {
+    "text": "the",
+    "startMs": 209880,
+    "endMs": 210130,
+    "timestampMs": 210240,
+    "confidence": 0.998527
+  },
+  {
+    "text": "on",
+    "startMs": 210130,
+    "endMs": 210210,
+    "timestampMs": 210360,
+    "confidence": 0.999916
+  },
+  {
+    "text": " filed",
+    "startMs": 210210,
+    "endMs": 210550,
+    "timestampMs": 210620,
+    "confidence": 0.99069
+  },
+  {
+    "text": " a",
+    "startMs": 210550,
+    "endMs": 210610,
+    "timestampMs": 210880,
+    "confidence": 0.996782
+  },
+  {
+    "text": " patent",
+    "startMs": 210610,
+    "endMs": 211040,
+    "timestampMs": 211080,
+    "confidence": 0.995647
+  },
+  {
+    "text": " in",
+    "startMs": 211040,
+    "endMs": 211200,
+    "timestampMs": 211360,
+    "confidence": 0.661963
+  },
+  {
+    "text": " 1945",
+    "startMs": 211200,
+    "endMs": 212160,
+    "timestampMs": 212200,
+    "confidence": 0.998268
+  },
+  {
+    "text": ".",
+    "startMs": 212160,
+    "endMs": 212370,
+    "timestampMs": 212900,
+    "confidence": 0.995649
+  },
+  {
+    "text": " By",
+    "startMs": 212370,
+    "endMs": 212940,
+    "timestampMs": 213060,
+    "confidence": 0.998411
+  },
+  {
+    "text": " 1947",
+    "startMs": 212940,
+    "endMs": 213540,
+    "timestampMs": 213880,
+    "confidence": 0.997969
+  },
+  {
+    "text": ",",
+    "startMs": 213540,
+    "endMs": 213700,
+    "timestampMs": 214280,
+    "confidence": 0.995505
+  },
+  {
+    "text": " the",
+    "startMs": 213700,
+    "endMs": 213940,
+    "timestampMs": 214500,
+    "confidence": 0.996957
+  },
+  {
+    "text": " first",
+    "startMs": 213940,
+    "endMs": 214370,
+    "timestampMs": 214780,
+    "confidence": 0.998894
+  },
+  {
+    "text": " radar",
+    "startMs": 214370,
+    "endMs": 214790,
+    "timestampMs": 215200,
+    "confidence": 0.985768
+  },
+  {
+    "text": " range",
+    "startMs": 214790,
+    "endMs": 215140,
+    "timestampMs": 215500,
+    "confidence": 0.998694
+  },
+  {
+    "text": " was",
+    "startMs": 215140,
+    "endMs": 215370,
+    "timestampMs": 215660,
+    "confidence": 0.998993
+  },
+  {
+    "text": " on",
+    "startMs": 215370,
+    "endMs": 215540,
+    "timestampMs": 215840,
+    "confidence": 0.999306
+  },
+  {
+    "text": " sale",
+    "startMs": 215540,
+    "endMs": 215860,
+    "timestampMs": 216100,
+    "confidence": 0.997851
+  },
+  {
+    "text": " for",
+    "startMs": 215860,
+    "endMs": 216100,
+    "timestampMs": 216320,
+    "confidence": 0.997124
+  },
+  {
+    "text": " about",
+    "startMs": 216100,
+    "endMs": 216520,
+    "timestampMs": 216640,
+    "confidence": 0.993998
+  },
+  {
+    "text": " $",
+    "startMs": 216520,
+    "endMs": 216710,
+    "timestampMs": 217020,
+    "confidence": 0.826596
+  },
+  {
+    "text": "5",
+    "startMs": 216710,
+    "endMs": 216820,
+    "timestampMs": 217020,
+    "confidence": 0.885363
+  },
+  {
+    "text": ",",
+    "startMs": 216820,
+    "endMs": 217140,
+    "timestampMs": 217320,
+    "confidence": 0.99386
+  },
+  {
+    "text": "000",
+    "startMs": 217140,
+    "endMs": 217710,
+    "timestampMs": 217580,
+    "confidence": 0.999352
+  },
+  {
+    "text": ".",
+    "startMs": 217710,
+    "endMs": 217950,
+    "timestampMs": 218340,
+    "confidence": 0.981242
+  },
+  {
+    "text": " An",
+    "startMs": 217950,
+    "endMs": 218500,
+    "timestampMs": 218620,
+    "confidence": 0.987014
+  },
+  {
+    "text": " early",
+    "startMs": 218500,
+    "endMs": 218510,
+    "timestampMs": 218900,
+    "confidence": 0.998094
+  },
+  {
+    "text": " prototype",
+    "startMs": 218510,
+    "endMs": 219360,
+    "timestampMs": 219380,
+    "confidence": 0.999558
+  },
+  {
+    "text": " stood",
+    "startMs": 219360,
+    "endMs": 219680,
+    "timestampMs": 219680,
+    "confidence": 0.921911
+  },
+  {
+    "text": " almost",
+    "startMs": 219680,
+    "endMs": 220080,
+    "timestampMs": 220060,
+    "confidence": 0.943642
+  },
+  {
+    "text": " six",
+    "startMs": 220100,
+    "endMs": 220300,
+    "timestampMs": 220480,
+    "confidence": 0.616548
+  },
+  {
+    "text": " feet",
+    "startMs": 220300,
+    "endMs": 220600,
+    "timestampMs": 220720,
+    "confidence": 0.974736
+  },
+  {
+    "text": " tall",
+    "startMs": 220600,
+    "endMs": 220900,
+    "timestampMs": 221120,
+    "confidence": 0.998258
+  },
+  {
+    "text": " and",
+    "startMs": 220900,
+    "endMs": 221120,
+    "timestampMs": 221480,
+    "confidence": 0.973903
+  },
+  {
+    "text": " weighed",
+    "startMs": 221120,
+    "endMs": 221650,
+    "timestampMs": 221640,
+    "confidence": 0.991094
+  },
+  {
+    "text": " around",
+    "startMs": 221650,
+    "endMs": 222100,
+    "timestampMs": 222080,
+    "confidence": 0.9641
+  },
+  {
+    "text": " 750",
+    "startMs": 222100,
+    "endMs": 222780,
+    "timestampMs": 222820,
+    "confidence": 0.996215
+  },
+  {
+    "text": " pounds",
+    "startMs": 222780,
+    "endMs": 223230,
+    "timestampMs": 223460,
+    "confidence": 0.912941
+  },
+  {
+    "text": ".",
+    "startMs": 223230,
+    "endMs": 223430,
+    "timestampMs": 223940,
+    "confidence": 0.765006
+  },
+  {
+    "text": " Not",
+    "startMs": 223430,
+    "endMs": 223890,
+    "timestampMs": 224120,
+    "confidence": 0.977905
+  },
+  {
+    "text": " exactly",
+    "startMs": 223890,
+    "endMs": 224200,
+    "timestampMs": 224660,
+    "confidence": 0.996109
+  },
+  {
+    "text": " \"",
+    "startMs": 224200,
+    "endMs": 224270,
+    "timestampMs": 224960,
+    "confidence": 0.870349
+  },
+  {
+    "text": "re",
+    "startMs": 224270,
+    "endMs": 224420,
+    "timestampMs": 225020,
+    "confidence": 0.60467
+  },
+  {
+    "text": "heat",
+    "startMs": 224420,
+    "endMs": 224720,
+    "timestampMs": 225220,
+    "confidence": 0.929734
+  },
+  {
+    "text": " your",
+    "startMs": 224720,
+    "endMs": 225020,
+    "timestampMs": 225480,
+    "confidence": 0.984624
+  },
+  {
+    "text": " pizza",
+    "startMs": 225020,
+    "endMs": 225450,
+    "timestampMs": 225740,
+    "confidence": 0.997588
+  },
+  {
+    "text": " at",
+    "startMs": 225450,
+    "endMs": 225540,
+    "timestampMs": 226000,
+    "confidence": 0.993623
+  },
+  {
+    "text": " 2",
+    "startMs": 225540,
+    "endMs": 225760,
+    "timestampMs": 226180,
+    "confidence": 0.973873
+  },
+  {
+    "text": " a",
+    "startMs": 225760,
+    "endMs": 225830,
+    "timestampMs": 226340,
+    "confidence": 0.564796
+  },
+  {
+    "text": ".",
+    "startMs": 225830,
+    "endMs": 226060,
+    "timestampMs": 226460,
+    "confidence": 0.999275
+  },
+  {
+    "text": "m",
+    "startMs": 226060,
+    "endMs": 226120,
+    "timestampMs": 226460,
+    "confidence": 0.997512
+  },
+  {
+    "text": ".\"",
+    "startMs": 226120,
+    "endMs": 226420,
+    "timestampMs": 226520,
+    "confidence": 0.75447
+  },
+  {
+    "text": " material",
+    "startMs": 226420,
+    "endMs": 227010,
+    "timestampMs": 226980,
+    "confidence": 0.985473
+  },
+  {
+    "text": ".",
+    "startMs": 227010,
+    "endMs": 227360,
+    "timestampMs": 227520,
+    "confidence": 0.848123
+  },
+  {
+    "text": " It",
+    "startMs": 227360,
+    "endMs": 227540,
+    "timestampMs": 227660,
+    "confidence": 0.996945
+  },
+  {
+    "text": " wasn",
+    "startMs": 227540,
+    "endMs": 227780,
+    "timestampMs": 227900,
+    "confidence": 0.999138
+  },
+  {
+    "text": "'t",
+    "startMs": 227780,
+    "endMs": 227920,
+    "timestampMs": 227920,
+    "confidence": 0.999958
+  },
+  {
+    "text": " until",
+    "startMs": 227920,
+    "endMs": 228270,
+    "timestampMs": 228320,
+    "confidence": 0.999115
+  },
+  {
+    "text": " 1967",
+    "startMs": 228270,
+    "endMs": 229120,
+    "timestampMs": 229060,
+    "confidence": 0.998129
+  },
+  {
+    "text": " that",
+    "startMs": 229120,
+    "endMs": 229400,
+    "timestampMs": 229600,
+    "confidence": 0.996139
+  },
+  {
+    "text": " a",
+    "startMs": 229400,
+    "endMs": 229470,
+    "timestampMs": 229820,
+    "confidence": 0.998673
+  },
+  {
+    "text": " counter",
+    "startMs": 229470,
+    "endMs": 229960,
+    "timestampMs": 229980,
+    "confidence": 0.997297
+  },
+  {
+    "text": "top",
+    "startMs": 229960,
+    "endMs": 230170,
+    "timestampMs": 230280,
+    "confidence": 0.940526
+  },
+  {
+    "text": " home",
+    "startMs": 230170,
+    "endMs": 230450,
+    "timestampMs": 230580,
+    "confidence": 0.990958
+  },
+  {
+    "text": " microwave",
+    "startMs": 230450,
+    "endMs": 231120,
+    "timestampMs": 231040,
+    "confidence": 0.999535
+  },
+  {
+    "text": " hit",
+    "startMs": 231120,
+    "endMs": 231290,
+    "timestampMs": 231220,
+    "confidence": 0.998536
+  },
+  {
+    "text": " stores",
+    "startMs": 231290,
+    "endMs": 231970,
+    "timestampMs": 231660,
+    "confidence": 0.997959
+  },
+  {
+    "text": " for",
+    "startMs": 231970,
+    "endMs": 232010,
+    "timestampMs": 232080,
+    "confidence": 0.842904
+  },
+  {
+    "text": " $",
+    "startMs": 232010,
+    "endMs": 232200,
+    "timestampMs": 232820,
+    "confidence": 0.991917
+  },
+  {
+    "text": "495",
+    "startMs": 232200,
+    "endMs": 232850,
+    "timestampMs": 232860,
+    "confidence": 0.985216
+  },
+  {
+    "text": ".",
+    "startMs": 232850,
+    "endMs": 233120,
+    "timestampMs": 234000,
+    "confidence": 0.94408
+  },
+  {
+    "text": " So",
+    "startMs": 233120,
+    "endMs": 234320,
+    "timestampMs": 234380,
+    "confidence": 0.843473
+  },
+  {
+    "text": ",",
+    "startMs": 234320,
+    "endMs": 234390,
+    "timestampMs": 234600,
+    "confidence": 0.649236
+  },
+  {
+    "text": " next",
+    "startMs": 234390,
+    "endMs": 234550,
+    "timestampMs": 234720,
+    "confidence": 0.708082
+  },
+  {
+    "text": " time",
+    "startMs": 234550,
+    "endMs": 234800,
+    "timestampMs": 234960,
+    "confidence": 0.983976
+  },
+  {
+    "text": " you",
+    "startMs": 234800,
+    "endMs": 234880,
+    "timestampMs": 235080,
+    "confidence": 0.490429
+  },
+  {
+    "text": " n",
+    "startMs": 234880,
+    "endMs": 234950,
+    "timestampMs": 235240,
+    "confidence": 0.997463
+  },
+  {
+    "text": "uke",
+    "startMs": 234950,
+    "endMs": 235180,
+    "timestampMs": 235260,
+    "confidence": 0.998751
+  },
+  {
+    "text": " left",
+    "startMs": 235180,
+    "endMs": 235500,
+    "timestampMs": 235480,
+    "confidence": 0.998209
+  },
+  {
+    "text": "overs",
+    "startMs": 235500,
+    "endMs": 235870,
+    "timestampMs": 235860,
+    "confidence": 0.99685
+  },
+  {
+    "text": ",",
+    "startMs": 235870,
+    "endMs": 236230,
+    "timestampMs": 236200,
+    "confidence": 0.9865
+  },
+  {
+    "text": " thank",
+    "startMs": 236230,
+    "endMs": 236400,
+    "timestampMs": 236360,
+    "confidence": 0.980524
+  },
+  {
+    "text": " a",
+    "startMs": 236400,
+    "endMs": 236470,
+    "timestampMs": 236560,
+    "confidence": 0.998959
+  },
+  {
+    "text": " melted",
+    "startMs": 236470,
+    "endMs": 236930,
+    "timestampMs": 236780,
+    "confidence": 0.996483
+  },
+  {
+    "text": " candy",
+    "startMs": 236930,
+    "endMs": 237310,
+    "timestampMs": 237120,
+    "confidence": 0.998849
+  },
+  {
+    "text": " bar",
+    "startMs": 237310,
+    "endMs": 237540,
+    "timestampMs": 237320,
+    "confidence": 0.999298
+  },
+  {
+    "text": ".",
+    "startMs": 237540,
+    "endMs": 237770,
+    "timestampMs": 238240,
+    "confidence": 0.829735
+  },
+  {
+    "text": " Now",
+    "startMs": 237770,
+    "endMs": 238150,
+    "timestampMs": 238700,
+    "confidence": 0.94985
+  },
+  {
+    "text": ",",
+    "startMs": 238150,
+    "endMs": 238300,
+    "timestampMs": 238960,
+    "confidence": 0.920779
+  },
+  {
+    "text": " something",
+    "startMs": 238300,
+    "endMs": 238850,
+    "timestampMs": 239260,
+    "confidence": 0.994624
+  },
+  {
+    "text": " you",
+    "startMs": 238850,
+    "endMs": 239080,
+    "timestampMs": 239540,
+    "confidence": 0.993699
+  },
+  {
+    "text": " definitely",
+    "startMs": 239080,
+    "endMs": 239850,
+    "timestampMs": 240240,
+    "confidence": 0.938435
+  },
+  {
+    "text": " popped",
+    "startMs": 239850,
+    "endMs": 240310,
+    "timestampMs": 240600,
+    "confidence": 0.991136
+  },
+  {
+    "text": " this",
+    "startMs": 240310,
+    "endMs": 240710,
+    "timestampMs": 240860,
+    "confidence": 0.991522
+  },
+  {
+    "text": " week",
+    "startMs": 240710,
+    "endMs": 241120,
+    "timestampMs": 241140,
+    "confidence": 0.835935
+  },
+  {
+    "text": ".",
+    "startMs": 241120,
+    "endMs": 241400,
+    "timestampMs": 241340,
+    "confidence": 0.695115
+  },
+  {
+    "text": " Don",
+    "startMs": 241400,
+    "endMs": 241610,
+    "timestampMs": 241760,
+    "confidence": 0.621003
+  },
+  {
+    "text": "'t",
+    "startMs": 241610,
+    "endMs": 241680,
+    "timestampMs": 241860,
+    "confidence": 0.999722
+  },
+  {
+    "text": " lie",
+    "startMs": 241680,
+    "endMs": 241910,
+    "timestampMs": 242140,
+    "confidence": 0.99522
+  },
+  {
+    "text": ".",
+    "startMs": 241910,
+    "endMs": 242130,
+    "timestampMs": 242600,
+    "confidence": 0.804151
+  },
+  {
+    "text": " In",
+    "startMs": 242130,
+    "endMs": 242640,
+    "timestampMs": 242760,
+    "confidence": 0.997006
+  },
+  {
+    "text": " 1957",
+    "startMs": 242640,
+    "endMs": 243220,
+    "timestampMs": 243600,
+    "confidence": 0.99854
+  },
+  {
+    "text": ",",
+    "startMs": 243220,
+    "endMs": 243370,
+    "timestampMs": 244120,
+    "confidence": 0.993059
+  },
+  {
+    "text": " two",
+    "startMs": 243370,
+    "endMs": 243600,
+    "timestampMs": 244260,
+    "confidence": 0.996253
+  },
+  {
+    "text": " invent",
+    "startMs": 243600,
+    "endMs": 244070,
+    "timestampMs": 244540,
+    "confidence": 0.995815
+  },
+  {
+    "text": "ors",
+    "startMs": 244070,
+    "endMs": 244290,
+    "timestampMs": 244880,
+    "confidence": 0.998765
+  },
+  {
+    "text": ",",
+    "startMs": 244290,
+    "endMs": 244440,
+    "timestampMs": 245100,
+    "confidence": 0.764469
+  },
+  {
+    "text": " Alfred",
+    "startMs": 244440,
+    "endMs": 245060,
+    "timestampMs": 245400,
+    "confidence": 0.995634
+  },
+  {
+    "text": " Field",
+    "startMs": 245060,
+    "endMs": 245290,
+    "timestampMs": 245680,
+    "confidence": 0.96089
+  },
+  {
+    "text": "ing",
+    "startMs": 245290,
+    "endMs": 245520,
+    "timestampMs": 245860,
+    "confidence": 0.999878
+  },
+  {
+    "text": " and",
+    "startMs": 245520,
+    "endMs": 245750,
+    "timestampMs": 246040,
+    "confidence": 0.995121
+  },
+  {
+    "text": " Marc",
+    "startMs": 245750,
+    "endMs": 246060,
+    "timestampMs": 246300,
+    "confidence": 0.803662
+  },
+  {
+    "text": " Ch",
+    "startMs": 246060,
+    "endMs": 246280,
+    "timestampMs": 246420,
+    "confidence": 0.741933
+  },
+  {
+    "text": "avan",
+    "startMs": 246280,
+    "endMs": 246520,
+    "timestampMs": 246640,
+    "confidence": 0.33581
+  },
+  {
+    "text": ",",
+    "startMs": 246520,
+    "endMs": 246670,
+    "timestampMs": 247100,
+    "confidence": 0.875743
+  },
+  {
+    "text": " sealed",
+    "startMs": 246670,
+    "endMs": 247130,
+    "timestampMs": 247300,
+    "confidence": 0.998771
+  },
+  {
+    "text": " two",
+    "startMs": 247130,
+    "endMs": 247440,
+    "timestampMs": 247680,
+    "confidence": 0.995607
+  },
+  {
+    "text": " plastic",
+    "startMs": 247440,
+    "endMs": 247900,
+    "timestampMs": 248200,
+    "confidence": 0.998711
+  },
+  {
+    "text": " shower",
+    "startMs": 247900,
+    "endMs": 248480,
+    "timestampMs": 248560,
+    "confidence": 0.998551
+  },
+  {
+    "text": " curtains",
+    "startMs": 248480,
+    "endMs": 248880,
+    "timestampMs": 248860,
+    "confidence": 0.946927
+  },
+  {
+    "text": " together",
+    "startMs": 248880,
+    "endMs": 249730,
+    "timestampMs": 249300,
+    "confidence": 0.999645
+  },
+  {
+    "text": ".",
+    "startMs": 249730,
+    "endMs": 249780,
+    "timestampMs": 249760,
+    "confidence": 0.998053
+  },
+  {
+    "text": " The",
+    "startMs": 249780,
+    "endMs": 249960,
+    "timestampMs": 249920,
+    "confidence": 0.994905
+  },
+  {
+    "text": " goal",
+    "startMs": 249960,
+    "endMs": 250500,
+    "timestampMs": 250160,
+    "confidence": 0.999131
+  },
+  {
+    "text": "?",
+    "startMs": 250500,
+    "endMs": 250570,
+    "timestampMs": 250540,
+    "confidence": 0.975744
+  },
+  {
+    "text": " A",
+    "startMs": 250570,
+    "endMs": 250600,
+    "timestampMs": 250720,
+    "confidence": 0.992188
+  },
+  {
+    "text": " trendy",
+    "startMs": 250600,
+    "endMs": 251030,
+    "timestampMs": 251200,
+    "confidence": 0.997893
+  },
+  {
+    "text": ",",
+    "startMs": 251030,
+    "endMs": 251180,
+    "timestampMs": 251400,
+    "confidence": 0.553308
+  },
+  {
+    "text": " text",
+    "startMs": 251180,
+    "endMs": 251490,
+    "timestampMs": 251560,
+    "confidence": 0.998176
+  },
+  {
+    "text": "ured",
+    "startMs": 251490,
+    "endMs": 251800,
+    "timestampMs": 251780,
+    "confidence": 0.999943
+  },
+  {
+    "text": " wallpaper",
+    "startMs": 251800,
+    "endMs": 252730,
+    "timestampMs": 252220,
+    "confidence": 0.98944
+  },
+  {
+    "text": ".",
+    "startMs": 252730,
+    "endMs": 252770,
+    "timestampMs": 252780,
+    "confidence": 0.968357
+  },
+  {
+    "text": " Nobody",
+    "startMs": 252770,
+    "endMs": 253190,
+    "timestampMs": 253180,
+    "confidence": 0.992169
+  },
+  {
+    "text": " wanted",
+    "startMs": 253190,
+    "endMs": 253700,
+    "timestampMs": 253520,
+    "confidence": 0.99865
+  },
+  {
+    "text": " bub",
+    "startMs": 253700,
+    "endMs": 253880,
+    "timestampMs": 253880,
+    "confidence": 0.974897
+  },
+  {
+    "text": "bly",
+    "startMs": 253880,
+    "endMs": 254110,
+    "timestampMs": 254040,
+    "confidence": 0.999277
+  },
+  {
+    "text": " walls",
+    "startMs": 254110,
+    "endMs": 254490,
+    "timestampMs": 254500,
+    "confidence": 0.997002
+  },
+  {
+    "text": ".",
+    "startMs": 254490,
+    "endMs": 254810,
+    "timestampMs": 254920,
+    "confidence": 0.782699
+  },
+  {
+    "text": " Sh",
+    "startMs": 254810,
+    "endMs": 254910,
+    "timestampMs": 255100,
+    "confidence": 0.885029
+  },
+  {
+    "text": "ocking",
+    "startMs": 254910,
+    "endMs": 255240,
+    "timestampMs": 255340,
+    "confidence": 0.999714
+  },
+  {
+    "text": ",",
+    "startMs": 255240,
+    "endMs": 255360,
+    "timestampMs": 255420,
+    "confidence": 0.951459
+  },
+  {
+    "text": " I",
+    "startMs": 255360,
+    "endMs": 255460,
+    "timestampMs": 255600,
+    "confidence": 0.958665
+  },
+  {
+    "text": " know",
+    "startMs": 255460,
+    "endMs": 255850,
+    "timestampMs": 255840,
+    "confidence": 0.998967
+  },
+  {
+    "text": ".",
+    "startMs": 255850,
+    "endMs": 256160,
+    "timestampMs": 256200,
+    "confidence": 0.965863
+  },
+  {
+    "text": " So",
+    "startMs": 256160,
+    "endMs": 256320,
+    "timestampMs": 256540,
+    "confidence": 0.999447
+  },
+  {
+    "text": ",",
+    "startMs": 256320,
+    "endMs": 256400,
+    "timestampMs": 256640,
+    "confidence": 0.855874
+  },
+  {
+    "text": " they",
+    "startMs": 256400,
+    "endMs": 256650,
+    "timestampMs": 256740,
+    "confidence": 0.999165
+  },
+  {
+    "text": " tried",
+    "startMs": 256650,
+    "endMs": 256960,
+    "timestampMs": 257000,
+    "confidence": 0.997444
+  },
+  {
+    "text": " selling",
+    "startMs": 256960,
+    "endMs": 257400,
+    "timestampMs": 257340,
+    "confidence": 0.996603
+  },
+  {
+    "text": " it",
+    "startMs": 257400,
+    "endMs": 257520,
+    "timestampMs": 257480,
+    "confidence": 0.99806
+  },
+  {
+    "text": " as",
+    "startMs": 257520,
+    "endMs": 257640,
+    "timestampMs": 257640,
+    "confidence": 0.998353
+  },
+  {
+    "text": " greenhouse",
+    "startMs": 257640,
+    "endMs": 258260,
+    "timestampMs": 258120,
+    "confidence": 0.972014
+  },
+  {
+    "text": " insulation",
+    "startMs": 258260,
+    "endMs": 259060,
+    "timestampMs": 258760,
+    "confidence": 0.999054
+  },
+  {
+    "text": ".",
+    "startMs": 259060,
+    "endMs": 259200,
+    "timestampMs": 259140,
+    "confidence": 0.989289
+  },
+  {
+    "text": " That",
+    "startMs": 259200,
+    "endMs": 259310,
+    "timestampMs": 259440,
+    "confidence": 0.993968
+  },
+  {
+    "text": " flo",
+    "startMs": 259310,
+    "endMs": 259490,
+    "timestampMs": 259640,
+    "confidence": 0.991321
+  },
+  {
+    "text": "pped",
+    "startMs": 259490,
+    "endMs": 259800,
+    "timestampMs": 259740,
+    "confidence": 0.999815
+  },
+  {
+    "text": ",",
+    "startMs": 259800,
+    "endMs": 259860,
+    "timestampMs": 259920,
+    "confidence": 0.603539
+  },
+  {
+    "text": " too",
+    "startMs": 259860,
+    "endMs": 260030,
+    "timestampMs": 260080,
+    "confidence": 0.995946
+  },
+  {
+    "text": ".",
+    "startMs": 260030,
+    "endMs": 260520,
+    "timestampMs": 260420,
+    "confidence": 0.993267
+  },
+  {
+    "text": " They",
+    "startMs": 260520,
+    "endMs": 260540,
+    "timestampMs": 260640,
+    "confidence": 0.833677
+  },
+  {
+    "text": " came",
+    "startMs": 260540,
+    "endMs": 260720,
+    "timestampMs": 260820,
+    "confidence": 0.990131
+  },
+  {
+    "text": " up",
+    "startMs": 260720,
+    "endMs": 260800,
+    "timestampMs": 260980,
+    "confidence": 0.815896
+  },
+  {
+    "text": " with",
+    "startMs": 260800,
+    "endMs": 260970,
+    "timestampMs": 261120,
+    "confidence": 0.855181
+  },
+  {
+    "text": " more",
+    "startMs": 260970,
+    "endMs": 261200,
+    "timestampMs": 261280,
+    "confidence": 0.914363
+  },
+  {
+    "text": " than",
+    "startMs": 261200,
+    "endMs": 261640,
+    "timestampMs": 261620,
+    "confidence": 0.980165
+  },
+  {
+    "text": " 400",
+    "startMs": 261640,
+    "endMs": 262320,
+    "timestampMs": 262060,
+    "confidence": 0.627861
+  },
+  {
+    "text": " possible",
+    "startMs": 262320,
+    "endMs": 262860,
+    "timestampMs": 262840,
+    "confidence": 0.999424
+  },
+  {
+    "text": " uses",
+    "startMs": 262860,
+    "endMs": 263140,
+    "timestampMs": 263200,
+    "confidence": 0.998803
+  },
+  {
+    "text": ".",
+    "startMs": 263140,
+    "endMs": 263610,
+    "timestampMs": 263620,
+    "confidence": 0.998654
+  },
+  {
+    "text": " Then",
+    "startMs": 263610,
+    "endMs": 263670,
+    "timestampMs": 264020,
+    "confidence": 0.994666
+  },
+  {
+    "text": ",",
+    "startMs": 263670,
+    "endMs": 263740,
+    "timestampMs": 264200,
+    "confidence": 0.984361
+  },
+  {
+    "text": " after",
+    "startMs": 263740,
+    "endMs": 264080,
+    "timestampMs": 264460,
+    "confidence": 0.998197
+  },
+  {
+    "text": " founding",
+    "startMs": 264080,
+    "endMs": 264630,
+    "timestampMs": 264800,
+    "confidence": 0.993142
+  },
+  {
+    "text": " a",
+    "startMs": 264630,
+    "endMs": 264690,
+    "timestampMs": 264980,
+    "confidence": 0.999043
+  },
+  {
+    "text": " company",
+    "startMs": 264690,
+    "endMs": 265170,
+    "timestampMs": 265260,
+    "confidence": 0.999306
+  },
+  {
+    "text": " called",
+    "startMs": 265170,
+    "endMs": 265580,
+    "timestampMs": 265560,
+    "confidence": 0.997923
+  },
+  {
+    "text": " Se",
+    "startMs": 265580,
+    "endMs": 265710,
+    "timestampMs": 265820,
+    "confidence": 0.936835
+  },
+  {
+    "text": "aled",
+    "startMs": 265710,
+    "endMs": 265980,
+    "timestampMs": 265980,
+    "confidence": 0.999781
+  },
+  {
+    "text": " Air",
+    "startMs": 265980,
+    "endMs": 266180,
+    "timestampMs": 266240,
+    "confidence": 0.924396
+  },
+  {
+    "text": " in",
+    "startMs": 266180,
+    "endMs": 266310,
+    "timestampMs": 266480,
+    "confidence": 0.983881
+  },
+  {
+    "text": " 1960",
+    "startMs": 266310,
+    "endMs": 267130,
+    "timestampMs": 267160,
+    "confidence": 0.998582
+  },
+  {
+    "text": ",",
+    "startMs": 267130,
+    "endMs": 267560,
+    "timestampMs": 267500,
+    "confidence": 0.996094
+  },
+  {
+    "text": " they",
+    "startMs": 267560,
+    "endMs": 267600,
+    "timestampMs": 267700,
+    "confidence": 0.881291
+  },
+  {
+    "text": " found",
+    "startMs": 267600,
+    "endMs": 267890,
+    "timestampMs": 267940,
+    "confidence": 0.991849
+  },
+  {
+    "text": " the",
+    "startMs": 267890,
+    "endMs": 268190,
+    "timestampMs": 268120,
+    "confidence": 0.995889
+  },
+  {
+    "text": " perfect",
+    "startMs": 268190,
+    "endMs": 268560,
+    "timestampMs": 268580,
+    "confidence": 0.852732
+  },
+  {
+    "text": " customer",
+    "startMs": 268560,
+    "endMs": 269090,
+    "timestampMs": 269080,
+    "confidence": 0.998224
+  },
+  {
+    "text": ",",
+    "startMs": 269090,
+    "endMs": 269430,
+    "timestampMs": 269440,
+    "confidence": 0.198296
+  },
+  {
+    "text": " IBM",
+    "startMs": 269430,
+    "endMs": 269500,
+    "timestampMs": 270040,
+    "confidence": 0.996957
+  },
+  {
+    "text": ",",
+    "startMs": 269500,
+    "endMs": 269560,
+    "timestampMs": 270260,
+    "confidence": 0.972359
+  },
+  {
+    "text": " which",
+    "startMs": 269560,
+    "endMs": 269900,
+    "timestampMs": 270560,
+    "confidence": 0.999241
+  },
+  {
+    "text": " needed",
+    "startMs": 269900,
+    "endMs": 270410,
+    "timestampMs": 270800,
+    "confidence": 0.999085
+  },
+  {
+    "text": " to",
+    "startMs": 270410,
+    "endMs": 270430,
+    "timestampMs": 270960,
+    "confidence": 0.999531
+  },
+  {
+    "text": " protect",
+    "startMs": 270430,
+    "endMs": 270900,
+    "timestampMs": 271260,
+    "confidence": 0.999432
+  },
+  {
+    "text": " its",
+    "startMs": 270900,
+    "endMs": 271130,
+    "timestampMs": 271420,
+    "confidence": 0.99549
+  },
+  {
+    "text": " new",
+    "startMs": 271130,
+    "endMs": 271300,
+    "timestampMs": 271640,
+    "confidence": 0.998593
+  },
+  {
+    "text": " computers",
+    "startMs": 271300,
+    "endMs": 271910,
+    "timestampMs": 272120,
+    "confidence": 0.998822
+  },
+  {
+    "text": " during",
+    "startMs": 271910,
+    "endMs": 272310,
+    "timestampMs": 272400,
+    "confidence": 0.998357
+  },
+  {
+    "text": " shipping",
+    "startMs": 272310,
+    "endMs": 273050,
+    "timestampMs": 272760,
+    "confidence": 0.998971
+  },
+  {
+    "text": ".",
+    "startMs": 273050,
+    "endMs": 273190,
+    "timestampMs": 273140,
+    "confidence": 0.99814
+  },
+  {
+    "text": " Today",
+    "startMs": 273190,
+    "endMs": 273390,
+    "timestampMs": 273500,
+    "confidence": 0.994867
+  },
+  {
+    "text": ",",
+    "startMs": 273390,
+    "endMs": 273520,
+    "timestampMs": 273860,
+    "confidence": 0.997105
+  },
+  {
+    "text": " Se",
+    "startMs": 273520,
+    "endMs": 273720,
+    "timestampMs": 273980,
+    "confidence": 0.965896
+  },
+  {
+    "text": "aled",
+    "startMs": 273720,
+    "endMs": 274000,
+    "timestampMs": 274100,
+    "confidence": 0.999887
+  },
+  {
+    "text": " Air",
+    "startMs": 274000,
+    "endMs": 274240,
+    "timestampMs": 274340,
+    "confidence": 0.953726
+  },
+  {
+    "text": " pulls",
+    "startMs": 274240,
+    "endMs": 274560,
+    "timestampMs": 274540,
+    "confidence": 0.71167
+  },
+  {
+    "text": " in",
+    "startMs": 274560,
+    "endMs": 274690,
+    "timestampMs": 274760,
+    "confidence": 0.999401
+  },
+  {
+    "text": " billions",
+    "startMs": 274690,
+    "endMs": 275200,
+    "timestampMs": 275280,
+    "confidence": 0.994727
+  },
+  {
+    "text": " of",
+    "startMs": 275200,
+    "endMs": 275330,
+    "timestampMs": 275540,
+    "confidence": 0.99731
+  },
+  {
+    "text": " dollars",
+    "startMs": 275330,
+    "endMs": 275780,
+    "timestampMs": 275800,
+    "confidence": 0.997329
+  },
+  {
+    "text": " a",
+    "startMs": 275780,
+    "endMs": 275840,
+    "timestampMs": 275980,
+    "confidence": 0.994727
+  },
+  {
+    "text": " year",
+    "startMs": 275840,
+    "endMs": 276090,
+    "timestampMs": 276220,
+    "confidence": 0.99976
+  },
+  {
+    "text": ".",
+    "startMs": 276090,
+    "endMs": 276470,
+    "timestampMs": 276640,
+    "confidence": 0.358957
+  },
+  {
+    "text": " All",
+    "startMs": 276470,
+    "endMs": 276590,
+    "timestampMs": 276740,
+    "confidence": 0.996337
+  },
+  {
+    "text": " thanks",
+    "startMs": 276590,
+    "endMs": 276850,
+    "timestampMs": 277020,
+    "confidence": 0.998616
+  },
+  {
+    "text": " to",
+    "startMs": 276850,
+    "endMs": 276990,
+    "timestampMs": 277220,
+    "confidence": 0.998849
+  },
+  {
+    "text": " wallpaper",
+    "startMs": 276990,
+    "endMs": 277590,
+    "timestampMs": 277620,
+    "confidence": 0.993059
+  },
+  {
+    "text": " nobody",
+    "startMs": 277590,
+    "endMs": 277940,
+    "timestampMs": 278140,
+    "confidence": 0.99089
+  },
+  {
+    "text": " wanted",
+    "startMs": 277940,
+    "endMs": 278320,
+    "timestampMs": 278440,
+    "confidence": 0.998445
+  },
+  {
+    "text": " on",
+    "startMs": 278320,
+    "endMs": 278450,
+    "timestampMs": 278620,
+    "confidence": 0.99795
+  },
+  {
+    "text": " their",
+    "startMs": 278450,
+    "endMs": 278760,
+    "timestampMs": 278760,
+    "confidence": 0.998487
+  },
+  {
+    "text": " walls",
+    "startMs": 278760,
+    "endMs": 279070,
+    "timestampMs": 279100,
+    "confidence": 0.998315
+  },
+  {
+    "text": ".",
+    "startMs": 279070,
+    "endMs": 279360,
+    "timestampMs": 279560,
+    "confidence": 0.907591
+  },
+  {
+    "text": " Quick",
+    "startMs": 279360,
+    "endMs": 279790,
+    "timestampMs": 279720,
+    "confidence": 0.985667
+  },
+  {
+    "text": " det",
+    "startMs": 279790,
+    "endMs": 279910,
+    "timestampMs": 280020,
+    "confidence": 0.977338
+  },
+  {
+    "text": "our",
+    "startMs": 279910,
+    "endMs": 280110,
+    "timestampMs": 280120,
+    "confidence": 0.999695
+  },
+  {
+    "text": " to",
+    "startMs": 280110,
+    "endMs": 280250,
+    "timestampMs": 280300,
+    "confidence": 0.995015
+  },
+  {
+    "text": " your",
+    "startMs": 280250,
+    "endMs": 280530,
+    "timestampMs": 280460,
+    "confidence": 0.998098
+  },
+  {
+    "text": " desk",
+    "startMs": 280530,
+    "endMs": 281040,
+    "timestampMs": 280760,
+    "confidence": 0.998757
+  },
+  {
+    "text": ".",
+    "startMs": 281040,
+    "endMs": 281160,
+    "timestampMs": 281220,
+    "confidence": 0.826131
+  },
+  {
+    "text": " In",
+    "startMs": 281160,
+    "endMs": 281210,
+    "timestampMs": 281300,
+    "confidence": 0.964188
+  },
+  {
+    "text": " the",
+    "startMs": 281210,
+    "endMs": 281350,
+    "timestampMs": 281440,
+    "confidence": 0.997421
+  },
+  {
+    "text": " 1960",
+    "startMs": 281350,
+    "endMs": 282100,
+    "timestampMs": 281980,
+    "confidence": 0.99508
+  },
+  {
+    "text": "s",
+    "startMs": 282100,
+    "endMs": 282170,
+    "timestampMs": 282380,
+    "confidence": 0.955748
+  },
+  {
+    "text": ",",
+    "startMs": 282170,
+    "endMs": 282450,
+    "timestampMs": 282600,
+    "confidence": 0.991355
+  },
+  {
+    "text": " Douglas",
+    "startMs": 282450,
+    "endMs": 282770,
+    "timestampMs": 282900,
+    "confidence": 0.972891
+  },
+  {
+    "text": " Engel",
+    "startMs": 282770,
+    "endMs": 283090,
+    "timestampMs": 283220,
+    "confidence": 0.952859
+  },
+  {
+    "text": "bart",
+    "startMs": 283090,
+    "endMs": 283360,
+    "timestampMs": 283400,
+    "confidence": 0.986295
+  },
+  {
+    "text": " at",
+    "startMs": 283360,
+    "endMs": 283440,
+    "timestampMs": 283580,
+    "confidence": 0.849787
+  },
+  {
+    "text": " the",
+    "startMs": 283440,
+    "endMs": 283570,
+    "timestampMs": 283720,
+    "confidence": 0.856686
+  },
+  {
+    "text": " Stanford",
+    "startMs": 283570,
+    "endMs": 284000,
+    "timestampMs": 284060,
+    "confidence": 0.83178
+  },
+  {
+    "text": " Research",
+    "startMs": 284000,
+    "endMs": 284480,
+    "timestampMs": 284480,
+    "confidence": 0.941523
+  },
+  {
+    "text": " Institute",
+    "startMs": 284480,
+    "endMs": 285040,
+    "timestampMs": 285000,
+    "confidence": 0.869244
+  },
+  {
+    "text": " wanted",
+    "startMs": 285040,
+    "endMs": 285420,
+    "timestampMs": 285360,
+    "confidence": 0.999234
+  },
+  {
+    "text": " a",
+    "startMs": 285420,
+    "endMs": 285620,
+    "timestampMs": 285600,
+    "confidence": 0.999012
+  },
+  {
+    "text": " faster",
+    "startMs": 285620,
+    "endMs": 285900,
+    "timestampMs": 285960,
+    "confidence": 0.998281
+  },
+  {
+    "text": " way",
+    "startMs": 285900,
+    "endMs": 286050,
+    "timestampMs": 286140,
+    "confidence": 0.999794
+  },
+  {
+    "text": " to",
+    "startMs": 286050,
+    "endMs": 286170,
+    "timestampMs": 286300,
+    "confidence": 0.998917
+  },
+  {
+    "text": " point",
+    "startMs": 286170,
+    "endMs": 286480,
+    "timestampMs": 286560,
+    "confidence": 0.999455
+  },
+  {
+    "text": " at",
+    "startMs": 286480,
+    "endMs": 286600,
+    "timestampMs": 286740,
+    "confidence": 0.991635
+  },
+  {
+    "text": " things",
+    "startMs": 286600,
+    "endMs": 286980,
+    "timestampMs": 286920,
+    "confidence": 0.998955
+  },
+  {
+    "text": " on",
+    "startMs": 286980,
+    "endMs": 287100,
+    "timestampMs": 287060,
+    "confidence": 0.998513
+  },
+  {
+    "text": " a",
+    "startMs": 287100,
+    "endMs": 287160,
+    "timestampMs": 287200,
+    "confidence": 0.989402
+  },
+  {
+    "text": " screen",
+    "startMs": 287160,
+    "endMs": 287540,
+    "timestampMs": 287500,
+    "confidence": 0.999756
+  },
+  {
+    "text": ".",
+    "startMs": 287540,
+    "endMs": 287920,
+    "timestampMs": 288020,
+    "confidence": 0.999333
+  },
+  {
+    "text": " His",
+    "startMs": 287920,
+    "endMs": 288010,
+    "timestampMs": 288140,
+    "confidence": 0.996512
+  },
+  {
+    "text": " engineer",
+    "startMs": 288010,
+    "endMs": 288420,
+    "timestampMs": 288580,
+    "confidence": 0.998837
+  },
+  {
+    "text": ",",
+    "startMs": 288420,
+    "endMs": 288540,
+    "timestampMs": 288860,
+    "confidence": 0.985252
+  },
+  {
+    "text": " Bill",
+    "startMs": 288540,
+    "endMs": 288810,
+    "timestampMs": 288960,
+    "confidence": 0.997134
+  },
+  {
+    "text": " English",
+    "startMs": 288810,
+    "endMs": 289230,
+    "timestampMs": 289380,
+    "confidence": 0.992337
+  },
+  {
+    "text": ",",
+    "startMs": 289230,
+    "endMs": 289440,
+    "timestampMs": 289580,
+    "confidence": 0.976477
+  },
+  {
+    "text": " built",
+    "startMs": 289440,
+    "endMs": 289680,
+    "timestampMs": 289720,
+    "confidence": 0.868843
+  },
+  {
+    "text": " the",
+    "startMs": 289680,
+    "endMs": 289840,
+    "timestampMs": 289940,
+    "confidence": 0.900354
+  },
+  {
+    "text": " first",
+    "startMs": 289840,
+    "endMs": 290200,
+    "timestampMs": 290220,
+    "confidence": 0.998765
+  },
+  {
+    "text": " prototype",
+    "startMs": 290200,
+    "endMs": 291080,
+    "timestampMs": 290760,
+    "confidence": 0.999661
+  },
+  {
+    "text": ".",
+    "startMs": 291080,
+    "endMs": 291150,
+    "timestampMs": 291200,
+    "confidence": 0.392497
+  },
+  {
+    "text": " A",
+    "startMs": 291150,
+    "endMs": 291200,
+    "timestampMs": 291320,
+    "confidence": 0.986952
+  },
+  {
+    "text": " wooden",
+    "startMs": 291200,
+    "endMs": 291590,
+    "timestampMs": 291580,
+    "confidence": 0.999417
+  },
+  {
+    "text": " box",
+    "startMs": 291590,
+    "endMs": 291810,
+    "timestampMs": 291920,
+    "confidence": 0.99931
+  },
+  {
+    "text": " with",
+    "startMs": 291810,
+    "endMs": 292100,
+    "timestampMs": 292160,
+    "confidence": 0.966011
+  },
+  {
+    "text": " two",
+    "startMs": 292100,
+    "endMs": 292360,
+    "timestampMs": 292480,
+    "confidence": 0.9876
+  },
+  {
+    "text": " metal",
+    "startMs": 292360,
+    "endMs": 292680,
+    "timestampMs": 292720,
+    "confidence": 0.997919
+  },
+  {
+    "text": " wheels",
+    "startMs": 292680,
+    "endMs": 293120,
+    "timestampMs": 293040,
+    "confidence": 0.999127
+  },
+  {
+    "text": " and",
+    "startMs": 293120,
+    "endMs": 293340,
+    "timestampMs": 293300,
+    "confidence": 0.994651
+  },
+  {
+    "text": " one",
+    "startMs": 293340,
+    "endMs": 293560,
+    "timestampMs": 293620,
+    "confidence": 0.998468
+  },
+  {
+    "text": " button",
+    "startMs": 293560,
+    "endMs": 294220,
+    "timestampMs": 293940,
+    "confidence": 0.999397
+  },
+  {
+    "text": ".",
+    "startMs": 294220,
+    "endMs": 294400,
+    "timestampMs": 294480,
+    "confidence": 0.984301
+  },
+  {
+    "text": " Why",
+    "startMs": 294400,
+    "endMs": 294440,
+    "timestampMs": 294620,
+    "confidence": 0.995473
+  },
+  {
+    "text": " call",
+    "startMs": 294440,
+    "endMs": 294730,
+    "timestampMs": 294840,
+    "confidence": 0.999131
+  },
+  {
+    "text": " it",
+    "startMs": 294730,
+    "endMs": 294870,
+    "timestampMs": 294940,
+    "confidence": 0.998769
+  },
+  {
+    "text": " a",
+    "startMs": 294870,
+    "endMs": 294940,
+    "timestampMs": 295100,
+    "confidence": 0.996246
+  },
+  {
+    "text": " mouse",
+    "startMs": 294940,
+    "endMs": 295260,
+    "timestampMs": 295280,
+    "confidence": 0.925463
+  },
+  {
+    "text": "?",
+    "startMs": 295260,
+    "endMs": 295600,
+    "timestampMs": 295820,
+    "confidence": 0.998026
+  },
+  {
+    "text": " Engel",
+    "startMs": 295600,
+    "endMs": 295900,
+    "timestampMs": 296040,
+    "confidence": 0.987213
+  },
+  {
+    "text": "bart",
+    "startMs": 295900,
+    "endMs": 296140,
+    "timestampMs": 296200,
+    "confidence": 0.996075
+  },
+  {
+    "text": " said",
+    "startMs": 296140,
+    "endMs": 296380,
+    "timestampMs": 296480,
+    "confidence": 0.998498
+  },
+  {
+    "text": " nobody",
+    "startMs": 296380,
+    "endMs": 296740,
+    "timestampMs": 296900,
+    "confidence": 0.912666
+  },
+  {
+    "text": " could",
+    "startMs": 296740,
+    "endMs": 297040,
+    "timestampMs": 297120,
+    "confidence": 0.998022
+  },
+  {
+    "text": " remember",
+    "startMs": 297040,
+    "endMs": 297520,
+    "timestampMs": 297520,
+    "confidence": 0.998932
+  },
+  {
+    "text": ".",
+    "startMs": 297520,
+    "endMs": 297830,
+    "timestampMs": 297880,
+    "confidence": 0.882278
+  },
+  {
+    "text": " It",
+    "startMs": 297830,
+    "endMs": 297930,
+    "timestampMs": 298020,
+    "confidence": 0.993184
+  },
+  {
+    "text": " just",
+    "startMs": 297930,
+    "endMs": 298070,
+    "timestampMs": 298180,
+    "confidence": 0.997379
+  },
+  {
+    "text": " looked",
+    "startMs": 298070,
+    "endMs": 298430,
+    "timestampMs": 298400,
+    "confidence": 0.996881
+  },
+  {
+    "text": " like",
+    "startMs": 298430,
+    "endMs": 298670,
+    "timestampMs": 298560,
+    "confidence": 0.997368
+  },
+  {
+    "text": " a",
+    "startMs": 298670,
+    "endMs": 298730,
+    "timestampMs": 298740,
+    "confidence": 0.996588
+  },
+  {
+    "text": " mouse",
+    "startMs": 298730,
+    "endMs": 299030,
+    "timestampMs": 298900,
+    "confidence": 0.989636
+  },
+  {
+    "text": " with",
+    "startMs": 299030,
+    "endMs": 299270,
+    "timestampMs": 299060,
+    "confidence": 0.998807
+  },
+  {
+    "text": " a",
+    "startMs": 299270,
+    "endMs": 299330,
+    "timestampMs": 299240,
+    "confidence": 0.998555
+  },
+  {
+    "text": " tail",
+    "startMs": 299330,
+    "endMs": 299840,
+    "timestampMs": 299440,
+    "confidence": 0.997912
+  },
+  {
+    "text": ".",
+    "startMs": 299840,
+    "endMs": 299840,
+    "timestampMs": 299820,
+    "confidence": 0.988357
+  },
+  {
+    "text": " Fun",
+    "startMs": 300000,
+    "endMs": 300060,
+    "timestampMs": 300140,
+    "confidence": 0.993593
+  },
+  {
+    "text": " twist",
+    "startMs": 300060,
+    "endMs": 300440,
+    "timestampMs": 300500,
+    "confidence": 0.994516
+  },
+  {
+    "text": ",",
+    "startMs": 300440,
+    "endMs": 300810,
+    "timestampMs": 300800,
+    "confidence": 0.476786
+  },
+  {
+    "text": " the",
+    "startMs": 300810,
+    "endMs": 300840,
+    "timestampMs": 300980,
+    "confidence": 0.993437
+  },
+  {
+    "text": " word",
+    "startMs": 300840,
+    "endMs": 301110,
+    "timestampMs": 301200,
+    "confidence": 0.998715
+  },
+  {
+    "text": " \"",
+    "startMs": 301110,
+    "endMs": 301180,
+    "timestampMs": 301620,
+    "confidence": 0.581542
+  },
+  {
+    "text": "mouse",
+    "startMs": 301180,
+    "endMs": 301560,
+    "timestampMs": 301620,
+    "confidence": 0.944525
+  },
+  {
+    "text": "\"",
+    "startMs": 301560,
+    "endMs": 301630,
+    "timestampMs": 301620,
+    "confidence": 0.997668
+  },
+  {
+    "text": " isn",
+    "startMs": 301630,
+    "endMs": 301850,
+    "timestampMs": 302040,
+    "confidence": 0.997626
+  },
+  {
+    "text": "'t",
+    "startMs": 301850,
+    "endMs": 302000,
+    "timestampMs": 302060,
+    "confidence": 0.99979
+  },
+  {
+    "text": " in",
+    "startMs": 302000,
+    "endMs": 302150,
+    "timestampMs": 302240,
+    "confidence": 0.997318
+  },
+  {
+    "text": " the",
+    "startMs": 302150,
+    "endMs": 302350,
+    "timestampMs": 302380,
+    "confidence": 0.997687
+  },
+  {
+    "text": " patent",
+    "startMs": 302350,
+    "endMs": 303040,
+    "timestampMs": 302680,
+    "confidence": 0.997428
+  },
+  {
+    "text": ".",
+    "startMs": 303040,
+    "endMs": 303090,
+    "timestampMs": 303120,
+    "confidence": 0.972522
+  },
+  {
+    "text": " Offic",
+    "startMs": 303090,
+    "endMs": 303420,
+    "timestampMs": 303360,
+    "confidence": 0.993631
+  },
+  {
+    "text": "ially",
+    "startMs": 303420,
+    "endMs": 303800,
+    "timestampMs": 303620,
+    "confidence": 0.999771
+  },
+  {
+    "text": ",",
+    "startMs": 303800,
+    "endMs": 303950,
+    "timestampMs": 303780,
+    "confidence": 0.954312
+  },
+  {
+    "text": " it",
+    "startMs": 303950,
+    "endMs": 304160,
+    "timestampMs": 303860,
+    "confidence": 0.996588
+  },
+  {
+    "text": "'s",
+    "startMs": 304160,
+    "endMs": 304250,
+    "timestampMs": 303940,
+    "confidence": 0.993604
+  },
+  {
+    "text": " an",
+    "startMs": 304250,
+    "endMs": 304400,
+    "timestampMs": 304120,
+    "confidence": 0.989096
+  },
+  {
+    "text": " XY",
+    "startMs": 304400,
+    "endMs": 304640,
+    "timestampMs": 304600,
+    "confidence": 0.519955
+  },
+  {
+    "text": " position",
+    "startMs": 304640,
+    "endMs": 305120,
+    "timestampMs": 305120,
+    "confidence": 0.79948
+  },
+  {
+    "text": " indicator",
+    "startMs": 305120,
+    "endMs": 305600,
+    "timestampMs": 305580,
+    "confidence": 0.800399
+  },
+  {
+    "text": " for",
+    "startMs": 305600,
+    "endMs": 305770,
+    "timestampMs": 305860,
+    "confidence": 0.92969
+  },
+  {
+    "text": " a",
+    "startMs": 305770,
+    "endMs": 305840,
+    "timestampMs": 306000,
+    "confidence": 0.6204
+  },
+  {
+    "text": " display",
+    "startMs": 305840,
+    "endMs": 306390,
+    "timestampMs": 306300,
+    "confidence": 0.999283
+  },
+  {
+    "text": " system",
+    "startMs": 306390,
+    "endMs": 307110,
+    "timestampMs": 306700,
+    "confidence": 0.999192
+  },
+  {
+    "text": ".",
+    "startMs": 307110,
+    "endMs": 307120,
+    "timestampMs": 307200,
+    "confidence": 0.979589
+  },
+  {
+    "text": " Catch",
+    "startMs": 307120,
+    "endMs": 307510,
+    "timestampMs": 307400,
+    "confidence": 0.972914
+  },
+  {
+    "text": "y",
+    "startMs": 307510,
+    "endMs": 307570,
+    "timestampMs": 307640,
+    "confidence": 0.998845
+  },
+  {
+    "text": ".",
+    "startMs": 307570,
+    "endMs": 307960,
+    "timestampMs": 308000,
+    "confidence": 0.844037
+  },
+  {
+    "text": " In",
+    "startMs": 307960,
+    "endMs": 308010,
+    "timestampMs": 308120,
+    "confidence": 0.936276
+  },
+  {
+    "text": " 1968",
+    "startMs": 308010,
+    "endMs": 308750,
+    "timestampMs": 309000,
+    "confidence": 0.99865
+  },
+  {
+    "text": ",",
+    "startMs": 308750,
+    "endMs": 308850,
+    "timestampMs": 309400,
+    "confidence": 0.979753
+  },
+  {
+    "text": " Engel",
+    "startMs": 308850,
+    "endMs": 309240,
+    "timestampMs": 309460,
+    "confidence": 0.994803
+  },
+  {
+    "text": "bart",
+    "startMs": 309240,
+    "endMs": 309420,
+    "timestampMs": 309640,
+    "confidence": 0.998022
+  },
+  {
+    "text": " showed",
+    "startMs": 309420,
+    "endMs": 309840,
+    "timestampMs": 309920,
+    "confidence": 0.994738
+  },
+  {
+    "text": " it",
+    "startMs": 309840,
+    "endMs": 309950,
+    "timestampMs": 310040,
+    "confidence": 0.983037
+  },
+  {
+    "text": " off",
+    "startMs": 309950,
+    "endMs": 310120,
+    "timestampMs": 310220,
+    "confidence": 0.995429
+  },
+  {
+    "text": " in",
+    "startMs": 310120,
+    "endMs": 310230,
+    "timestampMs": 310320,
+    "confidence": 0.996086
+  },
+  {
+    "text": " a",
+    "startMs": 310230,
+    "endMs": 310280,
+    "timestampMs": 310500,
+    "confidence": 0.993707
+  },
+  {
+    "text": " presentation",
+    "startMs": 310280,
+    "endMs": 310980,
+    "timestampMs": 310960,
+    "confidence": 0.988395
+  },
+  {
+    "text": " people",
+    "startMs": 310980,
+    "endMs": 311360,
+    "timestampMs": 311300,
+    "confidence": 0.978655
+  },
+  {
+    "text": " now",
+    "startMs": 311360,
+    "endMs": 311600,
+    "timestampMs": 311640,
+    "confidence": 0.948489
+  },
+  {
+    "text": " call",
+    "startMs": 311600,
+    "endMs": 312000,
+    "timestampMs": 312000,
+    "confidence": 0.83519
+  },
+  {
+    "text": " \"",
+    "startMs": 312000,
+    "endMs": 312080,
+    "timestampMs": 312160,
+    "confidence": 0.742938
+  },
+  {
+    "text": "The",
+    "startMs": 312080,
+    "endMs": 312300,
+    "timestampMs": 312300,
+    "confidence": 0.59141
+  },
+  {
+    "text": " Mother",
+    "startMs": 312300,
+    "endMs": 312760,
+    "timestampMs": 312620,
+    "confidence": 0.859699
+  },
+  {
+    "text": " of",
+    "startMs": 312760,
+    "endMs": 312940,
+    "timestampMs": 312880,
+    "confidence": 0.967331
+  },
+  {
+    "text": " All",
+    "startMs": 312940,
+    "endMs": 313150,
+    "timestampMs": 313240,
+    "confidence": 0.971354
+  },
+  {
+    "text": " Dem",
+    "startMs": 313150,
+    "endMs": 313380,
+    "timestampMs": 313440,
+    "confidence": 0.965236
+  },
+  {
+    "text": "os",
+    "startMs": 313380,
+    "endMs": 313530,
+    "timestampMs": 313720,
+    "confidence": 0.995317
+  },
+  {
+    "text": ",\"",
+    "startMs": 313530,
+    "endMs": 314130,
+    "timestampMs": 313940,
+    "confidence": 0.585088
+  },
+  {
+    "text": " which",
+    "startMs": 314130,
+    "endMs": 314150,
+    "timestampMs": 314320,
+    "confidence": 0.991756
+  },
+  {
+    "text": " is",
+    "startMs": 314150,
+    "endMs": 314300,
+    "timestampMs": 314460,
+    "confidence": 0.996675
+  },
+  {
+    "text": " a",
+    "startMs": 314300,
+    "endMs": 314370,
+    "timestampMs": 314720,
+    "confidence": 0.994992
+  },
+  {
+    "text": " pretty",
+    "startMs": 314370,
+    "endMs": 314840,
+    "timestampMs": 314940,
+    "confidence": 0.995995
+  },
+  {
+    "text": " big",
+    "startMs": 314840,
+    "endMs": 315070,
+    "timestampMs": 315140,
+    "confidence": 0.998997
+  },
+  {
+    "text": " title",
+    "startMs": 315070,
+    "endMs": 315460,
+    "timestampMs": 315440,
+    "confidence": 0.999081
+  },
+  {
+    "text": " for",
+    "startMs": 315460,
+    "endMs": 315690,
+    "timestampMs": 315660,
+    "confidence": 0.998529
+  },
+  {
+    "text": " a",
+    "startMs": 315690,
+    "endMs": 315760,
+    "timestampMs": 315840,
+    "confidence": 0.997562
+  },
+  {
+    "text": " wooden",
+    "startMs": 315760,
+    "endMs": 316230,
+    "timestampMs": 316040,
+    "confidence": 0.99617
+  },
+  {
+    "text": " box",
+    "startMs": 316230,
+    "endMs": 316460,
+    "timestampMs": 316460,
+    "confidence": 0.999089
+  },
+  {
+    "text": ".",
+    "startMs": 316460,
+    "endMs": 316890,
+    "timestampMs": 316920,
+    "confidence": 0.986004
+  },
+  {
+    "text": " Last",
+    "startMs": 316890,
+    "endMs": 317300,
+    "timestampMs": 317220,
+    "confidence": 0.871886
+  },
+  {
+    "text": " one",
+    "startMs": 317300,
+    "endMs": 317760,
+    "timestampMs": 317580,
+    "confidence": 0.997497
+  },
+  {
+    "text": ",",
+    "startMs": 317760,
+    "endMs": 317800,
+    "timestampMs": 317640,
+    "confidence": 0.647771
+  },
+  {
+    "text": " and",
+    "startMs": 317800,
+    "endMs": 318000,
+    "timestampMs": 318080,
+    "confidence": 0.912334
+  },
+  {
+    "text": " it",
+    "startMs": 318000,
+    "endMs": 318160,
+    "timestampMs": 318300,
+    "confidence": 0.945503
+  },
+  {
+    "text": "'s",
+    "startMs": 318160,
+    "endMs": 318320,
+    "timestampMs": 318380,
+    "confidence": 0.998433
+  },
+  {
+    "text": " a",
+    "startMs": 318320,
+    "endMs": 318480,
+    "timestampMs": 318680,
+    "confidence": 0.886319
+  },
+  {
+    "text": " sticky",
+    "startMs": 318480,
+    "endMs": 318950,
+    "timestampMs": 318940,
+    "confidence": 0.983723
+  },
+  {
+    "text": " situation",
+    "startMs": 318950,
+    "endMs": 319650,
+    "timestampMs": 319600,
+    "confidence": 0.999516
+  },
+  {
+    "text": ".",
+    "startMs": 319650,
+    "endMs": 320030,
+    "timestampMs": 320100,
+    "confidence": 0.948397
+  },
+  {
+    "text": " It",
+    "startMs": 320030,
+    "endMs": 320100,
+    "timestampMs": 320220,
+    "confidence": 0.986645
+  },
+  {
+    "text": "'s",
+    "startMs": 320100,
+    "endMs": 320210,
+    "timestampMs": 320380,
+    "confidence": 0.999245
+  },
+  {
+    "text": " 1942",
+    "startMs": 320210,
+    "endMs": 321120,
+    "timestampMs": 321200,
+    "confidence": 0.997885
+  },
+  {
+    "text": ".",
+    "startMs": 321120,
+    "endMs": 321350,
+    "timestampMs": 321860,
+    "confidence": 0.95303
+  },
+  {
+    "text": " Chem",
+    "startMs": 321350,
+    "endMs": 321760,
+    "timestampMs": 321940,
+    "confidence": 0.828303
+  },
+  {
+    "text": "ist",
+    "startMs": 321760,
+    "endMs": 321890,
+    "timestampMs": 322140,
+    "confidence": 0.998302
+  },
+  {
+    "text": " Harry",
+    "startMs": 321890,
+    "endMs": 322280,
+    "timestampMs": 322440,
+    "confidence": 0.9105
+  },
+  {
+    "text": " Co",
+    "startMs": 322280,
+    "endMs": 322550,
+    "timestampMs": 322660,
+    "confidence": 0.484771
+  },
+  {
+    "text": "over",
+    "startMs": 322550,
+    "endMs": 322800,
+    "timestampMs": 322780,
+    "confidence": 0.987511
+  },
+  {
+    "text": " is",
+    "startMs": 322800,
+    "endMs": 322900,
+    "timestampMs": 323000,
+    "confidence": 0.974594
+  },
+  {
+    "text": " trying",
+    "startMs": 322900,
+    "endMs": 323220,
+    "timestampMs": 323220,
+    "confidence": 0.993961
+  },
+  {
+    "text": " to",
+    "startMs": 323220,
+    "endMs": 323320,
+    "timestampMs": 323360,
+    "confidence": 0.997242
+  },
+  {
+    "text": " make",
+    "startMs": 323320,
+    "endMs": 323530,
+    "timestampMs": 323480,
+    "confidence": 0.996018
+  },
+  {
+    "text": " a",
+    "startMs": 323530,
+    "endMs": 323620,
+    "timestampMs": 323760,
+    "confidence": 0.976766
+  },
+  {
+    "text": " crystal",
+    "startMs": 323620,
+    "endMs": 323950,
+    "timestampMs": 324040,
+    "confidence": 0.997919
+  },
+  {
+    "text": "-",
+    "startMs": 323950,
+    "endMs": 324000,
+    "timestampMs": 324260,
+    "confidence": 0.674575
+  },
+  {
+    "text": "clear",
+    "startMs": 324000,
+    "endMs": 324320,
+    "timestampMs": 324280,
+    "confidence": 0.997491
+  },
+  {
+    "text": " plastic",
+    "startMs": 324320,
+    "endMs": 324720,
+    "timestampMs": 324760,
+    "confidence": 0.937326
+  },
+  {
+    "text": " for",
+    "startMs": 324720,
+    "endMs": 324880,
+    "timestampMs": 324860,
+    "confidence": 0.958738
+  },
+  {
+    "text": " precision",
+    "startMs": 324900,
+    "endMs": 325490,
+    "timestampMs": 325420,
+    "confidence": 0.996881
+  },
+  {
+    "text": " gun",
+    "startMs": 325490,
+    "endMs": 325690,
+    "timestampMs": 325760,
+    "confidence": 0.801884
+  },
+  {
+    "text": " sights",
+    "startMs": 325690,
+    "endMs": 326100,
+    "timestampMs": 326040,
+    "confidence": 0.728149
+  },
+  {
+    "text": " during",
+    "startMs": 326100,
+    "endMs": 326510,
+    "timestampMs": 326360,
+    "confidence": 0.989387
+  },
+  {
+    "text": " World",
+    "startMs": 326510,
+    "endMs": 326880,
+    "timestampMs": 326560,
+    "confidence": 0.854736
+  },
+  {
+    "text": " War",
+    "startMs": 326880,
+    "endMs": 327040,
+    "timestampMs": 326760,
+    "confidence": 0.998951
+  },
+  {
+    "text": " II",
+    "startMs": 327040,
+    "endMs": 327380,
+    "timestampMs": 327080,
+    "confidence": 0.897451
+  },
+  {
+    "text": ".",
+    "startMs": 327380,
+    "endMs": 327510,
+    "timestampMs": 327540,
+    "confidence": 0.994188
+  },
+  {
+    "text": " He",
+    "startMs": 327510,
+    "endMs": 327540,
+    "timestampMs": 327640,
+    "confidence": 0.996869
+  },
+  {
+    "text": " finds",
+    "startMs": 327540,
+    "endMs": 327850,
+    "timestampMs": 327920,
+    "confidence": 0.996136
+  },
+  {
+    "text": " chemicals",
+    "startMs": 327850,
+    "endMs": 328460,
+    "timestampMs": 328340,
+    "confidence": 0.994628
+  },
+  {
+    "text": " called",
+    "startMs": 328460,
+    "endMs": 328870,
+    "timestampMs": 328740,
+    "confidence": 0.99609
+  },
+  {
+    "text": " cy",
+    "startMs": 328870,
+    "endMs": 329000,
+    "timestampMs": 328980,
+    "confidence": 0.665822
+  },
+  {
+    "text": "ano",
+    "startMs": 329000,
+    "endMs": 329230,
+    "timestampMs": 329180,
+    "confidence": 0.996894
+  },
+  {
+    "text": "ac",
+    "startMs": 329230,
+    "endMs": 329330,
+    "timestampMs": 329500,
+    "confidence": 0.987677
+  },
+  {
+    "text": "ry",
+    "startMs": 329330,
+    "endMs": 329470,
+    "timestampMs": 329540,
+    "confidence": 0.994575
+  },
+  {
+    "text": "l",
+    "startMs": 329470,
+    "endMs": 329520,
+    "timestampMs": 329600,
+    "confidence": 0.977644
+  },
+  {
+    "text": "ates",
+    "startMs": 329520,
+    "endMs": 329790,
+    "timestampMs": 329820,
+    "confidence": 0.999527
+  },
+  {
+    "text": ".",
+    "startMs": 329790,
+    "endMs": 330230,
+    "timestampMs": 330220,
+    "confidence": 0.987882
+  },
+  {
+    "text": " The",
+    "startMs": 330230,
+    "endMs": 330240,
+    "timestampMs": 330380,
+    "confidence": 0.779009
+  },
+  {
+    "text": " problem",
+    "startMs": 330240,
+    "endMs": 330740,
+    "timestampMs": 330680,
+    "confidence": 0.913173
+  },
+  {
+    "text": "?",
+    "startMs": 330740,
+    "endMs": 330960,
+    "timestampMs": 331140,
+    "confidence": 0.937387
+  },
+  {
+    "text": " They",
+    "startMs": 330960,
+    "endMs": 331280,
+    "timestampMs": 331260,
+    "confidence": 0.995695
+  },
+  {
+    "text": " stick",
+    "startMs": 331280,
+    "endMs": 331660,
+    "timestampMs": 331560,
+    "confidence": 0.997885
+  },
+  {
+    "text": " to",
+    "startMs": 331660,
+    "endMs": 331970,
+    "timestampMs": 331960,
+    "confidence": 0.998224
+  },
+  {
+    "text": " everything",
+    "startMs": 331970,
+    "endMs": 332860,
+    "timestampMs": 332460,
+    "confidence": 0.941291
+  },
+  {
+    "text": ".",
+    "startMs": 332860,
+    "endMs": 332950,
+    "timestampMs": 332980,
+    "confidence": 0.913464
+  },
+  {
+    "text": " Re",
+    "startMs": 332950,
+    "endMs": 333020,
+    "timestampMs": 333180,
+    "confidence": 0.992765
+  },
+  {
+    "text": "jected",
+    "startMs": 333020,
+    "endMs": 333450,
+    "timestampMs": 333380,
+    "confidence": 0.999331
+  },
+  {
+    "text": ".",
+    "startMs": 333450,
+    "endMs": 333820,
+    "timestampMs": 333860,
+    "confidence": 0.885596
+  },
+  {
+    "text": " Too",
+    "startMs": 333820,
+    "endMs": 333960,
+    "timestampMs": 333980,
+    "confidence": 0.982647
+  },
+  {
+    "text": " sticky",
+    "startMs": 333960,
+    "endMs": 334720,
+    "timestampMs": 334360,
+    "confidence": 0.985515
+  },
+  {
+    "text": ".",
+    "startMs": 334720,
+    "endMs": 334840,
+    "timestampMs": 334900,
+    "confidence": 0.995835
+  },
+  {
+    "text": " Nine",
+    "startMs": 334840,
+    "endMs": 335010,
+    "timestampMs": 335100,
+    "confidence": 0.797848
+  },
+  {
+    "text": " years",
+    "startMs": 335010,
+    "endMs": 335370,
+    "timestampMs": 335320,
+    "confidence": 0.998898
+  },
+  {
+    "text": " later",
+    "startMs": 335370,
+    "endMs": 335780,
+    "timestampMs": 335660,
+    "confidence": 0.998746
+  },
+  {
+    "text": ",",
+    "startMs": 335780,
+    "endMs": 335870,
+    "timestampMs": 335800,
+    "confidence": 0.889744
+  },
+  {
+    "text": " in",
+    "startMs": 335870,
+    "endMs": 336010,
+    "timestampMs": 335940,
+    "confidence": 0.99372
+  },
+  {
+    "text": " 1951",
+    "startMs": 336010,
+    "endMs": 336870,
+    "timestampMs": 336720,
+    "confidence": 0.996031
+  },
+  {
+    "text": ",",
+    "startMs": 336870,
+    "endMs": 337140,
+    "timestampMs": 337260,
+    "confidence": 0.994901
+  },
+  {
+    "text": " Co",
+    "startMs": 337140,
+    "endMs": 337160,
+    "timestampMs": 337320,
+    "confidence": 0.673607
+  },
+  {
+    "text": "over",
+    "startMs": 337160,
+    "endMs": 337370,
+    "timestampMs": 337420,
+    "confidence": 0.999165
+  },
+  {
+    "text": " is",
+    "startMs": 337370,
+    "endMs": 337520,
+    "timestampMs": 337600,
+    "confidence": 0.922159
+  },
+  {
+    "text": " at",
+    "startMs": 337520,
+    "endMs": 337600,
+    "timestampMs": 337720,
+    "confidence": 0.983693
+  },
+  {
+    "text": " a",
+    "startMs": 337600,
+    "endMs": 337680,
+    "timestampMs": 337920,
+    "confidence": 0.975052
+  },
+  {
+    "text": " Kod",
+    "startMs": 337680,
+    "endMs": 337960,
+    "timestampMs": 338060,
+    "confidence": 0.830632
+  },
+  {
+    "text": "ak",
+    "startMs": 337960,
+    "endMs": 338160,
+    "timestampMs": 338180,
+    "confidence": 0.997952
+  },
+  {
+    "text": " plant",
+    "startMs": 338160,
+    "endMs": 338470,
+    "timestampMs": 338460,
+    "confidence": 0.996924
+  },
+  {
+    "text": " in",
+    "startMs": 338470,
+    "endMs": 338610,
+    "timestampMs": 338660,
+    "confidence": 0.998441
+  },
+  {
+    "text": " Tennessee",
+    "startMs": 338610,
+    "endMs": 339130,
+    "timestampMs": 339040,
+    "confidence": 0.998449
+  },
+  {
+    "text": ",",
+    "startMs": 339130,
+    "endMs": 339420,
+    "timestampMs": 339420,
+    "confidence": 0.783596
+  },
+  {
+    "text": " working",
+    "startMs": 339420,
+    "endMs": 339690,
+    "timestampMs": 339640,
+    "confidence": 0.998894
+  },
+  {
+    "text": " on",
+    "startMs": 339690,
+    "endMs": 339810,
+    "timestampMs": 339840,
+    "confidence": 0.999169
+  },
+  {
+    "text": " tough",
+    "startMs": 339810,
+    "endMs": 340160,
+    "timestampMs": 340140,
+    "confidence": 0.984572
+  },
+  {
+    "text": " materials",
+    "startMs": 340160,
+    "endMs": 340730,
+    "timestampMs": 340600,
+    "confidence": 0.996105
+  },
+  {
+    "text": " for",
+    "startMs": 340730,
+    "endMs": 340850,
+    "timestampMs": 340880,
+    "confidence": 0.999291
+  },
+  {
+    "text": " jet",
+    "startMs": 340850,
+    "endMs": 341030,
+    "timestampMs": 341100,
+    "confidence": 0.988774
+  },
+  {
+    "text": " plane",
+    "startMs": 341030,
+    "endMs": 341340,
+    "timestampMs": 341320,
+    "confidence": 0.664897
+  },
+  {
+    "text": " can",
+    "startMs": 341340,
+    "endMs": 341520,
+    "timestampMs": 341540,
+    "confidence": 0.994137
+  },
+  {
+    "text": "op",
+    "startMs": 341520,
+    "endMs": 341650,
+    "timestampMs": 341740,
+    "confidence": 0.996751
+  },
+  {
+    "text": "ies",
+    "startMs": 341650,
+    "endMs": 341820,
+    "timestampMs": 341880,
+    "confidence": 0.998731
+  },
+  {
+    "text": ".",
+    "startMs": 341820,
+    "endMs": 342240,
+    "timestampMs": 342120,
+    "confidence": 0.831014
+  },
+  {
+    "text": " And",
+    "startMs": 342240,
+    "endMs": 342260,
+    "timestampMs": 342500,
+    "confidence": 0.977502
+  },
+  {
+    "text": " the",
+    "startMs": 342260,
+    "endMs": 342440,
+    "timestampMs": 342680,
+    "confidence": 0.913199
+  },
+  {
+    "text": " sticky",
+    "startMs": 342440,
+    "endMs": 342860,
+    "timestampMs": 342920,
+    "confidence": 0.986039
+  },
+  {
+    "text": " stuff",
+    "startMs": 342860,
+    "endMs": 343120,
+    "timestampMs": 343180,
+    "confidence": 0.994558
+  },
+  {
+    "text": " shows",
+    "startMs": 343120,
+    "endMs": 343500,
+    "timestampMs": 343460,
+    "confidence": 0.996383
+  },
+  {
+    "text": " up",
+    "startMs": 343500,
+    "endMs": 343650,
+    "timestampMs": 343660,
+    "confidence": 0.999333
+  },
+  {
+    "text": " again",
+    "startMs": 343650,
+    "endMs": 344020,
+    "timestampMs": 344000,
+    "confidence": 0.997409
+  },
+  {
+    "text": ".",
+    "startMs": 344020,
+    "endMs": 344450,
+    "timestampMs": 344440,
+    "confidence": 0.931843
+  },
+  {
+    "text": " This",
+    "startMs": 344450,
+    "endMs": 344560,
+    "timestampMs": 344700,
+    "confidence": 0.995714
+  },
+  {
+    "text": " time",
+    "startMs": 344560,
+    "endMs": 344860,
+    "timestampMs": 345000,
+    "confidence": 0.999805
+  },
+  {
+    "text": ",",
+    "startMs": 344860,
+    "endMs": 345010,
+    "timestampMs": 345180,
+    "confidence": 0.934434
+  },
+  {
+    "text": " he",
+    "startMs": 345010,
+    "endMs": 345210,
+    "timestampMs": 345300,
+    "confidence": 0.997135
+  },
+  {
+    "text": " sees",
+    "startMs": 345210,
+    "endMs": 345460,
+    "timestampMs": 345660,
+    "confidence": 0.994103
+  },
+  {
+    "text": " the",
+    "startMs": 345460,
+    "endMs": 345690,
+    "timestampMs": 345920,
+    "confidence": 0.994901
+  },
+  {
+    "text": " magic",
+    "startMs": 345690,
+    "endMs": 346070,
+    "timestampMs": 346260,
+    "confidence": 0.997988
+  },
+  {
+    "text": ".",
+    "startMs": 346070,
+    "endMs": 346300,
+    "timestampMs": 346560,
+    "confidence": 0.931392
+  },
+  {
+    "text": " It",
+    "startMs": 346300,
+    "endMs": 346620,
+    "timestampMs": 346760,
+    "confidence": 0.996329
+  },
+  {
+    "text": " bonds",
+    "startMs": 346620,
+    "endMs": 346830,
+    "timestampMs": 347080,
+    "confidence": 0.997508
+  },
+  {
+    "text": " almost",
+    "startMs": 346830,
+    "endMs": 347290,
+    "timestampMs": 347480,
+    "confidence": 0.998178
+  },
+  {
+    "text": " instantly",
+    "startMs": 347290,
+    "endMs": 348000,
+    "timestampMs": 348120,
+    "confidence": 0.999363
+  },
+  {
+    "text": ",",
+    "startMs": 348000,
+    "endMs": 348130,
+    "timestampMs": 348180,
+    "confidence": 0.70232
+  },
+  {
+    "text": " with",
+    "startMs": 348130,
+    "endMs": 348430,
+    "timestampMs": 348440,
+    "confidence": 0.992695
+  },
+  {
+    "text": " no",
+    "startMs": 348430,
+    "endMs": 348580,
+    "timestampMs": 348720,
+    "confidence": 0.998133
+  },
+  {
+    "text": " heat",
+    "startMs": 348580,
+    "endMs": 348880,
+    "timestampMs": 349020,
+    "confidence": 0.997581
+  },
+  {
+    "text": " and",
+    "startMs": 348880,
+    "endMs": 349200,
+    "timestampMs": 349260,
+    "confidence": 0.961735
+  },
+  {
+    "text": " no",
+    "startMs": 349200,
+    "endMs": 349440,
+    "timestampMs": 349420,
+    "confidence": 0.8367
+  },
+  {
+    "text": " pressure",
+    "startMs": 349440,
+    "endMs": 350220,
+    "timestampMs": 349860,
+    "confidence": 0.99968
+  },
+  {
+    "text": ".",
+    "startMs": 350220,
+    "endMs": 350360,
+    "timestampMs": 350420,
+    "confidence": 0.997992
+  },
+  {
+    "text": " In",
+    "startMs": 350360,
+    "endMs": 350410,
+    "timestampMs": 350520,
+    "confidence": 0.993619
+  },
+  {
+    "text": " 1958",
+    "startMs": 350410,
+    "endMs": 351220,
+    "timestampMs": 351300,
+    "confidence": 0.995946
+  },
+  {
+    "text": ",",
+    "startMs": 351220,
+    "endMs": 351360,
+    "timestampMs": 351580,
+    "confidence": 0.992604
+  },
+  {
+    "text": " it",
+    "startMs": 351360,
+    "endMs": 351550,
+    "timestampMs": 351660,
+    "confidence": 0.99728
+  },
+  {
+    "text": " went",
+    "startMs": 351550,
+    "endMs": 351780,
+    "timestampMs": 351820,
+    "confidence": 0.99851
+  },
+  {
+    "text": " on",
+    "startMs": 351780,
+    "endMs": 351920,
+    "timestampMs": 352060,
+    "confidence": 0.998148
+  },
+  {
+    "text": " sale",
+    "startMs": 351920,
+    "endMs": 352200,
+    "timestampMs": 352260,
+    "confidence": 0.996151
+  },
+  {
+    "text": " as",
+    "startMs": 352200,
+    "endMs": 352340,
+    "timestampMs": 352620,
+    "confidence": 0.995213
+  },
+  {
+    "text": " East",
+    "startMs": 352340,
+    "endMs": 352620,
+    "timestampMs": 352800,
+    "confidence": 0.981312
+  },
+  {
+    "text": "man",
+    "startMs": 352620,
+    "endMs": 352860,
+    "timestampMs": 353020,
+    "confidence": 0.995454
+  },
+  {
+    "text": " 9",
+    "startMs": 352860,
+    "endMs": 353040,
+    "timestampMs": 353280,
+    "confidence": 0.95495
+  },
+  {
+    "text": "10",
+    "startMs": 353040,
+    "endMs": 353460,
+    "timestampMs": 353580,
+    "confidence": 0.906755
+  },
+  {
+    "text": ".",
+    "startMs": 353460,
+    "endMs": 353670,
+    "timestampMs": 354060,
+    "confidence": 0.945262
+  },
+  {
+    "text": " The",
+    "startMs": 353670,
+    "endMs": 354070,
+    "timestampMs": 354260,
+    "confidence": 0.995695
+  },
+  {
+    "text": " world",
+    "startMs": 354070,
+    "endMs": 354250,
+    "timestampMs": 354480,
+    "confidence": 0.991151
+  },
+  {
+    "text": " later",
+    "startMs": 354250,
+    "endMs": 354610,
+    "timestampMs": 354740,
+    "confidence": 0.987106
+  },
+  {
+    "text": " called",
+    "startMs": 354610,
+    "endMs": 355040,
+    "timestampMs": 355040,
+    "confidence": 0.998254
+  },
+  {
+    "text": " it",
+    "startMs": 355040,
+    "endMs": 355290,
+    "timestampMs": 355260,
+    "confidence": 0.997288
+  },
+  {
+    "text": " Super",
+    "startMs": 355290,
+    "endMs": 355570,
+    "timestampMs": 355680,
+    "confidence": 0.34621
+  },
+  {
+    "text": "gl",
+    "startMs": 355570,
+    "endMs": 355670,
+    "timestampMs": 355840,
+    "confidence": 0.720739
+  },
+  {
+    "text": "ue",
+    "startMs": 355670,
+    "endMs": 355820,
+    "timestampMs": 355900,
+    "confidence": 0.997444
+  },
+  {
+    "text": ".",
+    "startMs": 355820,
+    "endMs": 356320,
+    "timestampMs": 356360,
+    "confidence": 0.979268
+  },
+  {
+    "text": " And",
+    "startMs": 356320,
+    "endMs": 356370,
+    "timestampMs": 356480,
+    "confidence": 0.686372
+  },
+  {
+    "text": " in",
+    "startMs": 356370,
+    "endMs": 356400,
+    "timestampMs": 356580,
+    "confidence": 0.719001
+  },
+  {
+    "text": " the",
+    "startMs": 356400,
+    "endMs": 356560,
+    "timestampMs": 356720,
+    "confidence": 0.783295
+  },
+  {
+    "text": " Vietnam",
+    "startMs": 356560,
+    "endMs": 356990,
+    "timestampMs": 357080,
+    "confidence": 0.998045
+  },
+  {
+    "text": " War",
+    "startMs": 356990,
+    "endMs": 357170,
+    "timestampMs": 357440,
+    "confidence": 0.949783
+  },
+  {
+    "text": ",",
+    "startMs": 357170,
+    "endMs": 357290,
+    "timestampMs": 357860,
+    "confidence": 0.999043
+  },
+  {
+    "text": " field",
+    "startMs": 357290,
+    "endMs": 357820,
+    "timestampMs": 358060,
+    "confidence": 0.994634
+  },
+  {
+    "text": " surgeons",
+    "startMs": 357820,
+    "endMs": 358100,
+    "timestampMs": 358420,
+    "confidence": 0.996898
+  },
+  {
+    "text": " sprayed",
+    "startMs": 358100,
+    "endMs": 358530,
+    "timestampMs": 358840,
+    "confidence": 0.995923
+  },
+  {
+    "text": " it",
+    "startMs": 358530,
+    "endMs": 358670,
+    "timestampMs": 358980,
+    "confidence": 0.960946
+  },
+  {
+    "text": " on",
+    "startMs": 358670,
+    "endMs": 358770,
+    "timestampMs": 359140,
+    "confidence": 0.998346
+  },
+  {
+    "text": " wounds",
+    "startMs": 358770,
+    "endMs": 359140,
+    "timestampMs": 359440,
+    "confidence": 0.993396
+  },
+  {
+    "text": " to",
+    "startMs": 359140,
+    "endMs": 359260,
+    "timestampMs": 359660,
+    "confidence": 0.999043
+  },
+  {
+    "text": " stop",
+    "startMs": 359260,
+    "endMs": 359540,
+    "timestampMs": 359880,
+    "confidence": 0.999375
+  },
+  {
+    "text": " bleeding",
+    "startMs": 359540,
+    "endMs": 360010,
+    "timestampMs": 360280,
+    "confidence": 0.999039
+  },
+  {
+    "text": " until",
+    "startMs": 360010,
+    "endMs": 360320,
+    "timestampMs": 360560,
+    "confidence": 0.997059
+  },
+  {
+    "text": " soldiers",
+    "startMs": 360320,
+    "endMs": 360880,
+    "timestampMs": 360960,
+    "confidence": 0.990339
+  },
+  {
+    "text": " reached",
+    "startMs": 360880,
+    "endMs": 361320,
+    "timestampMs": 361260,
+    "confidence": 0.982748
+  },
+  {
+    "text": " a",
+    "startMs": 361320,
+    "endMs": 361380,
+    "timestampMs": 361420,
+    "confidence": 0.96828
+  },
+  {
+    "text": " hospital",
+    "startMs": 361380,
+    "endMs": 362080,
+    "timestampMs": 361780,
+    "confidence": 0.99878
+  },
+  {
+    "text": ".",
+    "startMs": 362080,
+    "endMs": 362080,
+    "timestampMs": 362160,
+    "confidence": 0.975264
+  },
+  {
+    "text": " So",
+    "startMs": 362080,
+    "endMs": 362240,
+    "timestampMs": 362380,
+    "confidence": 0.999199
+  },
+  {
+    "text": " the",
+    "startMs": 362240,
+    "endMs": 362440,
+    "timestampMs": 362580,
+    "confidence": 0.843921
+  },
+  {
+    "text": " glue",
+    "startMs": 362440,
+    "endMs": 362730,
+    "timestampMs": 362760,
+    "confidence": 0.974758
+  },
+  {
+    "text": " that",
+    "startMs": 362730,
+    "endMs": 363140,
+    "timestampMs": 362940,
+    "confidence": 0.998731
+  },
+  {
+    "text": " failed",
+    "startMs": 363140,
+    "endMs": 363460,
+    "timestampMs": 363360,
+    "confidence": 0.997425
+  },
+  {
+    "text": " as",
+    "startMs": 363460,
+    "endMs": 363600,
+    "timestampMs": 363500,
+    "confidence": 0.996603
+  },
+  {
+    "text": " a",
+    "startMs": 363600,
+    "endMs": 363670,
+    "timestampMs": 363720,
+    "confidence": 0.998041
+  },
+  {
+    "text": " gun",
+    "startMs": 363670,
+    "endMs": 363890,
+    "timestampMs": 363860,
+    "confidence": 0.917767
+  },
+  {
+    "text": " sight",
+    "startMs": 363890,
+    "endMs": 364300,
+    "timestampMs": 364160,
+    "confidence": 0.984733
+  },
+  {
+    "text": " ended",
+    "startMs": 364300,
+    "endMs": 364660,
+    "timestampMs": 364480,
+    "confidence": 0.992381
+  },
+  {
+    "text": " up",
+    "startMs": 364660,
+    "endMs": 364750,
+    "timestampMs": 364800,
+    "confidence": 0.99867
+  },
+  {
+    "text": " saving",
+    "startMs": 364750,
+    "endMs": 365190,
+    "timestampMs": 365040,
+    "confidence": 0.999142
+  },
+  {
+    "text": " lives",
+    "startMs": 365190,
+    "endMs": 365550,
+    "timestampMs": 365600,
+    "confidence": 0.998395
+  },
+  {
+    "text": ".",
+    "startMs": 365550,
+    "endMs": 366000,
+    "timestampMs": 365960,
+    "confidence": 0.535358
+  },
+  {
+    "text": " And",
+    "startMs": 366000,
+    "endMs": 366080,
+    "timestampMs": 366300,
+    "confidence": 0.885795
+  },
+  {
+    "text": " gl",
+    "startMs": 366080,
+    "endMs": 366240,
+    "timestampMs": 366540,
+    "confidence": 0.731863
+  },
+  {
+    "text": "uing",
+    "startMs": 366240,
+    "endMs": 366550,
+    "timestampMs": 366660,
+    "confidence": 0.999397
+  },
+  {
+    "text": " a",
+    "startMs": 366550,
+    "endMs": 366630,
+    "timestampMs": 366900,
+    "confidence": 0.991696
+  },
+  {
+    "text": " lot",
+    "startMs": 366630,
+    "endMs": 366880,
+    "timestampMs": 367020,
+    "confidence": 0.982855
+  },
+  {
+    "text": " of",
+    "startMs": 366880,
+    "endMs": 366980,
+    "timestampMs": 367180,
+    "confidence": 0.985321
+  },
+  {
+    "text": " fingers",
+    "startMs": 366980,
+    "endMs": 367350,
+    "timestampMs": 367440,
+    "confidence": 0.993762
+  },
+  {
+    "text": " together",
+    "startMs": 367350,
+    "endMs": 368160,
+    "timestampMs": 367900,
+    "confidence": 0.777582
+  },
+  {
+    "text": ".",
+    "startMs": 368160,
+    "endMs": 368160,
+    "timestampMs": 368360,
+    "confidence": 0.949859
+  },
+  {
+    "text": " Quick",
+    "startMs": 368160,
+    "endMs": 368540,
+    "timestampMs": 368520,
+    "confidence": 0.992378
+  },
+  {
+    "text": " recap",
+    "startMs": 368540,
+    "endMs": 368870,
+    "timestampMs": 368940,
+    "confidence": 0.964389
+  },
+  {
+    "text": ".",
+    "startMs": 368870,
+    "endMs": 369230,
+    "timestampMs": 369520,
+    "confidence": 0.743568
+  },
+  {
+    "text": " Wi",
+    "startMs": 369230,
+    "endMs": 369300,
+    "timestampMs": 369600,
+    "confidence": 0.811066
+  },
+  {
+    "text": "-",
+    "startMs": 369300,
+    "endMs": 369340,
+    "timestampMs": 369720,
+    "confidence": 0.995554
+  },
+  {
+    "text": "Fi",
+    "startMs": 369340,
+    "endMs": 369440,
+    "timestampMs": 369800,
+    "confidence": 0.951548
+  },
+  {
+    "text": "'s",
+    "startMs": 369440,
+    "endMs": 369580,
+    "timestampMs": 369980,
+    "confidence": 0.913311
+  },
+  {
+    "text": " speed",
+    "startMs": 369580,
+    "endMs": 369940,
+    "timestampMs": 370180,
+    "confidence": 0.932864
+  },
+  {
+    "text": " trick",
+    "startMs": 369940,
+    "endMs": 370320,
+    "timestampMs": 370460,
+    "confidence": 0.969108
+  },
+  {
+    "text": " came",
+    "startMs": 370320,
+    "endMs": 370590,
+    "timestampMs": 370720,
+    "confidence": 0.995201
+  },
+  {
+    "text": " from",
+    "startMs": 370590,
+    "endMs": 370860,
+    "timestampMs": 370880,
+    "confidence": 0.996246
+  },
+  {
+    "text": " a",
+    "startMs": 370860,
+    "endMs": 370930,
+    "timestampMs": 371120,
+    "confidence": 0.996413
+  },
+  {
+    "text": " failed",
+    "startMs": 370930,
+    "endMs": 371360,
+    "timestampMs": 371380,
+    "confidence": 0.993659
+  },
+  {
+    "text": " black",
+    "startMs": 371360,
+    "endMs": 371850,
+    "timestampMs": 371740,
+    "confidence": 0.925184
+  },
+  {
+    "text": " hole",
+    "startMs": 371850,
+    "endMs": 372000,
+    "timestampMs": 372000,
+    "confidence": 0.983742
+  },
+  {
+    "text": " hunt",
+    "startMs": 372000,
+    "endMs": 372270,
+    "timestampMs": 372300,
+    "confidence": 0.971682
+  },
+  {
+    "text": ".",
+    "startMs": 372270,
+    "endMs": 372560,
+    "timestampMs": 372780,
+    "confidence": 0.989357
+  },
+  {
+    "text": " Bluetooth",
+    "startMs": 372560,
+    "endMs": 373160,
+    "timestampMs": 373080,
+    "confidence": 0.97765
+  },
+  {
+    "text": " is",
+    "startMs": 373160,
+    "endMs": 373290,
+    "timestampMs": 373380,
+    "confidence": 0.997466
+  },
+  {
+    "text": " a",
+    "startMs": 373290,
+    "endMs": 373350,
+    "timestampMs": 373620,
+    "confidence": 0.997748
+  },
+  {
+    "text": " Viking",
+    "startMs": 373350,
+    "endMs": 373780,
+    "timestampMs": 373840,
+    "confidence": 0.715729
+  },
+  {
+    "text": " with",
+    "startMs": 373780,
+    "endMs": 374000,
+    "timestampMs": 374040,
+    "confidence": 0.997645
+  },
+  {
+    "text": " a",
+    "startMs": 374000,
+    "endMs": 374070,
+    "timestampMs": 374280,
+    "confidence": 0.996683
+  },
+  {
+    "text": " bad",
+    "startMs": 374070,
+    "endMs": 374270,
+    "timestampMs": 374440,
+    "confidence": 0.996869
+  },
+  {
+    "text": " tooth",
+    "startMs": 374270,
+    "endMs": 374600,
+    "timestampMs": 374800,
+    "confidence": 0.999169
+  },
+  {
+    "text": ".",
+    "startMs": 374600,
+    "endMs": 375000,
+    "timestampMs": 375180,
+    "confidence": 0.988806
+  },
+  {
+    "text": " Mic",
+    "startMs": 375000,
+    "endMs": 375050,
+    "timestampMs": 375340,
+    "confidence": 0.967432
+  },
+  {
+    "text": "row",
+    "startMs": 375050,
+    "endMs": 375200,
+    "timestampMs": 375520,
+    "confidence": 0.999859
+  },
+  {
+    "text": "ave",
+    "startMs": 375200,
+    "endMs": 375400,
+    "timestampMs": 375600,
+    "confidence": 0.620412
+  },
+  {
+    "text": " started",
+    "startMs": 375400,
+    "endMs": 375860,
+    "timestampMs": 375980,
+    "confidence": 0.992509
+  },
+  {
+    "text": " with",
+    "startMs": 375860,
+    "endMs": 376120,
+    "timestampMs": 376220,
+    "confidence": 0.997592
+  },
+  {
+    "text": " a",
+    "startMs": 376120,
+    "endMs": 376240,
+    "timestampMs": 376380,
+    "confidence": 0.994389
+  },
+  {
+    "text": " melted",
+    "startMs": 376240,
+    "endMs": 376670,
+    "timestampMs": 376680,
+    "confidence": 0.986103
+  },
+  {
+    "text": " candy",
+    "startMs": 376670,
+    "endMs": 377040,
+    "timestampMs": 377140,
+    "confidence": 0.985358
+  },
+  {
+    "text": " bar",
+    "startMs": 377040,
+    "endMs": 377390,
+    "timestampMs": 377400,
+    "confidence": 0.97161
+  },
+  {
+    "text": ".",
+    "startMs": 377390,
+    "endMs": 377760,
+    "timestampMs": 377740,
+    "confidence": 0.992169
+  },
+  {
+    "text": " Bubble",
+    "startMs": 377880,
+    "endMs": 378180,
+    "timestampMs": 378200,
+    "confidence": 0.994555
+  },
+  {
+    "text": " wrap",
+    "startMs": 378180,
+    "endMs": 378500,
+    "timestampMs": 378440,
+    "confidence": 0.912257
+  },
+  {
+    "text": " was",
+    "startMs": 378500,
+    "endMs": 378670,
+    "timestampMs": 378700,
+    "confidence": 0.99875
+  },
+  {
+    "text": " failed",
+    "startMs": 378670,
+    "endMs": 379090,
+    "timestampMs": 379100,
+    "confidence": 0.986767
+  },
+  {
+    "text": " wallpaper",
+    "startMs": 379090,
+    "endMs": 379730,
+    "timestampMs": 379680,
+    "confidence": 0.989168
+  },
+  {
+    "text": ".",
+    "startMs": 379730,
+    "endMs": 380150,
+    "timestampMs": 380120,
+    "confidence": 0.99086
+  },
+  {
+    "text": " The",
+    "startMs": 380150,
+    "endMs": 380210,
+    "timestampMs": 380400,
+    "confidence": 0.985725
+  },
+  {
+    "text": " mouse",
+    "startMs": 380210,
+    "endMs": 380500,
+    "timestampMs": 380660,
+    "confidence": 0.984983
+  },
+  {
+    "text": " was",
+    "startMs": 380500,
+    "endMs": 380700,
+    "timestampMs": 380900,
+    "confidence": 0.99854
+  },
+  {
+    "text": " a",
+    "startMs": 380700,
+    "endMs": 380790,
+    "timestampMs": 381140,
+    "confidence": 0.997619
+  },
+  {
+    "text": " wooden",
+    "startMs": 380790,
+    "endMs": 381200,
+    "timestampMs": 381320,
+    "confidence": 0.999081
+  },
+  {
+    "text": " box",
+    "startMs": 381200,
+    "endMs": 381440,
+    "timestampMs": 381680,
+    "confidence": 0.998953
+  },
+  {
+    "text": " with",
+    "startMs": 381440,
+    "endMs": 381760,
+    "timestampMs": 381860,
+    "confidence": 0.997619
+  },
+  {
+    "text": " a",
+    "startMs": 381760,
+    "endMs": 381960,
+    "timestampMs": 382060,
+    "confidence": 0.986363
+  },
+  {
+    "text": " tail",
+    "startMs": 381960,
+    "endMs": 382240,
+    "timestampMs": 382320,
+    "confidence": 0.976576
+  },
+  {
+    "text": ".",
+    "startMs": 382240,
+    "endMs": 382480,
+    "timestampMs": 382740,
+    "confidence": 0.975096
+  },
+  {
+    "text": " And",
+    "startMs": 382480,
+    "endMs": 382700,
+    "timestampMs": 382940,
+    "confidence": 0.99918
+  },
+  {
+    "text": " Super",
+    "startMs": 382700,
+    "endMs": 383040,
+    "timestampMs": 383280,
+    "confidence": 0.496582
+  },
+  {
+    "text": "gl",
+    "startMs": 383040,
+    "endMs": 383180,
+    "timestampMs": 383400,
+    "confidence": 0.982315
+  },
+  {
+    "text": "ue",
+    "startMs": 383180,
+    "endMs": 383320,
+    "timestampMs": 383420,
+    "confidence": 0.999916
+  },
+  {
+    "text": " got",
+    "startMs": 383320,
+    "endMs": 383530,
+    "timestampMs": 383620,
+    "confidence": 0.997752
+  },
+  {
+    "text": " rejected",
+    "startMs": 383530,
+    "endMs": 384090,
+    "timestampMs": 384100,
+    "confidence": 0.999352
+  },
+  {
+    "text": " for",
+    "startMs": 384090,
+    "endMs": 384300,
+    "timestampMs": 384320,
+    "confidence": 0.998015
+  },
+  {
+    "text": " being",
+    "startMs": 384300,
+    "endMs": 384690,
+    "timestampMs": 384520,
+    "confidence": 0.999321
+  },
+  {
+    "text": " too",
+    "startMs": 384690,
+    "endMs": 384860,
+    "timestampMs": 384800,
+    "confidence": 0.970791
+  },
+  {
+    "text": " sticky",
+    "startMs": 384860,
+    "endMs": 385270,
+    "timestampMs": 385220,
+    "confidence": 0.996098
+  },
+  {
+    "text": ".",
+    "startMs": 385270,
+    "endMs": 385700,
+    "timestampMs": 385740,
+    "confidence": 0.993532
+  },
+  {
+    "text": " The",
+    "startMs": 385700,
+    "endMs": 385760,
+    "timestampMs": 385900,
+    "confidence": 0.784716
+  },
+  {
+    "text": " lesson",
+    "startMs": 385760,
+    "endMs": 386230,
+    "timestampMs": 386160,
+    "confidence": 0.999123
+  },
+  {
+    "text": "?",
+    "startMs": 386230,
+    "endMs": 386640,
+    "timestampMs": 386620,
+    "confidence": 0.998247
+  },
+  {
+    "text": " Your",
+    "startMs": 386640,
+    "endMs": 386740,
+    "timestampMs": 386860,
+    "confidence": 0.83185
+  },
+  {
+    "text": " biggest",
+    "startMs": 386740,
+    "endMs": 387200,
+    "timestampMs": 387300,
+    "confidence": 0.993417
+  },
+  {
+    "text": " fl",
+    "startMs": 387200,
+    "endMs": 387480,
+    "timestampMs": 387580,
+    "confidence": 0.971996
+  },
+  {
+    "text": "op",
+    "startMs": 387480,
+    "endMs": 387780,
+    "timestampMs": 387680,
+    "confidence": 0.99988
+  },
+  {
+    "text": " might",
+    "startMs": 387780,
+    "endMs": 387920,
+    "timestampMs": 388040,
+    "confidence": 0.737466
+  },
+  {
+    "text": " be",
+    "startMs": 387920,
+    "endMs": 388160,
+    "timestampMs": 388240,
+    "confidence": 0.776431
+  },
+  {
+    "text": " a",
+    "startMs": 388160,
+    "endMs": 388240,
+    "timestampMs": 388460,
+    "confidence": 0.912372
+  },
+  {
+    "text": " future",
+    "startMs": 388240,
+    "endMs": 388640,
+    "timestampMs": 388720,
+    "confidence": 0.958022
+  },
+  {
+    "text": " invention",
+    "startMs": 388640,
+    "endMs": 389180,
+    "timestampMs": 389160,
+    "confidence": 0.997904
+  },
+  {
+    "text": " in",
+    "startMs": 389180,
+    "endMs": 389300,
+    "timestampMs": 389380,
+    "confidence": 0.998281
+  },
+  {
+    "text": " disguise",
+    "startMs": 389300,
+    "endMs": 389770,
+    "timestampMs": 389760,
+    "confidence": 0.999588
+  },
+  {
+    "text": ".",
+    "startMs": 389770,
+    "endMs": 390260,
+    "timestampMs": 390380,
+    "confidence": 0.966199
+  },
+  {
+    "text": " Which",
+    "startMs": 390260,
+    "endMs": 390360,
+    "timestampMs": 390540,
+    "confidence": 0.995213
+  },
+  {
+    "text": " one",
+    "startMs": 390360,
+    "endMs": 390440,
+    "timestampMs": 390720,
+    "confidence": 0.994689
+  },
+  {
+    "text": " surprised",
+    "startMs": 390440,
+    "endMs": 390980,
+    "timestampMs": 391080,
+    "confidence": 0.998963
+  },
+  {
+    "text": " you",
+    "startMs": 390980,
+    "endMs": 391160,
+    "timestampMs": 391280,
+    "confidence": 0.999485
+  },
+  {
+    "text": " most",
+    "startMs": 391160,
+    "endMs": 391400,
+    "timestampMs": 391600,
+    "confidence": 0.958998
+  },
+  {
+    "text": "?",
+    "startMs": 391400,
+    "endMs": 391580,
+    "timestampMs": 392000,
+    "confidence": 0.998609
+  },
+  {
+    "text": " Tell",
+    "startMs": 391580,
+    "endMs": 391940,
+    "timestampMs": 392180,
+    "confidence": 0.992875
+  },
+  {
+    "text": " me",
+    "startMs": 391940,
+    "endMs": 392030,
+    "timestampMs": 392300,
+    "confidence": 0.997714
+  },
+  {
+    "text": " in",
+    "startMs": 392030,
+    "endMs": 392080,
+    "timestampMs": 392380,
+    "confidence": 0.998776
+  },
+  {
+    "text": " the",
+    "startMs": 392080,
+    "endMs": 392240,
+    "timestampMs": 392500,
+    "confidence": 0.997874
+  },
+  {
+    "text": " comments",
+    "startMs": 392240,
+    "endMs": 392720,
+    "timestampMs": 392820,
+    "confidence": 0.996508
+  },
+  {
+    "text": ".",
+    "startMs": 392720,
+    "endMs": 393150,
+    "timestampMs": 393200,
+    "confidence": 0.51279
+  },
+  {
+    "text": " And",
+    "startMs": 393150,
+    "endMs": 393200,
+    "timestampMs": 393300,
+    "confidence": 0.953936
+  },
+  {
+    "text": " if",
+    "startMs": 393200,
+    "endMs": 393280,
+    "timestampMs": 393400,
+    "confidence": 0.985827
+  },
+  {
+    "text": " you",
+    "startMs": 393280,
+    "endMs": 393440,
+    "timestampMs": 393600,
+    "confidence": 0.740644
+  },
+  {
+    "text": " like",
+    "startMs": 393440,
+    "endMs": 393600,
+    "timestampMs": 393760,
+    "confidence": 0.691597
+  },
+  {
+    "text": " the",
+    "startMs": 393600,
+    "endMs": 393820,
+    "timestampMs": 393940,
+    "confidence": 0.994507
+  },
+  {
+    "text": " hidden",
+    "startMs": 393820,
+    "endMs": 394150,
+    "timestampMs": 394140,
+    "confidence": 0.972997
+  },
+  {
+    "text": " stories",
+    "startMs": 394150,
+    "endMs": 394600,
+    "timestampMs": 394520,
+    "confidence": 0.998986
+  },
+  {
+    "text": " behind",
+    "startMs": 394600,
+    "endMs": 394970,
+    "timestampMs": 394860,
+    "confidence": 0.998921
+  },
+  {
+    "text": " everyday",
+    "startMs": 394970,
+    "endMs": 395500,
+    "timestampMs": 395320,
+    "confidence": 0.919488
+  },
+  {
+    "text": " stuff",
+    "startMs": 395500,
+    "endMs": 395890,
+    "timestampMs": 395740,
+    "confidence": 0.996649
+  },
+  {
+    "text": ",",
+    "startMs": 395890,
+    "endMs": 395990,
+    "timestampMs": 396060,
+    "confidence": 0.987487
+  },
+  {
+    "text": " subscribe",
+    "startMs": 395990,
+    "endMs": 396450,
+    "timestampMs": 396440,
+    "confidence": 0.994222
+  },
+  {
+    "text": " to",
+    "startMs": 396450,
+    "endMs": 396580,
+    "timestampMs": 396680,
+    "confidence": 0.999058
+  },
+  {
+    "text": " Hidden",
+    "startMs": 396580,
+    "endMs": 396930,
+    "timestampMs": 396960,
+    "confidence": 0.989382
+  },
+  {
+    "text": " Mechanics",
+    "startMs": 396930,
+    "endMs": 397500,
+    "timestampMs": 397400,
+    "confidence": 0.967534
+  },
+  {
+    "text": ".",
+    "startMs": 397500,
+    "endMs": 397890,
+    "timestampMs": 397960,
+    "confidence": 0.924327
+  },
+  {
+    "text": " Sources",
+    "startMs": 397890,
+    "endMs": 398240,
+    "timestampMs": 398220,
+    "confidence": 0.915281
+  },
+  {
+    "text": " are",
+    "startMs": 398240,
+    "endMs": 398410,
+    "timestampMs": 398520,
+    "confidence": 0.924799
+  },
+  {
+    "text": " in",
+    "startMs": 398410,
+    "endMs": 398480,
+    "timestampMs": 398640,
+    "confidence": 0.695612
+  },
+  {
+    "text": " the",
+    "startMs": 398480,
+    "endMs": 398600,
+    "timestampMs": 398740,
+    "confidence": 0.954216
+  },
+  {
+    "text": " description",
+    "startMs": 398600,
+    "endMs": 399010,
+    "timestampMs": 398960,
+    "confidence": 0.996588
+  },
+  {
+    "text": ".",
+    "startMs": 399010,
+    "endMs": 399040,
+    "timestampMs": 399020,
+    "confidence": 0.958821
+  }
+]
