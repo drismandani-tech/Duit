@@ -21,12 +21,11 @@ export const TechThumb: React.FC = () => (
       <Grain id="tth" opacity={0.35} />
       <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 56, color: C.ink, textAlign: 'center', borderBottom: `6px double ${C.ink}`, paddingBottom: 10}}>The Hidden Mechanics Gazette</div>
       <div style={{fontFamily: OLD, fontSize: 24, color: C.ink, opacity: 0.7, textAlign: 'center', marginTop: 8, letterSpacing: '0.2em'}}>★ EXTRA ★ EXTRA ★</div>
-      <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 210, lineHeight: 0.9, color: C.ink, marginTop: 50, letterSpacing: '-0.02em'}}>
-        <span style={{color: C.red}}>BLACK</span>
-        <br />
-        <span style={{color: C.red}}>HOLE</span>
-        <br />
-        WI-FI?
+      <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 228, lineHeight: 0.9, color: C.ink, marginTop: 90, letterSpacing: '-0.02em'}}>
+        FOUND:
+      </div>
+      <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 178, lineHeight: 0.9, color: C.red, marginTop: 40, letterSpacing: '-0.03em', whiteSpace: 'nowrap'}}>
+        NOTHING.
       </div>
     </div>
     {/* phone with Wi-Fi in front */}
