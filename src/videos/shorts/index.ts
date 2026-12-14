@@ -30,3 +30,7 @@ import {SHORT_BUG, SHORT_COFFEE, SHORT_SMS} from './week3-tech';
 export const ShortBug = makeShort(SHORT_BUG);
 export const ShortCoffee = makeShort(SHORT_COFFEE);
 export const ShortSms = makeShort(SHORT_SMS);
+import {SHORT_EAGLE, SHORT_SECRET, SHORT_YAP} from './week4-money';
+export const ShortSecret = makeShort(SHORT_SECRET);
+export const ShortYap = makeShort(SHORT_YAP);
+export const ShortEagle = makeShort(SHORT_EAGLE);

@@ -31,6 +31,8 @@ export type ShortDef = {
   loop?: boolean;
   /** Top of the subtitle box in px (default 1330). */
   captionTop?: number;
+  /** Left/right margins of the subtitle box in px (default 70/130). CLAUDE.md safe zone: x 8%-82% -> 86/194. */
+  captionBox?: {left: number; right: number};
 };
 
 export const LOOP_TAIL = 12;
@@ -224,7 +226,7 @@ export const VFilmLook: React.FC = () => {
 };
 
 /** Big word-by-word captions in the middle of the safe area (clear of Shorts buttons). */
-export const VCaptions: React.FC<{captions: Caption[]; top?: number}> = ({captions, top = 1330}) => {
+export const VCaptions: React.FC<{captions: Caption[]; top?: number; left?: number; right?: number}> = ({captions, top = 1330, left = 70, right = 130}) => {
   const f = useCurrentFrame();
   const {pages} = useMemo(() => createTikTokStyleCaptions({captions, combineTokensWithinMilliseconds: 900}), [captions]);
   const ms = (f / FPS) * 1000;
@@ -233,7 +235,7 @@ export const VCaptions: React.FC<{captions: Caption[]; top?: number}> = ({captio
   const page = pages[k];
   const pop = interpolate(ms - page.startMs, [0, 120], [0.85, 1], {...cl, easing: Easing.out(Easing.back(2))});
   return (
-    <div style={{position: 'absolute', top, left: 70, right: 130, display: 'flex', justifyContent: 'center'}}>
+    <div style={{position: 'absolute', top, left, right, display: 'flex', justifyContent: 'center'}}>
       <div style={{transform: `scale(${pop}) rotate(-1.2deg)`, background: C.paper, padding: '14px 30px 18px', boxShadow: '0 14px 30px rgba(0,0,0,0.55)', border: `3px solid ${C.ink}`, textAlign: 'center', fontFamily: DISPLAY, fontWeight: 900, fontSize: 66, lineHeight: 1.08, color: C.ink, textTransform: 'uppercase', whiteSpace: 'pre-wrap'}}>
         {page.tokens.map((t, i) => {
           const on = ms >= t.fromMs && ms < t.toMs;
@@ -331,10 +333,10 @@ export const makeShort = (def: ShortDef) => {
         <Sequence durationInFrames={def.loop ? T.duration - LOOP_TAIL : T.duration} layout="none">
         {def.hookOwnsText ? (
           <Sequence from={T.starts[1]} layout="none">
-            <VCaptions top={def.captionTop} captions={caps.map((c) => ({...c, startMs: c.startMs - (T.starts[1] / FPS) * 1000, endMs: c.endMs - (T.starts[1] / FPS) * 1000}))} />
+            <VCaptions top={def.captionTop} left={def.captionBox?.left} right={def.captionBox?.right} captions={caps.map((c) => ({...c, startMs: c.startMs - (T.starts[1] / FPS) * 1000, endMs: c.endMs - (T.starts[1] / FPS) * 1000}))} />
           </Sequence>
         ) : (
-          <VCaptions top={def.captionTop} captions={caps} />
+          <VCaptions top={def.captionTop} left={def.captionBox?.left} right={def.captionBox?.right} captions={caps} />
         )}
         </Sequence>
         {hasVoice ? <Audio src={staticFile(def.voice)} /> : null}

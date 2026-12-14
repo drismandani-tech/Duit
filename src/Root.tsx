@@ -1,7 +1,8 @@
 import {Composition, Still} from 'remotion';
 import {CoverV2} from './videos/shorts/week2-v2';
 import {CoverWeek3} from './videos/shorts/week3-tech';
-import {ShortBug, ShortCoffee, ShortSms, ShortVenusV5, ShortNeutronV5, ShortBananaV5, ShortBananaLoop, ShortNeutronLoop, ShortVenusLoop, ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
+import {CoverWeek4} from './videos/shorts/week4-money';
+import {ShortSecret, ShortYap, ShortEagle, ShortBug, ShortCoffee, ShortSms, ShortVenusV5, ShortNeutronV5, ShortBananaV5, ShortBananaLoop, ShortNeutronLoop, ShortVenusLoop, ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
 import {PennyVideo, PENNY_DURATION} from './videos/penny/PennyVideo';
 import {MoneyVideo, MONEY_DURATION} from './videos/money/MoneyVideo';
 import {MoneyPro} from './videos/money/MoneyPro';
@@ -103,6 +104,12 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CoverBananaV2" component={CoverV2} defaultProps={{id: 'banana' as const}} width={1080} height={1920} />
       <Composition id="ShortNeutronV5" component={ShortNeutronV5.Comp} durationInFrames={ShortNeutronV5.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortBananaV5" component={ShortBananaV5.Comp} durationInFrames={ShortBananaV5.duration} fps={30} width={1080} height={1920} />
+      <Composition id="ShortSecret" component={ShortSecret.Comp} durationInFrames={ShortSecret.duration} fps={30} width={1080} height={1920} />
+      <Composition id="ShortYap" component={ShortYap.Comp} durationInFrames={ShortYap.duration} fps={30} width={1080} height={1920} />
+      <Composition id="ShortEagle" component={ShortEagle.Comp} durationInFrames={ShortEagle.duration} fps={30} width={1080} height={1920} />
+      <Still id="CoverSecret" component={CoverWeek4} defaultProps={{id: 'secret' as const}} width={1080} height={1920} />
+      <Still id="CoverYap" component={CoverWeek4} defaultProps={{id: 'yap' as const}} width={1080} height={1920} />
+      <Still id="CoverEagle" component={CoverWeek4} defaultProps={{id: 'eagle' as const}} width={1080} height={1920} />
       <Composition id="ShortBug" component={ShortBug.Comp} durationInFrames={ShortBug.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortCoffee" component={ShortCoffee.Comp} durationInFrames={ShortCoffee.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortSms" component={ShortSms.Comp} durationInFrames={ShortSms.duration} fps={30} width={1080} height={1920} />
