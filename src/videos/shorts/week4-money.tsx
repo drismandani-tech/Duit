@@ -11,7 +11,7 @@ import type {Caption} from '@remotion/captions';
 import {C, DISPLAY, HAND, Note$, Note, Sfx, Stamp, TYPE, back, cl, lerp, out, prog, roll} from '../money/archive/kit';
 import {Coin, Magnifier, Shady} from './art';
 import {Gavel, Logbook, MuseumCase, Phone, PriceTag} from './art-tech';
-import {BankScreen, Badge, Canoe, Crown, Crucible, Cuffs, GoldCoin, PayCard, Person, RaiStone, SeaMap, TapIcon, Wallet, Wanted, Waves} from './art-money';
+import {BankScreen, Badge, Canoe, Crown, Crucible, GoldCoin, PayCard, Person, RaiStone, SeaMap, TapIcon, Wallet, Wanted, Waves} from './art-money';
 import {SP, ShortDef, VDesk, shake, useCue} from './engine';
 import {Cam, Card, pop} from './s4-venus-v5';
 import {HookArt} from './s5-neutron-v5';
@@ -89,7 +89,7 @@ const QCard: React.FC<{q: string; a: string; b: string; at: number}> = ({q, a, b
   if (f < at) return null;
   const t = prog(f, at, 10, back);
   const chip = (txt: string, k: number, col: string) => (
-    <div style={{transform: `scale(${pop(f, at + 6 + k * 4)}) rotate(${k ? 3 : -3}deg)`, background: col, color: C.paper, border: `6px solid ${C.ink}`, padding: '8px 34px', fontFamily: DISPLAY, fontWeight: 900, fontSize: 92, boxShadow: '0 14px 30px rgba(0,0,0,0.6)'}}>{txt}</div>
+    <div style={{transform: `scale(${pop(f, at + 6 + k * 4)}) rotate(${k ? 3 : -3}deg)`, background: col, color: C.paper, border: `6px solid ${C.ink}`, padding: '6px 26px', fontFamily: DISPLAY, fontWeight: 900, fontSize: 72, boxShadow: '0 14px 30px rgba(0,0,0,0.6)'}}>{txt}</div>
   );
   return (
     <div style={{position: 'absolute', left: SL, right: SR, top: 140, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26, transform: `scale(${lerp(1.3, 1, t)})`, opacity: Math.min(1, t * 2)}}>
@@ -131,18 +131,18 @@ const SS0: React.FC<SP> = ({d}) => {
       <HookArt d={d}>
         <VDesk tone="#21170F" />
         <Burst color="rgba(255,214,150,0.12)" />
-        <div style={{position: 'absolute', left: 200, top: 700}}>
-          <Wallet s={1.05}>
-            <div style={{position: 'absolute', left: 40, top: 30 + rise}}>
-              <Twenty id="ss0a" r={-6} />
+        <div style={{position: 'absolute', left: 150, top: 640}}>
+          <Wallet s={1.25}>
+            <div style={{position: 'absolute', left: 10, top: -90 + rise}}>
+              <Twenty id="ss0a" w={520} r={-8} />
             </div>
-            <div style={{position: 'absolute', left: 90, top: 70 + rise * 1.4}}>
-              <Twenty id="ss0b" r={4} />
+            <div style={{position: 'absolute', left: 70, top: -30 + rise * 1.4}}>
+              <Twenty id="ss0b" w={520} r={5} />
             </div>
           </Wallet>
         </div>
-        <div style={{position: 'absolute', left: 40, top: 640, transform: `rotate(${-14 + Math.sin(f / 9) * 3}deg)`}}>
-          <Badge s={0.95} shine={((f % 60) / 60)} />
+        <div style={{position: 'absolute', left: 30, top: 900, transform: `rotate(${-14 + Math.sin(f / 9) * 3}deg)`}}>
+          <Badge s={1.05} shine={((f % 60) / 60)} />
         </div>
       </HookArt>
       <SHook kicker="NOT TO GUARD THE PRESIDENT" size={84}>
@@ -163,7 +163,7 @@ const SS1: React.FC<SP> = ({d}) => {
       <VDesk tone="#241A10" />
       <Cam d={d} from={1} to={1.07}>
         {new Array(6).fill(0).map((_, i) => (
-          <div key={i} style={{position: 'absolute', left: 150 + (i % 2) * 120, top: 470 + i * 110, transform: `rotate(${(i % 3) * 4 - 4}deg)`}}>
+          <div key={i} style={{position: 'absolute', left: 150 + (i % 2) * 120, top: 560 + i * 96, transform: `rotate(${(i % 3) * 4 - 4}deg)`}}>
             <Note$ value="$5" w={560} id={`ss1${i}`} tone={i % 2 ? 'worn' : 'green'} />
             {isFake && i % 2 === 0 ? (
               <div style={{position: 'absolute', left: 170, top: 20}}>
@@ -173,7 +173,7 @@ const SS1: React.FC<SP> = ({d}) => {
           </div>
         ))}
       </Cam>
-      {!isFake ? <STitle text="*1865* THE CIVIL WAR ENDS" size={108} /> : <STitle text="UP TO *HALF* WAS FAKE" size={124} delay={half - 4} />}
+      {!isFake ? <STitle text="*1865:* CIVIL WAR ENDS" size={104} /> : <STitle text="UP TO *HALF* WAS FAKE" size={100} delay={half - 4} />}
       <Row y={1170}>{f >= fake - 6 ? <Card big="1 IN 2 BILLS" small="COULD BE COUNTERFEIT" size={92} /> : null}</Row>
       {new Array(3).fill(0).map((_, i) => (
         <Sfx key={i} at={half - 2 + i * 6} file="stamp" volume={0.45} />
@@ -186,17 +186,17 @@ const SS1: React.FC<SP> = ({d}) => {
 /* 2 · "That's up to five fake bills in a wallet of ten." (own math) */
 const SS2: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
-  const five = useCue('five fakes', 0.3);
+  const five = useCue('five fake', 0.3);
   return (
     <AbsoluteFill>
       <VDesk />
       <Cam d={d} from={1.04} to={1}>
-        <div style={{position: 'absolute', left: 110, top: 470, display: 'grid', gridTemplateColumns: 'repeat(2, 400px)', gap: '22px 40px'}}>
+        <div style={{position: 'absolute', left: 140, top: 500, display: 'grid', gridTemplateColumns: 'repeat(2, 360px)', gap: '14px 40px'}}>
           {new Array(10).fill(0).map((_, i) => (
             <div key={i} style={{position: 'relative', transform: `scale(${pop(f, i * 2)}) rotate(${(i % 3) - 1}deg)`}}>
-              <Note$ value="$20" w={400} id={`ss2${i}`} tone="green" />
+              <Note$ value="$20" w={360} id={`ss2${i}`} tone="green" />
               {i % 2 === 1 && f >= five + (i >> 1) * 4 ? (
-                <div style={{position: 'absolute', left: 110, top: 30}}>
+                <div style={{position: 'absolute', left: 90, top: 22}}>
                   <Stamp text="FAKE" at={five + (i >> 1) * 4} size={70} r={-10} />
                 </div>
               ) : null}
@@ -256,11 +256,11 @@ const SS4: React.FC<SP> = ({d}) => {
         </svg>
         <div style={{position: 'absolute', left: 70, top: 920, fontFamily: DISPLAY, fontWeight: 900, fontSize: 84, color: C.paper}}>1865</div>
         <div style={{position: 'absolute', left: 660, top: 920, fontFamily: DISPLAY, fontWeight: 900, fontSize: 84, color: C.paper, opacity: t}}>1901</div>
-        <div style={{position: 'absolute', left: 140, top: 520, transform: `scale(${pop(f, 0)})`}}>
-          <Note$ value="$" w={300} id="ss4" tone="worn" />
+        <div style={{position: 'absolute', left: 70, top: 500, transform: `scale(${pop(f, 0)}) rotate(-6deg)`}}>
+          <Note$ value="$" w={420} id="ss4" tone="worn" />
         </div>
-        <div style={{position: 'absolute', left: 580, top: 480, transform: `scale(${t >= 1 ? pop(f, later + 10) : 0}) rotate(8deg)`}}>
-          <Badge s={0.95} />
+        <div style={{position: 'absolute', left: 560, top: 460, transform: `scale(${t >= 1 ? pop(f, later + 10) : 0}) rotate(8deg)`}}>
+          <Badge s={1.1} />
         </div>
       </Cam>
       <STitle text={f < later - 14 ? 'GUARDING *PRESIDENTS?*' : `${roll(f, later - 14, 24, 36, 0)} YEARS *LATER*`} size={116} delay={f < later - 14 ? 0 : later - 14} />
@@ -276,7 +276,7 @@ const SS4: React.FC<SP> = ({d}) => {
 const SS5: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
   const light = useCue('hold it to the light', 0.3);
-  const tilt = useCue('jackson appears', 0.75) + 16;
+  const tilt = useCue('tilt it', 0.65);
   const lit = prog(f, light, 16);
   const tilted = f >= tilt - 4;
   const k = prog(f, tilt, 20);
@@ -329,11 +329,8 @@ const SS6: React.FC<SP> = ({d}) => {
             </div>
           </Wanted>
         </div>
-        <div style={{position: 'absolute', left: 560, top: 560, transform: `rotate(10deg) scale(${pop(f, 4)})`}}>
-          <Cuffs s={0.8} open={1 - prog(f, cool, 10)} />
-        </div>
-        <div style={{position: 'absolute', left: 600, top: 800, transform: `rotate(${12 + Math.sin(f / 8) * 4}deg)`}}>
-          <Badge s={0.8} shine={prog(f, cool, 20)} />
+        <div style={{position: 'absolute', left: 560, top: 640, transform: `rotate(${12 + Math.sin(f / 8) * 4}deg) scale(${pop(f, 4)})`}}>
+          <Badge s={1.2} shine={prog(f, cool, 20)} />
         </div>
       </Cam>
       <STitle text="HONESTLY? THE *COOLER* JOB" size={116} />
@@ -370,7 +367,7 @@ const SS7: React.FC<SP> = ({d}) => {
           </div>
         ))}
       </Cam>
-      {f < q ? <STitle text="CHECK YOUR *CHANGE*" size={112} /> : null}
+      {f < q ? <STitle text="NEXT TIME YOU GET *CHANGE*" size={112} /> : null}
       <QCard q="DO YOU CHECK YOUR CHANGE?" a="YES" b="NO" at={q} />
       <Sfx at={q} file="ding" volume={0.45} />
     </AbsoluteFill>
@@ -383,20 +380,20 @@ export const SHORT_SECRET: ShortDef = {
   captions: capsOf('secret'),
   music: {file: 'gta-type-beat', gain: 1.15},
   script:
-    "Your wallet is the reason the Secret Service exists. Not the president. Your cash. 1865. The Civil War just ended, and up to half the money in America was fake. That's five fakes in a wallet of ten. So the Treasury built an agency just to hunt counterfeiters. Guarding presidents? That came 36 years later. Today your twenty fights back: hold it to the light, and a hidden Jackson appears. Honestly? Chasing fake cash was the cooler job. So check your change. Because...",
+    "Your wallet is actually the reason the Secret Service exists. Not the president. Your cash. 1865. The Civil War just ended... and up to half the money in America was fake. That's up to five fake bills in a wallet of ten. So the Treasury built a new agency just to hunt counterfeiters. Guarding presidents? That came 36 years later, in 1901. Today your twenty fights back. Hold it to the light: a hidden Jackson appears. Tilt it: the 20 turns copper to green. Honestly? Chasing fake cash was the cooler job. So next time you get change, take a look. Because...",
   hookOwnsText: true,
   loop: true,
   captionTop: CAP_TOP,
   captionBox: BOX,
   beats: [
-    {anchor: 'your wallet is the', C: SS0, sfx: [{at: 0, file: 'press', volume: 0.45}]},
+    {anchor: 'your wallet is actually', C: SS0, sfx: [{at: 0, file: 'press', volume: 0.45}]},
     {anchor: '1865', C: SS1, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
-    {anchor: "that's five fakes", C: SS2, trans: 'drop'},
+    {anchor: "that's up to five", C: SS2, trans: 'drop'},
     {anchor: 'so the treasury', C: SS3, trans: 'slide'},
     {anchor: 'guarding presidents', C: SS4, trans: 'whip'},
-    {anchor: 'today your twenty', C: SS5, trans: 'flip'},
+    {anchor: 'today your 20', C: SS5, trans: 'flip'},
     {anchor: 'honestly chasing', C: SS6, trans: 'zoom'},
-    {anchor: 'so check your', C: SS7, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
+    {anchor: 'so next time', C: SS7, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
   ],
 };
 
@@ -485,18 +482,18 @@ const Y2: React.FC<SP> = ({d}) => {
         <div style={{position: 'absolute', left: 150, top: lerp(380, 520, land) + shake(f, lb + 1, 22, 12)}}>
           <RaiStone s={1.35} />
         </div>
-        <div style={{position: 'absolute', left: 820, top: 940}}>
-          <Person h={250} />
+        <div style={{position: 'absolute', left: 860, top: 890}}>
+          <Person h={350} />
         </div>
-        <div style={{position: 'absolute', left: 800, top: 1196, fontFamily: TYPE, fontSize: 26, color: C.paper}}>6 FT</div>
+        <div style={{position: 'absolute', left: 760, top: 1000, fontFamily: TYPE, fontSize: 28, color: C.paper}}>6 FT</div>
         <svg width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
           <line x1="150" y1="1240" x2="852" y2="1240" stroke={C.red} strokeWidth="6" />
           <path d="M150 1222 L150 1258 M852 1222 L852 1258" stroke={C.red} strokeWidth="6" />
         </svg>
       </Cam>
-      <STitle text="*12 FT* WIDE (3.6 M)" size={120} />
+      <STitle text="*12* *FT* WIDE (3.6 M)" size={120} />
       <Sfx at={lb + 1} file="thud" volume={0.6} />
-      <Src text="WIKIPEDIA “RAI STONES” (GILLILLAND 1975)" y={1080} at={4} />
+      <Src text="WIKIPEDIA “RAI STONES” (GILLILLAND 1975)" y={420} at={4} />
     </AbsoluteFill>
   );
 };
@@ -520,7 +517,7 @@ const Y3: React.FC<SP> = ({d}) => {
         ))}
         <div style={{position: 'absolute', left: 470, top: 720, fontFamily: DISPLAY, fontWeight: 900, fontSize: 130, color: C.paper, textShadow: '0 6px 18px rgba(0,0,0,0.6)'}}>=</div>
       </Cam>
-      {f < q - 10 ? <STitle text="*8,800 LB* (4,000 KG)" size={116} /> : <STitle text={`= ${Number(roll(f, q - 10, 18, 700000, 0)).toLocaleString('en-US')} *QUARTERS*`} size={108} delay={-1} />}
+      {f < q - 10 ? <STitle text="*8,800* *LB* (4,000 KG)" size={116} /> : <STitle text={`= ${Number(roll(f, q - 10, 18, 700000, 0)).toLocaleString('en-US')} *QUARTERS*`} size={108} delay={-1} />}
       <Sfx at={2} file="thud" volume={0.55} />
       <Row y={1150}>
         <Note text="our math: 4,000 kg ÷ 5.67 g per quarter" at={q + 4} size={42} color="#FFD9A0" />
@@ -535,14 +532,14 @@ const Y3: React.FC<SP> = ({d}) => {
 /* 4 · "Here's the weird part: nobody moves them. When a stone gets a new owner, everyone just... remembers." */
 const Y4: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
-  const owner = useCue('everyone just', 0.4);
-  const rem = useCue('who owns', 0.85);
+  const owner = useCue('new owner', 0.5);
+  const rem = useCue('remembers', 0.85);
   const cross = prog(f, owner, 10);
   return (
     <AbsoluteFill>
       <VDesk tone="#1E1A14" />
       <Cam d={d} from={1} to={1.06}>
-        <div style={{position: 'absolute', left: 120, top: 520, transform: 'rotate(-2deg) scale(0.62)', transformOrigin: 'top left'}}>
+        <div style={{position: 'absolute', left: 60, top: 580, transform: 'rotate(-2deg) scale(0.78)', transformOrigin: 'top left'}}>
           <Logbook w={720} h={820}>
             <div style={{position: 'absolute', left: 120, top: 90, right: 40, fontFamily: HAND, fontSize: 60, color: '#2A3E6A', lineHeight: '84px'}}>
               <div>Big stone, east path</div>
@@ -554,14 +551,14 @@ const Y4: React.FC<SP> = ({d}) => {
             </div>
           </Logbook>
         </div>
-        <div style={{position: 'absolute', left: 560, top: 640}}>
+        <div style={{position: 'absolute', left: 600, top: 760}}>
           <RaiStone s={0.75} />
         </div>
-        <div style={{position: 'absolute', left: 600, top: 560, transform: `scale(${pop(f, 6)})`}}>
+        <div style={{position: 'absolute', left: 640, top: 690, transform: `scale(${pop(f, 6)})`}}>
           <Note text="(stays put)" at={6} size={50} color="#FFD9A0" />
         </div>
       </Cam>
-      <STitle text={f < rem - 6 ? 'NOBODY *MOVES* THEM' : 'EVERYONE JUST *REMEMBERS*'} size={112} delay={f < rem - 6 ? 0 : rem - 6} />
+      <STitle text={f < rem - 6 ? 'NOBODY *MOVES* THEM' : 'EVERYONE JUST *REMEMBERS*'} size={100} delay={f < rem - 6 ? 0 : rem - 6} />
       <Sfx at={owner} file="paper" volume={0.45} />
     </AbsoluteFill>
   );
@@ -580,10 +577,10 @@ const Y5: React.FC<SP> = ({d}) => {
       <Cam d={d} from={1} to={1.05}>
         {!late ? (
           <>
-            <div style={{position: 'absolute', left: 170, top: 620 + Math.sin(f / 8) * 8, transform: `rotate(${Math.sin(f / 10) * 3 + sink * 10}deg)`}}>
-              <Canoe w={740}>
+            <div style={{position: 'absolute', left: 60, top: 560 + Math.sin(f / 8) * 8, transform: `rotate(${Math.sin(f / 10) * 3 + sink * 10}deg)`}}>
+              <Canoe w={900}>
                 <div style={{display: 'flex', justifyContent: 'center', transform: `translateY(${sink * 640}px) rotate(${sink * 40}deg)`}}>
-                  <RaiStone s={0.6} />
+                  <RaiStone s={0.85} />
                 </div>
               </Canoe>
             </div>
@@ -684,7 +681,7 @@ export const SHORT_YAP: ShortDef = {
   captions: capsOf('yap'),
   music: {file: 'rabbit-hole', gain: 0.89},
   script:
-    "Your bank balance works like a giant stone at the bottom of the sea. On the island of Yap, money is carved stone. It's called rai. The biggest is 12 feet wide and about 8,800 pounds. That's 700,000 quarters. Here's the weird part: nobody moves them. Everyone just remembers who owns what. One stone sank on the trip from Palau. Its owners stayed rich anyway. Wait, what? That's your bank account. A number everybody agrees on. Honestly? Yap invented online banking. With rocks. Because...",
+    "Your bank balance actually works like a giant stone at the bottom of the sea. On the island of Yap, in the Pacific, the big money is carved stone. It's called rai. The biggest one is 12 feet wide and about 8,800 pounds. That's as heavy as about 700,000 quarters. Here's the weird part: nobody moves them. When a stone gets a new owner, everyone just... remembers. One stone sank on the trip from Palau, about 250 miles away. Its owners stayed rich anyway. Wait, what? That's your bank account. Money is a number everybody agrees on. Honestly? Yap invented online banking. With rocks. So next time you tap your card, think about it. Because...",
   hookOwnsText: true,
   loop: true,
   captionTop: CAP_TOP,
@@ -692,7 +689,7 @@ export const SHORT_YAP: ShortDef = {
   beats: [
     {anchor: 'your bank balance', C: Y0, sfx: [{at: 0, file: 'press', volume: 0.45}]},
     {anchor: 'on the island', C: Y1, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
-    {anchor: "the biggest is", C: Y2, trans: "drop"},
+    {anchor: "the biggest one", C: Y2, trans: "drop"},
     {anchor: 'and about', C: Y3, trans: 'slide'},
     {anchor: "here's the weird part", C: Y4, trans: 'whip'},
     {anchor: 'one stone sank', C: Y5, trans: 'flip'},
@@ -712,13 +709,13 @@ const D0: React.FC<SP> = ({d}) => {
       <HookArt d={d}>
         <VDesk tone="#20170C" />
         <Burst color="rgba(255,210,120,0.14)" />
-        <div style={{position: 'absolute', left: 90, top: 700, transform: `rotate(${-10 + m * 6}deg) scale(${lerp(1, 0.8, m)})`, opacity: lerp(1, 0.55, m)}}>
-          <Note$ value="$20" w={420} id="d0" tone="green" />
+        <div style={{position: 'absolute', left: 40, top: 640, transform: `rotate(${-10 + m * 6}deg) scale(${lerp(1, 0.8, m)})`, opacity: lerp(1, 0.55, m)}}>
+          <Note$ value="$20" w={500} id="d0" tone="green" />
         </div>
-        <div style={{position: 'absolute', left: 520, top: 620, transform: `scale(${lerp(0.7, 1, m)})`}}>
-          <GoldCoin s={1.45} shine={((f % 50) / 50)} />
+        <div style={{position: 'absolute', left: 380, top: 600, transform: `scale(${lerp(0.7, 1, m)})`}}>
+          <GoldCoin s={2.1} shine={((f % 50) / 50)} />
         </div>
-        <div style={{position: 'absolute', left: 120, top: 1000, transform: `scale(${pop(f, 14)})`}}>
+        <div style={{position: 'absolute', left: 60, top: 1050, transform: `scale(${pop(f, 14)})`}}>
           <PriceTag text="$18.9M" s={0.8} r={-6} />
         </div>
       </HookArt>
@@ -737,7 +734,7 @@ const D1: React.FC<SP> = ({d}) => {
     <AbsoluteFill>
       <VDesk tone="#1E1610" />
       <Cam d={d} from={1.05} to={1}>
-        <div style={{position: 'absolute', left: 0, right: 0, top: 500, display: 'flex', justifyContent: 'center', transform: `rotate(${shake(f, own, 8, 10)}deg)`}}>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', justifyContent: 'center', transform: `rotate(${shake(f, own, 8, 10)}deg)`}}>
           <GoldCoin s={2} spin={Math.sin(f / 12) * 0.4} />
         </div>
       </Cam>
@@ -752,7 +749,7 @@ const D1: React.FC<SP> = ({d}) => {
 /* 2 · "1933. The Mint struck 445,500 Double Eagles. Then Roosevelt pulled gold coins out of circulation." */
 const D2: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
-  const struck = useCue('445,500', 0.3);
+  const struck = Math.min(useCue('445,500', 0.3), 8);
   const pulled = useCue('pulled gold', 0.65);
   const late = f >= pulled - 6;
   const n = Math.min(40, Math.floor(Math.max(0, f - struck + 4) / 1.5));
@@ -861,19 +858,19 @@ const D4: React.FC<SP> = ({d}) => {
             <div style={{position: 'absolute', left: 270, top: 520, transform: `scale(${lerp(1.3, 1, prog(f, sting - 4, 10, back))})`}}>
               <GoldCoin s={1.2} />
             </div>
-            <div style={{position: 'absolute', left: 250, top: 820, transform: `scale(${pop(f, sting + 6)}) rotate(-8deg)`}}>
-              <Cuffs s={1} open={1 - prog(f, sting + 10, 8)} />
+            <div style={{position: 'absolute', left: 90, top: 450, transform: `scale(${pop(f, sting + 2)}) rotate(-14deg)`}}>
+              <Badge s={0.9} />
             </div>
-            <div style={{position: 'absolute', left: 120, top: 460, transform: `scale(${pop(f, sting + 2)}) rotate(-14deg)`}}>
-              <Badge s={0.7} />
+            <div style={{position: 'absolute', left: 300, top: 960}}>
+              <PStamp text="SEIZED" at={sting + 12} size={96} r={-8} />
             </div>
           </>
         )}
       </Cam>
       {!late ? <STitle text="THE *KING* OF EGYPT" size={124} /> : <STitle text="1996: SECRET SERVICE *STING*" size={104} delay={sting - 4} />}
       {late ? (
-        <Row y={1160}>
-          <Note text="(yes, them again)" at={sting + 16} size={52} color="#FFD9A0" />
+        <Row y={1180}>
+          <Note text="(yes, them again)" at={sting + 22} size={52} color="#FFD9A0" />
         </Row>
       ) : null}
       <Sfx at={sting + 14} file="thud" volume={0.5} />
@@ -884,12 +881,12 @@ const D4: React.FC<SP> = ({d}) => {
 /* 5 · "2002: sold for 7.59 million. Plus twenty bucks to the government, to make it legal money." */
 const D5: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
-  const plus = useCue('plus twenty', 0.5);
+  const plus = useCue('plus 20', 0.5);
   return (
     <AbsoluteFill>
       <VDesk tone="#20170C" />
       <Cam d={d} from={1} to={1.06}>
-        <div style={{position: 'absolute', left: 0, right: 0, top: 470, display: 'flex', justifyContent: 'center'}}>
+        <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', justifyContent: 'center'}}>
           <div style={{width: 760, background: '#1A221C', border: `10px solid ${C.ink}`, padding: '30px 40px', boxShadow: '0 30px 60px rgba(0,0,0,0.6)', fontFamily: TYPE, color: '#F2D58A'}}>
             <div style={{fontSize: 34, opacity: 0.8}}>AUCTION · NEW YORK · 2002</div>
             <div style={{fontFamily: DISPLAY, fontWeight: 900, fontSize: 118, lineHeight: 1.1}}>${Number(roll(f, 2, 18, 7590000, 0)).toLocaleString('en-US')}</div>
@@ -901,7 +898,7 @@ const D5: React.FC<SP> = ({d}) => {
           <Note$ value="$20" w={260} id="d5" tone="green" />
         </div>
       </Cam>
-      <STitle text={f < plus - 4 ? '2002: *$7.59 MILLION*' : 'PLUS *$20* TO MAKE IT LEGAL'} size={108} delay={f < plus - 4 ? 0 : plus - 4} />
+      <STitle text={f < plus - 4 ? '2002: *$7.59* *MILLION*' : 'PLUS *$20* = LEGAL'} size={108} delay={f < plus - 4 ? 0 : plus - 4} />
       <Src text="U.S. MINT PRESS RELEASE, AUG 2002" y={1150} at={plus} />
       <Sfx at={plus} file="ding" volume={0.45} />
     </AbsoluteFill>
@@ -911,7 +908,7 @@ const D5: React.FC<SP> = ({d}) => {
 /* 6 · "2021: 18.9 million. That's about 944,000 times face value." (own math: $18,872,250 / $20) */
 const D6: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
-  const times = useCue('times face', 0.5);
+  const times = useCue("that's about", 0.5);
   const hit = prog(f, 14, 5, Easing.in(Easing.quad));
   const late = f >= times - 4;
   return (
@@ -929,7 +926,7 @@ const D6: React.FC<SP> = ({d}) => {
           <Card big={late ? '≈ 944,000 ×' : `$${Number(roll(f, 4, 16, 18872250, 0)).toLocaleString('en-US')}`} small={late ? 'ITS FACE VALUE (OUR MATH)' : 'SOTHEBY’S · JUNE 2021'} size={late ? 120 : 96} />
         </div>
       </Cam>
-      <STitle text={late ? '944,000× *FACE* *VALUE*' : '2021: *$18.9 MILLION*'} size={108} delay={late ? times - 4 : 0} />
+      <STitle text={late ? '944,000× *FACE* *VALUE*' : '2021: *$18.9* *MILLION*'} size={108} delay={late ? times - 4 : 0} />
       <Sfx at={19} file="thud" volume={0.55} />
       <Sfx at={times} file="ding" volume={0.45} />
       <Src text="COIN WORLD / SOTHEBY’S, JUNE 8 2021" y={1150} at={20} />
@@ -940,7 +937,7 @@ const D6: React.FC<SP> = ({d}) => {
 /* 7 · "Honestly? Best twenty bucks anyone ever spent." (channel opinion) */
 const D7: React.FC<SP> = ({d}) => {
   const f = useCurrentFrame();
-  const best = useCue('best twenty', 0.4);
+  const best = useCue('best 20', 0.4);
   const q = Math.max(best + 20, d - 56);
   return (
     <AbsoluteFill>
@@ -958,7 +955,7 @@ const D7: React.FC<SP> = ({d}) => {
           </Row>
         </>
       ) : null}
-      <QCard q="IF YOU HAD ONE: KEEP IT OR SELL IT?" a="KEEP" b="SELL" at={q} />
+      <QCard q="KEEP IT OR SELL IT?" a="KEEP" b="SELL" at={q} />
       <Sfx at={q} file="ding" volume={0.45} />
     </AbsoluteFill>
   );
@@ -970,17 +967,17 @@ export const SHORT_EAGLE: ShortDef = {
   captions: capsOf('eagle'),
   music: {file: 'first-rodeo', gain: 0.87},
   script:
-    "Your twenty-dollar bill used to be a gold coin. One sold for 18.9 million dollars. But almost nobody is allowed to own one. 1933. The Mint struck 445,500. Then Roosevelt pulled gold coins. Almost all got melted. Two went to the Smithsonian. A few walked out the door. One reached the King of Egypt. In 1996, the Secret Service grabbed it in a sting. 2002: 7.59 million, plus twenty bucks to make it legal money. 2021: 18.9 million. That's 944,000 times face value. Honestly? Best twenty bucks ever spent. Because...",
+    "Your twenty-dollar bill used to be a gold coin. One sold for 18.9 million dollars. But almost nobody is allowed to own one. 1933. The Mint struck 445,500 Double Eagles. Then Roosevelt pulled gold coins out of circulation. Almost all got melted. Two went to the Smithsonian. A few... walked out the door. One landed with the King of Egypt. In 1996, the Secret Service grabbed it in a sting in New York. 2002: sold for 7.59 million. Plus twenty bucks to the government, to make it legal money. 2021: 18.9 million. That's about 944,000 times face value. Honestly? Best twenty bucks anyone ever spent. And it all started because...",
   hookOwnsText: true,
   loop: true,
   captionTop: CAP_TOP,
   captionBox: BOX,
   beats: [
-    {anchor: 'your twenty dollar bill', C: D0, sfx: [{at: 0, file: 'press', volume: 0.45}]},
+    {anchor: 'your 20 bill', C: D0, sfx: [{at: 0, file: 'press', volume: 0.45}]},
     {anchor: 'but almost nobody', C: D1, trans: 'drop'},
     {anchor: '1933', C: D2, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
     {anchor: 'almost all got melted', C: D3, trans: 'burn'},
-    {anchor: 'one reached', C: D4, trans: 'whip'},
+    {anchor: 'one landed with', C: D4, trans: 'whip'},
     {anchor: '2002', C: D5, trans: 'flip'},
     {anchor: '2021', C: D6, trans: 'slide'},
     {anchor: 'honestly best', C: D7, trans: 'ink', sfx: [{at: 0, file: 'whoosh', volume: 0.5}]},
