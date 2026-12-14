@@ -1,1 +1,1038 @@
-[]
+[
+  {
+    "text": "Your",
+    "startMs": 90,
+    "endMs": 230,
+    "timestampMs": 280,
+    "confidence": 0.898671
+  },
+  {
+    "text": " bank",
+    "startMs": 230,
+    "endMs": 460,
+    "timestampMs": 540,
+    "confidence": 0.996961
+  },
+  {
+    "text": " balance",
+    "startMs": 460,
+    "endMs": 860,
+    "timestampMs": 880,
+    "confidence": 0.998117
+  },
+  {
+    "text": " actually",
+    "startMs": 860,
+    "endMs": 1320,
+    "timestampMs": 1380,
+    "confidence": 0.990554
+  },
+  {
+    "text": " works",
+    "startMs": 1320,
+    "endMs": 1640,
+    "timestampMs": 1640,
+    "confidence": 0.997851
+  },
+  {
+    "text": " like",
+    "startMs": 1640,
+    "endMs": 1970,
+    "timestampMs": 1800,
+    "confidence": 0.982167
+  },
+  {
+    "text": " a",
+    "startMs": 1970,
+    "endMs": 2050,
+    "timestampMs": 2060,
+    "confidence": 0.990305
+  },
+  {
+    "text": " giant",
+    "startMs": 2050,
+    "endMs": 2460,
+    "timestampMs": 2400,
+    "confidence": 0.992029
+  },
+  {
+    "text": " stone",
+    "startMs": 2460,
+    "endMs": 2880,
+    "timestampMs": 2820,
+    "confidence": 0.988706
+  },
+  {
+    "text": " at",
+    "startMs": 2880,
+    "endMs": 2950,
+    "timestampMs": 3020,
+    "confidence": 0.932391
+  },
+  {
+    "text": " the",
+    "startMs": 2950,
+    "endMs": 3170,
+    "timestampMs": 3200,
+    "confidence": 0.997885
+  },
+  {
+    "text": " bottom",
+    "startMs": 3170,
+    "endMs": 3350,
+    "timestampMs": 3380,
+    "confidence": 0.995061
+  },
+  {
+    "text": " of",
+    "startMs": 3350,
+    "endMs": 3430,
+    "timestampMs": 3560,
+    "confidence": 0.997524
+  },
+  {
+    "text": " the",
+    "startMs": 3430,
+    "endMs": 3560,
+    "timestampMs": 3720,
+    "confidence": 0.990769
+  },
+  {
+    "text": " sea",
+    "startMs": 3560,
+    "endMs": 3690,
+    "timestampMs": 3980,
+    "confidence": 0.993311
+  },
+  {
+    "text": ".",
+    "startMs": 3690,
+    "endMs": 3840,
+    "timestampMs": 4460,
+    "confidence": 0.918441
+  },
+  {
+    "text": " On",
+    "startMs": 3840,
+    "endMs": 4270,
+    "timestampMs": 4700,
+    "confidence": 0.997295
+  },
+  {
+    "text": " the",
+    "startMs": 4270,
+    "endMs": 4590,
+    "timestampMs": 4820,
+    "confidence": 0.995763
+  },
+  {
+    "text": " island",
+    "startMs": 4590,
+    "endMs": 4790,
+    "timestampMs": 5040,
+    "confidence": 0.916476
+  },
+  {
+    "text": " of",
+    "startMs": 4790,
+    "endMs": 4960,
+    "timestampMs": 5320,
+    "confidence": 0.998235
+  },
+  {
+    "text": " Y",
+    "startMs": 4960,
+    "endMs": 5040,
+    "timestampMs": 5440,
+    "confidence": 0.923539
+  },
+  {
+    "text": "ap",
+    "startMs": 5040,
+    "endMs": 5210,
+    "timestampMs": 5480,
+    "confidence": 0.971808
+  },
+  {
+    "text": " in",
+    "startMs": 5210,
+    "endMs": 5380,
+    "timestampMs": 5740,
+    "confidence": 0.533169
+  },
+  {
+    "text": " the",
+    "startMs": 5380,
+    "endMs": 5650,
+    "timestampMs": 5880,
+    "confidence": 0.997466
+  },
+  {
+    "text": " Pacific",
+    "startMs": 5650,
+    "endMs": 6240,
+    "timestampMs": 6200,
+    "confidence": 0.971306
+  },
+  {
+    "text": ",",
+    "startMs": 6240,
+    "endMs": 6650,
+    "timestampMs": 6640,
+    "confidence": 0.931619
+  },
+  {
+    "text": " the",
+    "startMs": 6650,
+    "endMs": 6730,
+    "timestampMs": 6860,
+    "confidence": 0.961747
+  },
+  {
+    "text": " big",
+    "startMs": 6730,
+    "endMs": 6980,
+    "timestampMs": 7040,
+    "confidence": 0.993835
+  },
+  {
+    "text": " money",
+    "startMs": 6980,
+    "endMs": 7400,
+    "timestampMs": 7300,
+    "confidence": 0.994628
+  },
+  {
+    "text": " is",
+    "startMs": 7400,
+    "endMs": 7630,
+    "timestampMs": 7580,
+    "confidence": 0.997699
+  },
+  {
+    "text": " carved",
+    "startMs": 7630,
+    "endMs": 8070,
+    "timestampMs": 8060,
+    "confidence": 0.986448
+  },
+  {
+    "text": " stone",
+    "startMs": 8070,
+    "endMs": 8490,
+    "timestampMs": 8560,
+    "confidence": 0.991694
+  },
+  {
+    "text": ".",
+    "startMs": 8490,
+    "endMs": 8800,
+    "timestampMs": 8940,
+    "confidence": 0.846256
+  },
+  {
+    "text": " It",
+    "startMs": 8800,
+    "endMs": 8980,
+    "timestampMs": 9060,
+    "confidence": 0.995927
+  },
+  {
+    "text": "'s",
+    "startMs": 8980,
+    "endMs": 9160,
+    "timestampMs": 9140,
+    "confidence": 0.990097
+  },
+  {
+    "text": " called",
+    "startMs": 9160,
+    "endMs": 9680,
+    "timestampMs": 9320,
+    "confidence": 0.998757
+  },
+  {
+    "text": " rye",
+    "startMs": 9680,
+    "endMs": 10170,
+    "timestampMs": 9740,
+    "confidence": 0.456832
+  },
+  {
+    "text": ".",
+    "startMs": 10170,
+    "endMs": 10370,
+    "timestampMs": 10240,
+    "confidence": 0.966166
+  },
+  {
+    "text": " The",
+    "startMs": 10370,
+    "endMs": 10480,
+    "timestampMs": 10580,
+    "confidence": 0.690838
+  },
+  {
+    "text": " biggest",
+    "startMs": 10480,
+    "endMs": 11030,
+    "timestampMs": 10820,
+    "confidence": 0.998338
+  },
+  {
+    "text": " one",
+    "startMs": 11030,
+    "endMs": 11270,
+    "timestampMs": 11080,
+    "confidence": 0.987035
+  },
+  {
+    "text": " is",
+    "startMs": 11270,
+    "endMs": 11530,
+    "timestampMs": 11300,
+    "confidence": 0.99582
+  },
+  {
+    "text": " 12",
+    "startMs": 11530,
+    "endMs": 11920,
+    "timestampMs": 11800,
+    "confidence": 0.893131
+  },
+  {
+    "text": " feet",
+    "startMs": 11920,
+    "endMs": 12220,
+    "timestampMs": 12060,
+    "confidence": 0.854103
+  },
+  {
+    "text": " wide",
+    "startMs": 12220,
+    "endMs": 12680,
+    "timestampMs": 12480,
+    "confidence": 0.98619
+  },
+  {
+    "text": " and",
+    "startMs": 12680,
+    "endMs": 12680,
+    "timestampMs": 12760,
+    "confidence": 0.799862
+  },
+  {
+    "text": " about",
+    "startMs": 12680,
+    "endMs": 12880,
+    "timestampMs": 13040,
+    "confidence": 0.967532
+  },
+  {
+    "text": " 8",
+    "startMs": 12880,
+    "endMs": 13180,
+    "timestampMs": 13340,
+    "confidence": 0.82089
+  },
+  {
+    "text": ",",
+    "startMs": 13180,
+    "endMs": 13380,
+    "timestampMs": 13600,
+    "confidence": 0.813258
+  },
+  {
+    "text": "800",
+    "startMs": 13380,
+    "endMs": 14280,
+    "timestampMs": 14300,
+    "confidence": 0.998068
+  },
+  {
+    "text": " pounds",
+    "startMs": 14280,
+    "endMs": 14860,
+    "timestampMs": 14820,
+    "confidence": 0.956187
+  },
+  {
+    "text": ".",
+    "startMs": 14860,
+    "endMs": 15200,
+    "timestampMs": 15200,
+    "confidence": 0.908687
+  },
+  {
+    "text": " That",
+    "startMs": 15200,
+    "endMs": 15410,
+    "timestampMs": 15500,
+    "confidence": 0.994996
+  },
+  {
+    "text": "'s",
+    "startMs": 15410,
+    "endMs": 15530,
+    "timestampMs": 15580,
+    "confidence": 0.995763
+  },
+  {
+    "text": " as",
+    "startMs": 15530,
+    "endMs": 15620,
+    "timestampMs": 15700,
+    "confidence": 0.994886
+  },
+  {
+    "text": " heavy",
+    "startMs": 15620,
+    "endMs": 15890,
+    "timestampMs": 15880,
+    "confidence": 0.997904
+  },
+  {
+    "text": " as",
+    "startMs": 15890,
+    "endMs": 16000,
+    "timestampMs": 16060,
+    "confidence": 0.996459
+  },
+  {
+    "text": " about",
+    "startMs": 16000,
+    "endMs": 16270,
+    "timestampMs": 16280,
+    "confidence": 0.976701
+  },
+  {
+    "text": " 700",
+    "startMs": 16270,
+    "endMs": 16760,
+    "timestampMs": 16940,
+    "confidence": 0.974449
+  },
+  {
+    "text": ",",
+    "startMs": 16760,
+    "endMs": 16850,
+    "timestampMs": 17280,
+    "confidence": 0.971897
+  },
+  {
+    "text": "000",
+    "startMs": 16850,
+    "endMs": 17350,
+    "timestampMs": 17640,
+    "confidence": 0.997075
+  },
+  {
+    "text": " quarters",
+    "startMs": 17350,
+    "endMs": 17780,
+    "timestampMs": 17920,
+    "confidence": 0.98762
+  },
+  {
+    "text": ".",
+    "startMs": 17780,
+    "endMs": 18000,
+    "timestampMs": 18620,
+    "confidence": 0.937548
+  },
+  {
+    "text": " Here",
+    "startMs": 18000,
+    "endMs": 18180,
+    "timestampMs": 18840,
+    "confidence": 0.997611
+  },
+  {
+    "text": "'s",
+    "startMs": 18180,
+    "endMs": 18730,
+    "timestampMs": 18900,
+    "confidence": 0.99423
+  },
+  {
+    "text": " the",
+    "startMs": 18730,
+    "endMs": 18810,
+    "timestampMs": 19020,
+    "confidence": 0.999199
+  },
+  {
+    "text": " weird",
+    "startMs": 18810,
+    "endMs": 19250,
+    "timestampMs": 19160,
+    "confidence": 0.998628
+  },
+  {
+    "text": " part",
+    "startMs": 19250,
+    "endMs": 19860,
+    "timestampMs": 19560,
+    "confidence": 0.999123
+  },
+  {
+    "text": ".",
+    "startMs": 19860,
+    "endMs": 19920,
+    "timestampMs": 20040,
+    "confidence": 0.393432
+  },
+  {
+    "text": " Nobody",
+    "startMs": 19920,
+    "endMs": 20420,
+    "timestampMs": 20360,
+    "confidence": 0.884554
+  },
+  {
+    "text": " moves",
+    "startMs": 20420,
+    "endMs": 20830,
+    "timestampMs": 20820,
+    "confidence": 0.998471
+  },
+  {
+    "text": " them",
+    "startMs": 20830,
+    "endMs": 21440,
+    "timestampMs": 21100,
+    "confidence": 0.998944
+  },
+  {
+    "text": ".",
+    "startMs": 21440,
+    "endMs": 21440,
+    "timestampMs": 21500,
+    "confidence": 0.961126
+  },
+  {
+    "text": " When",
+    "startMs": 21440,
+    "endMs": 21700,
+    "timestampMs": 21720,
+    "confidence": 0.99862
+  },
+  {
+    "text": " a",
+    "startMs": 21700,
+    "endMs": 21760,
+    "timestampMs": 21900,
+    "confidence": 0.997284
+  },
+  {
+    "text": " stone",
+    "startMs": 21760,
+    "endMs": 22080,
+    "timestampMs": 22080,
+    "confidence": 0.997596
+  },
+  {
+    "text": " gets",
+    "startMs": 22080,
+    "endMs": 22340,
+    "timestampMs": 22260,
+    "confidence": 0.998201
+  },
+  {
+    "text": " a",
+    "startMs": 22340,
+    "endMs": 22400,
+    "timestampMs": 22400,
+    "confidence": 0.995273
+  },
+  {
+    "text": " new",
+    "startMs": 22400,
+    "endMs": 22590,
+    "timestampMs": 22560,
+    "confidence": 0.999607
+  },
+  {
+    "text": " owner",
+    "startMs": 22590,
+    "endMs": 23040,
+    "timestampMs": 22840,
+    "confidence": 0.999767
+  },
+  {
+    "text": ",",
+    "startMs": 23040,
+    "endMs": 23190,
+    "timestampMs": 23220,
+    "confidence": 0.972121
+  },
+  {
+    "text": " everyone",
+    "startMs": 23190,
+    "endMs": 23560,
+    "timestampMs": 23460,
+    "confidence": 0.986214
+  },
+  {
+    "text": " just",
+    "startMs": 23560,
+    "endMs": 24080,
+    "timestampMs": 23920,
+    "confidence": 0.992263
+  },
+  {
+    "text": "…",
+    "startMs": 24080,
+    "endMs": 24150,
+    "timestampMs": 24380,
+    "confidence": 0.45392
+  },
+  {
+    "text": " remembers",
+    "startMs": 24150,
+    "endMs": 24550,
+    "timestampMs": 24620,
+    "confidence": 0.796254
+  },
+  {
+    "text": ".",
+    "startMs": 24550,
+    "endMs": 24720,
+    "timestampMs": 25420,
+    "confidence": 0.986538
+  },
+  {
+    "text": " One",
+    "startMs": 24720,
+    "endMs": 25450,
+    "timestampMs": 25740,
+    "confidence": 0.685504
+  },
+  {
+    "text": " stone",
+    "startMs": 25450,
+    "endMs": 25470,
+    "timestampMs": 26040,
+    "confidence": 0.998761
+  },
+  {
+    "text": " sank",
+    "startMs": 25470,
+    "endMs": 25850,
+    "timestampMs": 26460,
+    "confidence": 0.996879
+  },
+  {
+    "text": " on",
+    "startMs": 25850,
+    "endMs": 26000,
+    "timestampMs": 26680,
+    "confidence": 0.994621
+  },
+  {
+    "text": " the",
+    "startMs": 26000,
+    "endMs": 26270,
+    "timestampMs": 26780,
+    "confidence": 0.979417
+  },
+  {
+    "text": " trip",
+    "startMs": 26270,
+    "endMs": 26640,
+    "timestampMs": 26940,
+    "confidence": 0.997961
+  },
+  {
+    "text": " from",
+    "startMs": 26640,
+    "endMs": 27010,
+    "timestampMs": 27180,
+    "confidence": 0.995813
+  },
+  {
+    "text": " Pal",
+    "startMs": 27010,
+    "endMs": 27280,
+    "timestampMs": 27380,
+    "confidence": 0.973504
+  },
+  {
+    "text": "au",
+    "startMs": 27280,
+    "endMs": 27460,
+    "timestampMs": 27540,
+    "confidence": 0.998557
+  },
+  {
+    "text": ",",
+    "startMs": 27460,
+    "endMs": 27750,
+    "timestampMs": 27720,
+    "confidence": 0.804912
+  },
+  {
+    "text": " about",
+    "startMs": 27750,
+    "endMs": 28010,
+    "timestampMs": 27960,
+    "confidence": 0.981289
+  },
+  {
+    "text": " 250",
+    "startMs": 28010,
+    "endMs": 28620,
+    "timestampMs": 28680,
+    "confidence": 0.985609
+  },
+  {
+    "text": " miles",
+    "startMs": 28620,
+    "endMs": 28940,
+    "timestampMs": 29120,
+    "confidence": 0.998588
+  },
+  {
+    "text": " away",
+    "startMs": 28940,
+    "endMs": 29210,
+    "timestampMs": 29420,
+    "confidence": 0.997729
+  },
+  {
+    "text": ".",
+    "startMs": 29210,
+    "endMs": 29440,
+    "timestampMs": 29420,
+    "confidence": 0.980669
+  },
+  {
+    "text": " Its",
+    "startMs": 29840,
+    "endMs": 30020,
+    "timestampMs": 30200,
+    "confidence": 0.914036
+  },
+  {
+    "text": " owners",
+    "startMs": 30020,
+    "endMs": 30050,
+    "timestampMs": 30400,
+    "confidence": 0.867639
+  },
+  {
+    "text": " stayed",
+    "startMs": 30050,
+    "endMs": 30410,
+    "timestampMs": 30740,
+    "confidence": 0.971654
+  },
+  {
+    "text": " rich",
+    "startMs": 30410,
+    "endMs": 30670,
+    "timestampMs": 30980,
+    "confidence": 0.997896
+  },
+  {
+    "text": " anyway",
+    "startMs": 30670,
+    "endMs": 31060,
+    "timestampMs": 31380,
+    "confidence": 0.877873
+  },
+  {
+    "text": ".",
+    "startMs": 31060,
+    "endMs": 31280,
+    "timestampMs": 32060,
+    "confidence": 0.967248
+  },
+  {
+    "text": " Wait",
+    "startMs": 31280,
+    "endMs": 31590,
+    "timestampMs": 32220,
+    "confidence": 0.989666
+  },
+  {
+    "text": ",",
+    "startMs": 31590,
+    "endMs": 32030,
+    "timestampMs": 32500,
+    "confidence": 0.735646
+  },
+  {
+    "text": " what",
+    "startMs": 32030,
+    "endMs": 32130,
+    "timestampMs": 32660,
+    "confidence": 0.972932
+  },
+  {
+    "text": "?",
+    "startMs": 32130,
+    "endMs": 32380,
+    "timestampMs": 33020,
+    "confidence": 0.806326
+  },
+  {
+    "text": " That",
+    "startMs": 32380,
+    "endMs": 32720,
+    "timestampMs": 33400,
+    "confidence": 0.85731
+  },
+  {
+    "text": "'s",
+    "startMs": 32720,
+    "endMs": 33230,
+    "timestampMs": 33460,
+    "confidence": 0.994309
+  },
+  {
+    "text": " your",
+    "startMs": 33230,
+    "endMs": 33250,
+    "timestampMs": 33620,
+    "confidence": 0.995399
+  },
+  {
+    "text": " bank",
+    "startMs": 33250,
+    "endMs": 33570,
+    "timestampMs": 33820,
+    "confidence": 0.997877
+  },
+  {
+    "text": " account",
+    "startMs": 33570,
+    "endMs": 34480,
+    "timestampMs": 34180,
+    "confidence": 0.997326
+  },
+  {
+    "text": ".",
+    "startMs": 34480,
+    "endMs": 34480,
+    "timestampMs": 34680,
+    "confidence": 0.387383
+  },
+  {
+    "text": " Money",
+    "startMs": 34480,
+    "endMs": 34850,
+    "timestampMs": 34880,
+    "confidence": 0.996592
+  },
+  {
+    "text": " is",
+    "startMs": 34850,
+    "endMs": 35000,
+    "timestampMs": 35080,
+    "confidence": 0.996599
+  },
+  {
+    "text": " a",
+    "startMs": 35000,
+    "endMs": 35070,
+    "timestampMs": 35300,
+    "confidence": 0.988263
+  },
+  {
+    "text": " number",
+    "startMs": 35070,
+    "endMs": 35520,
+    "timestampMs": 35500,
+    "confidence": 0.998757
+  },
+  {
+    "text": " everybody",
+    "startMs": 35520,
+    "endMs": 36190,
+    "timestampMs": 36040,
+    "confidence": 0.896194
+  },
+  {
+    "text": " agrees",
+    "startMs": 36190,
+    "endMs": 36630,
+    "timestampMs": 36400,
+    "confidence": 0.999093
+  },
+  {
+    "text": " on",
+    "startMs": 36630,
+    "endMs": 37040,
+    "timestampMs": 36780,
+    "confidence": 0.997413
+  },
+  {
+    "text": ".",
+    "startMs": 37040,
+    "endMs": 37040,
+    "timestampMs": 37240,
+    "confidence": 0.972919
+  },
+  {
+    "text": " Honestly",
+    "startMs": 37040,
+    "endMs": 37920,
+    "timestampMs": 37740,
+    "confidence": 0.994385
+  },
+  {
+    "text": ",",
+    "startMs": 37920,
+    "endMs": 38010,
+    "timestampMs": 38260,
+    "confidence": 0.687048
+  },
+  {
+    "text": " Y",
+    "startMs": 38010,
+    "endMs": 38080,
+    "timestampMs": 38400,
+    "confidence": 0.991185
+  },
+  {
+    "text": "ap",
+    "startMs": 38080,
+    "endMs": 38180,
+    "timestampMs": 38440,
+    "confidence": 0.98459
+  },
+  {
+    "text": " invented",
+    "startMs": 38180,
+    "endMs": 38890,
+    "timestampMs": 39120,
+    "confidence": 0.995196
+  },
+  {
+    "text": " online",
+    "startMs": 38890,
+    "endMs": 39410,
+    "timestampMs": 39540,
+    "confidence": 0.997029
+  },
+  {
+    "text": " banking",
+    "startMs": 39410,
+    "endMs": 40300,
+    "timestampMs": 39960,
+    "confidence": 0.999256
+  },
+  {
+    "text": ".",
+    "startMs": 40300,
+    "endMs": 40360,
+    "timestampMs": 40320,
+    "confidence": 0.571664
+  },
+  {
+    "text": " With",
+    "startMs": 40360,
+    "endMs": 40650,
+    "timestampMs": 40560,
+    "confidence": 0.826096
+  },
+  {
+    "text": " rocks",
+    "startMs": 40650,
+    "endMs": 41090,
+    "timestampMs": 41020,
+    "confidence": 0.973553
+  },
+  {
+    "text": ".",
+    "startMs": 41090,
+    "endMs": 41440,
+    "timestampMs": 41640,
+    "confidence": 0.875967
+  },
+  {
+    "text": " So",
+    "startMs": 41440,
+    "endMs": 41660,
+    "timestampMs": 41800,
+    "confidence": 0.997227
+  },
+  {
+    "text": " next",
+    "startMs": 41660,
+    "endMs": 41810,
+    "timestampMs": 41960,
+    "confidence": 0.791627
+  },
+  {
+    "text": " time",
+    "startMs": 41810,
+    "endMs": 42060,
+    "timestampMs": 42140,
+    "confidence": 0.998711
+  },
+  {
+    "text": " you",
+    "startMs": 42060,
+    "endMs": 42270,
+    "timestampMs": 42260,
+    "confidence": 0.995387
+  },
+  {
+    "text": " tap",
+    "startMs": 42270,
+    "endMs": 42490,
+    "timestampMs": 42460,
+    "confidence": 0.997592
+  },
+  {
+    "text": " your",
+    "startMs": 42490,
+    "endMs": 42690,
+    "timestampMs": 42600,
+    "confidence": 0.995334
+  },
+  {
+    "text": " card",
+    "startMs": 42690,
+    "endMs": 42930,
+    "timestampMs": 42920,
+    "confidence": 0.99867
+  },
+  {
+    "text": ",",
+    "startMs": 42930,
+    "endMs": 43360,
+    "timestampMs": 43340,
+    "confidence": 0.943155
+  },
+  {
+    "text": " think",
+    "startMs": 43360,
+    "endMs": 43380,
+    "timestampMs": 43480,
+    "confidence": 0.990639
+  },
+  {
+    "text": " about",
+    "startMs": 43380,
+    "endMs": 43700,
+    "timestampMs": 43720,
+    "confidence": 0.998887
+  },
+  {
+    "text": " it",
+    "startMs": 43700,
+    "endMs": 43820,
+    "timestampMs": 44060,
+    "confidence": 0.995623
+  },
+  {
+    "text": ".",
+    "startMs": 43820,
+    "endMs": 44080,
+    "timestampMs": 44060,
+    "confidence": 0.712081
+  }
+]
