@@ -13,3 +13,4 @@ whisper.cpp
 # Commit only assets/manifest.json (source, ID, licence, URL). Files are re-downloaded in the workflow.
 assets/stock/
 .cache/
+.stills.mjs
