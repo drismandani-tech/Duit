@@ -40,7 +40,7 @@ mkdir -p ~/.claude/youtube && cp .claude/youtube/voice.md ~/.claude/youtube/voic
 3. Earshot (dibuat dengan kode)
 4. Openverse - hanya lisensi yang boleh dipakai komersial.
 
-Musik latar YouTube Audio Library milik Deri di repo: JANGAN dihapus.
+Musik latar YouTube Audio Library milik Deri ada di `public/music/` (daftar, mood, gain, lisensi: `public/music/LIBRARY.md`). Pakai bervariasi antar video. JANGAN dihapus.
 
 ### Aset 3D/ilustrasi
 - Boleh: Kenney, Quaternius, KayKit, Poly Haven, ambientCG, Open Peeps, Poly Pizza (CC0/CC-BY).
