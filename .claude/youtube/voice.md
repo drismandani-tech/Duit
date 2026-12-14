@@ -1,7 +1,23 @@
 # voice.md - Hidden Mechanics (@hiddenmechanicsfacts)
 
-The yt-script, yt-package and yt-retention skills read this file. Keep it up to date when the
-channel's rules change.
+The yt-script, yt-package, yt-retention, yt-viral and yt-plan skills read this file. Keep it up to
+date when the channel's rules change. The repo copy (`.claude/youtube/voice.md`) is the master; at
+the start of every session it is copied to `~/.claude/youtube/voice.md` (see CLAUDE.md).
+
+## Language rules (English repo: Duit, Fakta2 - US audience)
+
+- **Casual American English.** Talk like a curious friend, not a textbook. Contractions always
+  ("it's", "you'd", "doesn't"). US spelling ("color", "center"), US examples (quarters, dollars,
+  Fahrenheit, miles, grocery stores, the Smithsonian).
+- **Short sentences.** One idea per sentence, ideally under 12 words. One sentence per line in the
+  script.
+- **Hook in the first 2 seconds.** The first spoken line and the first frame carry the claim. No
+  "So today...", no setup before the surprise.
+- **Imperial + metric.** Give imperial first for the US viewer, metric in brackets or on screen:
+  "about 3 miles (5 km)", "900 °F (480 °C)", "a 1-pound (450 g) bag". Round both the same way.
+- **Curiosity beats.** Make the viewer think "Wait, what?". Use it out loud now and then ("Wait,
+  what?", "Hold on.", "Here's the weird part."), and plan a "wait, what?" moment every 8-10 seconds
+  in a Short and every 30-45 seconds in a long video.
 
 ## Who I am talking to
 
@@ -33,7 +49,7 @@ believe", "smash that like button", "hey guys", "welcome back". No swearing.
 
 ## Words I do use
 
-"Plot twist:", "Fun twist:", "So, yeah.", "Not bad for...", "Next time you...", "Kind of.",
+"Wait, what?", "Hold on.", "Here's the weird part.", "Plot twist:", "Fun twist:", "So, yeah.", "Not bad for...", "Next time you...", "Kind of.",
 ending a Short on "Because..." so it loops into the first line.
 
 ## What I will not claim

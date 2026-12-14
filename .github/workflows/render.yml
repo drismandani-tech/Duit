@@ -1,5 +1,8 @@
 name: Render video
 
+# Run from the Actions tab: pick a composition, choose a preview or a full render.
+# A full render publishes a GitHub Release with the video + UPLOAD.txt.
+
 on:
   workflow_dispatch:
     inputs:
@@ -7,23 +10,68 @@ on:
         description: 'Video ID to render (e.g. Penny)'
         required: true
         default: 'Penny'
+      full:
+        description: 'Full render -> publish a GitHub Release (video + UPLOAD.txt)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # needed only to create the Release
 
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
+    env:
+      # API keys come ONLY from repo secrets. Never echo them, never write them to files or logs.
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      COVERR_API_KEY: ${{ secrets.COVERR_API_KEY }}
+      COMPOSITION: ${{ inputs.composition }}
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Install fonts for emoji
-        run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Earshot (sound effects made in code, MIT)
+        run: pip install "earshot @ git+https://github.com/Leonxlnx/earshot"
+
+      - name: Install fonts and ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-color-emoji ffmpeg
+
+      - name: Check secrets are present (prints yes/no only, never the value)
+        run: |
+          [ -n "$PIXABAY_API_KEY" ] && echo "PIXABAY_API_KEY: set" || echo "PIXABAY_API_KEY: MISSING"
+          [ -n "$COVERR_API_KEY" ] && echo "COVERR_API_KEY: set" || echo "COVERR_API_KEY: MISSING"
+
       - name: Render
-        run: npx remotion render src/index.ts ${{ inputs.composition }} out/${{ inputs.composition }}.mp4 --crf=18
+        run: |
+          case "$COMPOSITION" in *[!A-Za-z0-9_-]*|"") echo "Invalid composition id"; exit 1;; esac
+          npx remotion render src/index.ts "$COMPOSITION" "out/$COMPOSITION.mp4" --crf=18 --gl=swangle
+
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.composition }}-video
           path: out/${{ inputs.composition }}.mp4
+
+      - name: Publish GitHub Release (full render only)
+        if: ${{ inputs.full }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          UPLOAD="upload/$COMPOSITION.txt"
+          if [ ! -f "$UPLOAD" ]; then
+            echo "Missing $UPLOAD (title, description, tags, credits, AI-disclosure note). Write it first."
+            exit 1
+          fi
+          cp "$UPLOAD" out/UPLOAD.txt
+          TAG="$COMPOSITION-$(date -u +%Y%m%d-%H%M)"
+          gh release create "$TAG" "out/$COMPOSITION.mp4" out/UPLOAD.txt \
+            --title "$COMPOSITION ($(date -u +%Y-%m-%d))" \
+            --notes-file out/UPLOAD.txt

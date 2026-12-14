@@ -2,3 +2,14 @@ node_modules
 out
 .DS_Store
 whisper.cpp
+
+# Secrets: never commit
+.env
+.env.*
+*.pem
+*.key
+
+# Stock files (Pixabay, Coverr, NASA, Wikimedia, Internet Archive, Openverse) are NOT committed.
+# Commit only assets/manifest.json (source, ID, licence, URL). Files are re-downloaded in the workflow.
+assets/stock/
+.cache/
