@@ -2,6 +2,7 @@ import {Composition, Still} from 'remotion';
 import {CoverV2} from './videos/shorts/week2-v2';
 import {CoverWeek3} from './videos/shorts/week3-tech';
 import {CoverWeek4} from './videos/shorts/week4-money';
+import {CoverWeek5} from './videos/shorts/w5-covers';
 import {ShortBill, ShortTree, ShortSmoke, ShortSecret, ShortYap, ShortEagle, ShortBug, ShortCoffee, ShortSms, ShortVenusV5, ShortNeutronV5, ShortBananaV5, ShortBananaLoop, ShortNeutronLoop, ShortVenusLoop, ShortBanana, ShortBananaV2, ShortNeutronV2, ShortVenusV2, ShortMutilated, ShortNeutron, ShortRidges, ShortShred, ShortVenus} from './videos/shorts';
 import {PennyVideo, PENNY_DURATION} from './videos/penny/PennyVideo';
 import {MoneyVideo, MONEY_DURATION} from './videos/money/MoneyVideo';
@@ -113,6 +114,9 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="ShortBill" component={ShortBill.Comp} durationInFrames={ShortBill.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortTree" component={ShortTree.Comp} durationInFrames={ShortTree.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortSmoke" component={ShortSmoke.Comp} durationInFrames={ShortSmoke.duration} fps={30} width={1080} height={1920} />
+      <Still id="CoverBill" component={CoverWeek5} defaultProps={{id: 'bill' as const}} width={1080} height={1920} />
+      <Still id="CoverTree" component={CoverWeek5} defaultProps={{id: 'tree' as const}} width={1080} height={1920} />
+      <Still id="CoverSmoke" component={CoverWeek5} defaultProps={{id: 'smoke' as const}} width={1080} height={1920} />
       <Composition id="ShortBug" component={ShortBug.Comp} durationInFrames={ShortBug.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortCoffee" component={ShortCoffee.Comp} durationInFrames={ShortCoffee.duration} fps={30} width={1080} height={1920} />
       <Composition id="ShortSms" component={ShortSms.Comp} durationInFrames={ShortSms.duration} fps={30} width={1080} height={1920} />
