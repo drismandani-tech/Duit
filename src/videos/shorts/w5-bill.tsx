@@ -166,10 +166,15 @@ const B2: React.FC<SP> = ({d}) => {
       <TexBG src="wood_table_001" tint="rgba(50,30,14,0.4)" size={1100} />
       <Cam d={d} from={1} to={1.06}>
         {!showBanks ? (
-          <div style={{position: 'absolute', left: 200, top: 640}}>
-            <Wallet s={1.6} />
-            <svg width={640} height={640} style={{position: 'absolute', left: -60, top: -120}}>
-              <line x1="40" y1="40" x2={40 + 560 * prog(f, 6, 10)} y2={40 + 560 * prog(f, 6, 10)} stroke={C.red} strokeWidth="34" strokeLinecap="round" />
+          <div style={{position: 'absolute', left: 188, top: 650}}>
+            <Wallet s={1.1}>
+              <div style={{position: 'absolute', left: 120, top: 40, transform: `translateY(${lerp(80, 0, prog(f, 0, 10, out))}px) rotate(-6deg)`}}>
+                <GoldCert w={380} />
+              </div>
+            </Wallet>
+            <svg width={760} height={760} viewBox="0 0 760 760" style={{position: 'absolute', left: -28, top: -170, transform: `scale(${f >= 8 ? lerp(1.4, 1, prog(f, 8, 10, back)) : 0})`, transformOrigin: 'center'}}>
+              <circle cx="380" cy="380" r="330" fill="none" stroke={C.red} strokeWidth="44" />
+              <line x1="147" y1="147" x2="613" y2="613" stroke={C.red} strokeWidth="44" strokeLinecap="round" />
             </svg>
           </div>
         ) : (
@@ -197,7 +202,7 @@ const B2: React.FC<SP> = ({d}) => {
         )}
       </Cam>
       {!showBanks ? <STitle text="NEVER IN A *WALLET*" size={112} /> : <STitle text="BANK TO BANK, FOR *GOLD*" size={104} delay={move - 4} />}
-      <S5 at={6} file="whoosh-fast-hard" volume={0.4} />
+      <S5 at={8} file="cinematic-slam-big" volume={0.35} />
       <S5 at={move} file="whoosh-slow-soft" volume={0.45} />
       {[0, 1, 2].map((i) => (
         <S5 key={i} at={gold + i * 4} file="impact-medium-firm" volume={0.35} />
