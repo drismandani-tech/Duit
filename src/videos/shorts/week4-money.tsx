@@ -18,15 +18,15 @@ import {HookArt} from './s5-neutron-v5';
 import {Burst, HookHeadline} from './hook';
 
 /* ---------------- safe zone (CLAUDE.md) ---------------- */
-const SL = 86; // 8 % of 1080
-const SR = 194; // 1080 - 82 %
-const CAP_TOP = 1290;
-const BOX = {left: SL, right: SR};
+export const SL = 86; // 8 % of 1080
+export const SR = 194; // 1080 - 82 %
+export const CAP_TOP = 1290;
+export const BOX = {left: SL, right: SR};
 
-const R = ({children}: {children: React.ReactNode}) => <span style={{color: C.red}}>{children}</span>;
+export const R = ({children}: {children: React.ReactNode}) => <span style={{color: C.red}}>{children}</span>;
 
 /** Title inside the Shorts safe zone. `*word*` = red on a cream chip. */
-const STitle: React.FC<{text: string; size: number; top?: number; delay?: number}> = ({text, size, top = 150, delay = 0}) => {
+export const STitle: React.FC<{text: string; size: number; top?: number; delay?: number}> = ({text, size, top = 150, delay = 0}) => {
   const f = useCurrentFrame();
   return (
     <div style={{position: 'absolute', top, left: SL, right: SR, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', columnGap: '0.24em', rowGap: '0.08em', fontFamily: DISPLAY, fontWeight: 900, fontSize: size, lineHeight: 1.04, color: C.paper, textAlign: 'center', textShadow: '0 6px 18px rgba(0,0,0,0.6)'}}>
@@ -52,7 +52,7 @@ const STitle: React.FC<{text: string; size: number; top?: number; delay?: number
 };
 
 /** Hook headline card on frame 0, inside the safe zone. */
-const SHook: React.FC<{kicker: string; size: number; children: React.ReactNode}> = ({kicker, size, children}) => {
+export const SHook: React.FC<{kicker: string; size: number; children: React.ReactNode}> = ({kicker, size, children}) => {
   const f = useCurrentFrame();
   return (
     <div style={{position: 'absolute', top: 120, left: SL, right: SR, display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${interpolate(f, [0, 8], [1.04, 1], cl)}) rotate(-1.2deg)`}}>
@@ -63,10 +63,10 @@ const SHook: React.FC<{kicker: string; size: number; children: React.ReactNode}>
 };
 
 /** Centered row inside the safe zone at a given y. */
-const Row: React.FC<{y: number; children: React.ReactNode}> = ({y, children}) => <div style={{position: 'absolute', left: SL, right: SR, top: y, display: 'flex', justifyContent: 'center'}}>{children}</div>;
+export const Row: React.FC<{y: number; children: React.ReactNode}> = ({y, children}) => <div style={{position: 'absolute', left: SL, right: SR, top: y, display: 'flex', justifyContent: 'center'}}>{children}</div>;
 
 /** Rubber stamp on a cream chip. */
-const PStamp: React.FC<{text: string; at: number; size?: number; r?: number}> = ({text, at, size = 80, r = -5}) => {
+export const PStamp: React.FC<{text: string; at: number; size?: number; r?: number}> = ({text, at, size = 80, r = -5}) => {
   const f = useCurrentFrame();
   return (
     <div style={{transform: `rotate(${r / 2}deg) scale(${f >= at ? pop(f, at) : 0})`, background: C.paper, border: `5px solid ${C.ink}`, padding: '10px 26px', boxShadow: '0 16px 34px rgba(0,0,0,0.6)'}}>
@@ -76,7 +76,7 @@ const PStamp: React.FC<{text: string; at: number; size?: number; r?: number}> = 
 };
 
 /** Small source line, readable on pause. */
-const Src: React.FC<{text: string; y?: number; at?: number}> = ({text, y = 1215, at = 6}) => {
+export const Src: React.FC<{text: string; y?: number; at?: number}> = ({text, y = 1215, at = 6}) => {
   const f = useCurrentFrame();
   return (
     <div style={{position: 'absolute', left: SL, top: y, opacity: interpolate(f, [at, at + 8], [0, 0.92], cl), background: 'rgba(14,10,6,0.72)', color: C.paper, fontFamily: TYPE, fontSize: 26, padding: '6px 14px', letterSpacing: '0.04em'}}>SOURCE: {text}</div>
@@ -84,7 +84,7 @@ const Src: React.FC<{text: string; y?: number; at?: number}> = ({text, y = 1215,
 };
 
 /** Pick-a-side question, big, for the last ~2 s (comment bait without rewards). */
-const QCard: React.FC<{q: string; a: string; b: string; at: number}> = ({q, a, b, at}) => {
+export const QCard: React.FC<{q: string; a: string; b: string; at: number}> = ({q, a, b, at}) => {
   const f = useCurrentFrame();
   if (f < at) return null;
   const t = prog(f, at, 10, back);
@@ -104,7 +104,7 @@ const QCard: React.FC<{q: string; a: string; b: string; at: number}> = ({q, a, b
 };
 
 /** Last beat helper: shows the title until the question takes over in the final ~2 s. */
-const useQuestionAt = (d: number) => Math.max(10, d - 62);
+export const useQuestionAt = (d: number) => Math.max(10, d - 62);
 
 /* ---------------- captions (filled in once the voiceover is transcribed) ---------------- */
 import secretCaps from './captions/secret.json';

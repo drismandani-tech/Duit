@@ -312,7 +312,7 @@ export const makeShort = (def: ShortDef) => {
               ) : null}
               {(b.sfx ?? []).map((s, k) => (
                 <Sequence key={k} from={s.at} layout="none">
-                  <Audio src={staticFile(`sfx/archive/${s.file}.wav`)} volume={s.volume ?? 0.4} />
+                  <Audio src={staticFile(s.file.includes("/") ? `sfx/${s.file}.wav` : `sfx/archive/${s.file}.wav`)} volume={s.volume ?? 0.4} />
                 </Sequence>
               ))}
             </Sequence>

@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "video": "ShortBill, ShortTree, ShortSmoke",
+    "source": "polyhaven",
+    "id": "wood_table_001",
+    "licence": "CC0",
+    "author": "Poly Haven",
+    "url": "https://polyhaven.com/a/wood_table_001",
+    "local": "public/tex/wood_table_001.jpg (1024 px diffuse)"
+  },
+  {
+    "video": "ShortBill, ShortTree, ShortSmoke",
+    "source": "polyhaven",
+    "id": "dark_wooden_planks",
+    "licence": "CC0",
+    "author": "Poly Haven",
+    "url": "https://polyhaven.com/a/dark_wooden_planks",
+    "local": "public/tex/dark_wooden_planks.jpg (1024 px diffuse)"
+  },
+  {
+    "video": "ShortBill, ShortTree, ShortSmoke",
+    "source": "polyhaven",
+    "id": "white_plaster_rough_01",
+    "licence": "CC0",
+    "author": "Poly Haven",
+    "url": "https://polyhaven.com/a/white_plaster_rough_01",
+    "local": "public/tex/white_plaster_rough_01.jpg (1024 px diffuse)"
+  },
+  {
+    "video": "ShortBill, ShortTree, ShortSmoke",
+    "source": "polyhaven",
+    "id": "pine_bark",
+    "licence": "CC0",
+    "author": "Poly Haven",
+    "url": "https://polyhaven.com/a/pine_bark",
+    "local": "public/tex/pine_bark.jpg (1024 px diffuse)"
+  },
+  {
+    "video": "ShortBill, ShortTree, ShortSmoke",
+    "source": "polyhaven",
+    "id": "brown_leather",
+    "licence": "CC0",
+    "author": "Poly Haven",
+    "url": "https://polyhaven.com/a/brown_leather",
+    "local": "public/tex/brown_leather.jpg (1024 px diffuse)"
+  }
+]

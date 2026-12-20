@@ -1,0 +1,25 @@
+TITLE:
+This Smoke Detector Is Radioactive. On Purpose. ☢️ #shorts
+
+DESCRIPTION:
+Ionization smoke detectors contain a tiny amount (about one microcurie or less) of americium-241, a man-made element produced from plutonium in nuclear reactors and named after the Americas. Its alpha particles charge the air between two plates; smoke disrupts that current and the alarm sounds. Americium-241 has a half-life of about 432 years, while a detector is good for about 10. It is safe as long as the detector is not opened or damaged: the U.S. NRC estimates that living with two units gives less than 0.002 millirem a year, while eating one banana gives about 0.01 millirem.
+"Five times more" and "the year 2458" are our own math.
+Full video: Your house is slightly radioactive (link in Related video).
+
+Sources:
+- U.S. NRC, "Smoke Detectors" fact sheet: https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html
+- U.S. EPA RadTown, "Americium in Ionization Smoke Detectors": https://www.epa.gov/radtown/americium-ionization-smoke-detectors
+- U.S. EPA RadTown, "Natural Radioactivity in Food": https://www.epa.gov/radtown/natural-radioactivity-food
+- CDC, "Radioisotope Brief: Americium-241": https://www.cdc.gov/radiation-emergencies/hcp/isotopes/americium-241.html
+
+#smokedetector #radiation #science #americium #shorts
+
+TAGS:
+smoke detector, radioactive smoke detector, americium 241, ionization smoke alarm, radiation, banana radiation, science facts, fun facts, hidden mechanics
+
+CREDITS: none required. 3D model made in code (Three.js). Textures: Poly Haven (CC0). Sound effects: SFX Kit by Wyzowl (CC0) and Earshot (MIT). Music: YouTube Audio Library (see public/music/LIBRARY.md); add the attribution line if the track's licence asks for it.
+
+ALTERED OR SYNTHETIC CONTENT: no - cartoon illustrations and a simple 3D model, ElevenLabs voice narrating facts.
+
+NOTES:
+Shorts week 5 (science), teaser for the long video. Seamless loop. Captions inside the Shorts safe zone (x 8-82 %, y <= 76 %).
