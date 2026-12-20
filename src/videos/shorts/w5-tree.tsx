@@ -4,7 +4,7 @@
  * heat shimmer, Earshot fire/match/pour sounds, risers and booms from the SFX kit.
  */
 import React from 'react';
-import {AbsoluteFill, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Img, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
 import type {Caption} from '@remotion/captions';
 import {C, DISPLAY, Note, TYPE, back, cl, lerp, out, prog} from '../money/archive/kit';
 import {SP, ShortDef, shake, useCue} from './engine';
@@ -166,7 +166,7 @@ const T2: React.FC<SP> = ({d}) => {
       <TexBG src="wood_table_001" tint="rgba(40,30,16,0.4)" size={1100} />
       <Cam d={d} from={1.05} to={1}>
         <div style={{position: 'absolute', left: 140, top: 430, width: 600, height: 600, borderRadius: '50%', border: `10px solid ${C.ink}`, overflow: 'hidden', boxShadow: '0 30px 60px rgba(0,0,0,0.6)', transform: `scale(${pop(f, 0)})`}}>
-          <div style={{position: 'absolute', inset: 0, backgroundImage: `url(${staticFile('tex/pine_bark.jpg')})`, backgroundSize: '700px auto'}} />
+          <Img src={staticFile('tex/pine_bark.jpg')} style={{position: 'absolute', left: -50, top: -50, width: 700}} />
           <div style={{position: 'absolute', inset: 60, borderRadius: '50%', background: 'radial-gradient(circle, #E9C98E 0%, #D9B070 40%, #C79A58 70%, #B4864A 100%)'}}>
             {new Array(9).fill(0).map((_, i) => (
               <div key={i} style={{position: 'absolute', inset: 18 + i * 26, borderRadius: '50%', border: '3px solid rgba(120,80,30,0.45)'}} />

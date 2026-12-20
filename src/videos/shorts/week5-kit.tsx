@@ -19,14 +19,19 @@ export const TexBG: React.FC<{src: string; tint?: string; size?: number; light?:
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{overflow: 'hidden', background: '#1a120b'}}>
-      <AbsoluteFill
-        style={{
-          backgroundImage: `url(${staticFile(`tex/${src}.jpg`)})`,
-          backgroundSize: `${size}px auto`,
-          backgroundPosition: `${f * 0.25}px ${Math.sin(f / 90) * 10}px`,
-          filter: 'saturate(0.85) contrast(1.05)',
-        }}
-      />
+      {/* Real <Img> tiles (awaited by Remotion), kept small and without CSS filters to avoid compositor glitches. */}
+      {[0, 1].map((col) =>
+        [0, 1, 2].map((row) => (
+          <Img
+            key={`${col}-${row}`}
+            src={staticFile(`tex/${src}.jpg`)}
+            style={{position: 'absolute', width: size + 2, left: col * size - ((f * 0.25) % size) + (col === 0 && (f * 0.25) % size > size - 1080 ? 0 : 0), top: row * size * 0.99 - 40 + Math.sin(f / 90) * 10}}
+          />
+        )),
+      )}
+      {[0, 1, 2].map((row) => (
+        <Img key={`x${row}`} src={staticFile(`tex/${src}.jpg`)} style={{position: 'absolute', width: size + 2, left: 2 * size - ((f * 0.25) % size), top: row * size * 0.99 - 40 + Math.sin(f / 90) * 10}} />
+      ))}
       <AbsoluteFill style={{background: tint, mixBlendMode: 'multiply'}} />
       <AbsoluteFill style={{background: `radial-gradient(ellipse 85% 45% at 50% ${y + Math.sin(f / 110) * 3}%, ${light}, transparent 70%)`}} />
       <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 45%, transparent 42%, rgba(5,3,1,${dark}) 100%)`}} />
@@ -155,15 +160,18 @@ export const Shine: React.FC<{at?: number; every?: number; w?: number; h?: numbe
 /** Red alarm flash + screen shake helper value. */
 export const flash = (f: number, at: number, len = 10) => (f >= at && f < at + len ? 1 - (f - at) / len : 0);
 
-/** A clean "card flip in 3D" wrapper: front and back faces, rotateY driven by `deg`. */
-export const Flip3D: React.FC<{deg: number; w: number; h: number; front: React.ReactNode; back: React.ReactNode; tilt?: number}> = ({deg, w, h, front, back, tilt = 0}) => (
-  <div style={{width: w, height: h, perspective: 2400}}>
-    <div style={{position: 'relative', width: w, height: h, transformStyle: 'preserve-3d', transform: `rotateX(${tilt}deg) rotateY(${deg}deg)`}}>
-      <div style={{position: 'absolute', inset: 0, backfaceVisibility: 'hidden'}}>{front}</div>
-      <div style={{position: 'absolute', inset: 0, backfaceVisibility: 'hidden', transform: 'rotateY(180deg)'}}>{back}</div>
+/** Card flip without preserve-3d / backface-visibility (those glitch in headless capture): one face at a time, squashed by cos(deg). */
+export const Flip3D: React.FC<{deg: number; w: number; h: number; front: React.ReactNode; back: React.ReactNode; tilt?: number}> = ({deg, w, h, front, back, tilt = 0}) => {
+  const c = Math.cos((deg * Math.PI) / 180);
+  const showFront = c >= 0;
+  const sx = Math.max(0.02, Math.abs(c));
+  const skew = Math.sin((deg * Math.PI) / 180) * 6;
+  return (
+    <div style={{width: w, height: h, transform: `scaleY(${Math.cos((tilt * Math.PI) / 180)}) scaleX(${sx}) skewY(${skew}deg)`, filter: `brightness(${0.75 + 0.25 * sx})`}}>
+      {showFront ? front : back}
     </div>
-  </div>
-);
+  );
+};
 
 /** Ground shadow under floating objects. */
 export const Shadow: React.FC<{w: number; y: number; x?: number; o?: number}> = ({w, y, x = 540, o = 0.5}) => (
